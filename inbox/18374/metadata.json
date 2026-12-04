@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18374,
+  "activity_id": 39510,
+  "document_id": 316233,
+  "meeting_date": "2026-11-24",
+  "meeting_date_display": "24 November 2026",
+  "publication_date": "2026-11-27T15:50:44",
+  "title": "Settlement, Citizenship and Integration",
+  "committee": "Justice and Home Affairs Committee",
+  "committees": [
+    {
+      "id": 519,
+      "name": "Justice and Home Affairs Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9453,
+      "title": "Settlement, Citizenship and Integration",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Dr Madeleine Sumption",
+      "role": "Director; Deputy Chair",
+      "organisation": "Migration Observatory, University of Oxford; Migration Advisory Committee"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "Dr Madeleine Sumption",
+    "Lord Bach",
+    "Lord Anderson of Ipswich",
+    "Lord Dubs",
+    "Lord Tope",
+    "Lord Moraes",
+    "Baroness Berridge",
+    "Baroness Hughes of Stretford",
+    "Lord Hogan-Howe",
+    "Lord Empey",
+    "The main question is",
+    "More importantly, the refugee convention point is a very strong point",
+    "Integration has other dimensions as well"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18374/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18374",
+  "source_sha256": "8e1a91bd55fe993f1d33f4a82c6bc7ac5ceab0cb36c1fa5a7ea4957ed15a0084",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

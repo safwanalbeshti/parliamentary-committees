@@ -1,0 +1,850 @@
+{
+  "schema_version": 1,
+  "source_id": 18348,
+  "source_sha256": "ec5e0a8cf26dc7e51d5507ccb07e7cdf2dfd8af604d8b8e80278bca599215436",
+  "title": "Can construction training become construction jobs?",
+  "label": "23 November 2026 · Construction skills",
+  "summary": "The committee examined a £625 million package intended to help bring up to 60,000 additional workers into construction by 2029. Officials said it addresses weaknesses in training, but stressed that it won't fill every workforce shortage. Members pressed them on uncertain estimates, low take-up of a new apprenticeship, the challenge of finding workplace placements and teachers, and how they will tell whether trainees actually get jobs.",
+  "speakers": [
+    {
+      "label": "Chair",
+      "name": "Sir Geoffrey Clifton-Brown",
+      "role": "Chair of the Public Accounts Committee",
+      "kind": "chair"
+    },
+    {
+      "label": "Mr Betts",
+      "name": "Mr Clive Betts",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Rupert Lowe",
+      "name": "Rupert Lowe",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Matt Turmaine",
+      "name": "Matt Turmaine",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Sarah Green",
+      "name": "Sarah Green",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Tristan Osborne",
+      "name": "Tristan Osborne",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Al Carns",
+      "name": "Al Carns",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Dame Sarah Healey",
+      "name": "Dame Sarah Healey",
+      "role": "Permanent Secretary, Department for Work and Pensions",
+      "kind": "witness"
+    },
+    {
+      "label": "Sinead O’Sullivan",
+      "name": "Sinead O’Sullivan",
+      "role": "Director General, Skills Group, Department for Education",
+      "kind": "witness"
+    },
+    {
+      "label": "Alexandra Fitzpatrick",
+      "name": "Alexandra Fitzpatrick",
+      "role": "Official overseeing the construction skills package, Department for Work and Pensions",
+      "kind": "witness"
+    },
+    {
+      "label": "Sarah Maclean",
+      "name": "Sarah Maclean",
+      "role": "Joint Chief Executive Officer, Skills England",
+      "kind": "witness"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Skills England",
+      "definition": "A public body that works with employers on skills needs and maintains the standards used for apprenticeships and technical training."
+    },
+    {
+      "term": "National Audit Office",
+      "definition": "The independent public body that examines how central government spends public money."
+    },
+    {
+      "term": "apprenticeship",
+      "definition": "A paid job that combines work with training towards an occupation."
+    },
+    {
+      "term": "foundation apprenticeship",
+      "definition": "A new type of apprenticeship for young people, intended to provide an initial route into work and further training."
+    },
+    {
+      "term": "construction technical excellence colleges",
+      "definition": "Regional groups of training providers intended to work with construction employers on local skills needs."
+    },
+    {
+      "term": "skills bootcamps",
+      "definition": "Short training courses intended to help adults gain skills employers need."
+    },
+    {
+      "term": "CSCS card",
+      "definition": "A card used on construction sites to show that a worker has met specified training and health-and-safety requirements."
+    },
+    {
+      "term": "CITB",
+      "definition": "The Construction Industry Training Board, which supports training and skills development in the construction industry."
+    },
+    {
+      "term": "mayoral strategic authorities",
+      "definition": "Regional authorities led by mayors that have responsibilities and funding for services including adult skills."
+    },
+    {
+      "term": "NEET",
+      "definition": "A young person not in education, employment or training."
+    }
+  ],
+  "chapters": [
+    {
+      "title": "What the target can—and can't—deliver",
+      "takeaway": "The planned 60,000 additional workers are only one contribution to a much larger construction workforce need.",
+      "turns": [
+        {
+          "speaker": "Chair",
+          "text": "The Government has announced £625 million to support up to 60,000 additional skilled construction workers by 2029. The National Audit Office welcomed the mix of measures but warned that training places alone won't be enough: employers need to offer a route into jobs.",
+          "evidence": [
+            {
+              "source_turn": 1,
+              "quote": "In March 2025, the Government announced an initial £625 million package aimed at supporting up to 60,000 additional skilled construction workers by 2029. The National Audit Office’s July Report welcomed the mix of initiatives, but it warned that significant delivery risks remain. Success will depend not just on providing training places, but on engaging employers so that there is a path for people to move into construction jobs."
+            }
+          ]
+        },
+        {
+          "speaker": "Mr Betts",
+          "text": "Is 60,000 the number of extra workers needed, or simply what this package can provide?",
+          "evidence": [
+            {
+              "source_turn": 20,
+              "quote": "Is that 60,000 figure what is needed, or is it all you can manage with the money available?"
+            }
+          ]
+        },
+        {
+          "speaker": "Dame Sarah Healey",
+          "text": "It was never meant to fill every vacancy. People also enter construction through other routes. The 60,000 is an estimate of what these measures can add, and we'll need to check that estimate as delivery progresses.",
+          "evidence": [
+            {
+              "source_turn": 22,
+              "quote": "at no point have the Government, the NAO or anyone else suggested that the construction skills package equals the number of vacancies or the number of extra workers who are needed. It was never intended to do so. The figure is meant to be additional to those who are entering the construction sector workforce through different routes."
+            },
+            {
+              "source_turn": 16,
+              "quote": "these are modelling results. As ever, all modelling is subject to some sensitivity. We will continue to track this as it goes through delivery"
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "The reported needs are much bigger: 317,000 more workers for new homes, 130,000 for home upgrades and 445,000 for infrastructure. Doesn't that put the Government's plans at risk?",
+          "evidence": [
+            {
+              "source_turn": 26,
+              "quote": "the workers required include “317,000 more workers to build 1.5 million new homes by the end of this Parliament; 130,000 to upgrade up to five million homes by 2030” and a staggering 445,000 to build all the infrastructure needed by 2030. It looks as though we are lagging way behind the number of skilled workers needed to fulfil all that."
+            }
+          ]
+        },
+        {
+          "speaker": "Alexandra Fitzpatrick",
+          "text": "Yes, the total workforce need is far above 60,000. Training is only part of the answer. Employers and Government also need to address pay, working conditions, opportunities to advance and how the industry attracts people of different ages and genders.",
+          "evidence": [
+            {
+              "source_turn": 27,
+              "quote": "Yes, that is much higher than the 60,000 we are targeting through the skills plan."
+            },
+            {
+              "source_turn": 25,
+              "quote": "That includes things like pay, progression opportunities within the sector, working conditions and more work from industry to draw on the fullest, most diverse pipeline of talent, including in terms of gender and age."
+            }
+          ]
+        },
+        {
+          "speaker": "Mr Betts",
+          "text": "So can you promise that a lack of skills won't hold up the Government's building plans?",
+          "evidence": [
+            {
+              "source_turn": 32,
+              "quote": "I asked whether skills will be a barrier"
+            },
+            {
+              "source_turn": 34,
+              "quote": "But overall, skills will not be a barrier—is that what you are saying?"
+            }
+          ]
+        },
+        {
+          "speaker": "Dame Sarah Healey",
+          "text": "No. I can't say skills will never hold up a project: the skills needed keep changing. This package is intended to tackle identified weaknesses in how training supplies workers, not guarantee that every future shortage disappears.",
+          "evidence": [
+            {
+              "source_turn": 33,
+              "quote": "I am not going to say that skills will never be a barrier to construction projects, because you will inevitably find a construction project that says that skills are still a barrier, because the skills needs are always changing."
+            },
+            {
+              "source_turn": 35,
+              "quote": "the skills package, as it was set up, is intended to meet some of the identified problems with the skills system supplying enough workers at present."
+            }
+          ]
+        },
+        {
+          "speaker": "Mr Betts",
+          "text": "If building methods change—for example, if more homes are assembled from factory-made sections—can the training change with them?",
+          "evidence": [
+            {
+              "source_turn": 36,
+              "quote": "perhaps the methods of construction will have to change to more modern methods such as modular construction, which demands very different skills from on-site bricklaying, for example. Where is the flexibility in these schemes to adapt to that?"
+            }
+          ]
+        },
+        {
+          "speaker": "Sarah Maclean",
+          "text": "We've introduced shorter apprenticeship training units, including one for this kind of building. They can focus on a particular skill rather than requiring a full apprenticeship. Training providers are interested, but it's too early to know how widely they'll be used.",
+          "evidence": [
+            {
+              "source_turn": 40,
+              "quote": "In April this year, we introduced a new set of apprenticeship units that run for a shorter time and can be more focused on things like modular build. One of those new apprenticeship units specifically addresses skilling people up in that environment. We look forward to seeing how that takes off. The feedback so far is that lots of providers are really interested in providing that training, but it is early days"
+            },
+            {
+              "source_turn": 43,
+              "quote": "These are, for example, short courses of 140 hours that allow people to focus in on particular elements"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Counting workers and testing assumptions",
+      "takeaway": "Officials are adjusting the package as it runs, but several measures are new and firm evidence of additional jobs will take time.",
+      "turns": [
+        {
+          "speaker": "Rupert Lowe",
+          "text": "I run construction businesses. The Government is spending £625 million, yet the National Audit Office can't show an extra worker from the package so far. Was the plan put together too quickly, and do its estimates depend on an over-optimistic share of trainees getting jobs?",
+          "evidence": [
+            {
+              "source_turn": 47,
+              "quote": "I have, in my parliamentary disclosures, declared that I have run and owned construction businesses in data, electrical and mechanical."
+            },
+            {
+              "source_turn": 47,
+              "quote": "the Government are spending £625 million to get up to 60,000 more construction workers by ’29, and the NAO says it cannot yet show a single extra worker."
+            },
+            {
+              "source_turn": 59,
+              "quote": "When those numbers fell, it looked to me like you kept the target and raised the success rate from 42% to 60% to fit the numbers"
+            }
+          ]
+        },
+        {
+          "speaker": "Dame Sarah Healey",
+          "text": "The estimates are based on what we expect each measure to achieve. We're trying to improve how often college training leads to construction work, including through workplace experience and bringing industry knowledge into teaching. Some approaches are new, so we'll watch them and change course if they don't work.",
+          "evidence": [
+            {
+              "source_turn": 60,
+              "quote": "if you model the package and look at what you think it can do in each of the areas, you reach 60,000 workers."
+            },
+            {
+              "source_turn": 60,
+              "quote": "including the industry placements and the further education teacher exchange programme, we are actually trying to raise the conversion rate between education and training in construction into working."
+            },
+            {
+              "source_turn": 66,
+              "quote": "When you try new things, they do not always work exactly as you want them to"
+            },
+            {
+              "source_turn": 66,
+              "quote": "keeping an eye on that and taking action where we see that it is not working."
+            }
+          ]
+        },
+        {
+          "speaker": "Rupert Lowe",
+          "text": "None of the witnesses has worked on a construction site, and the Government board overseeing the package appears to have no construction-industry member. How are you getting practical input?",
+          "evidence": [
+            {
+              "source_turn": 53,
+              "quote": "Have any of you ever run a construction business or worked on a construction site?"
+            },
+            {
+              "source_turn": 54,
+              "quote": "I don’t think any of us have worked on a construction site."
+            },
+            {
+              "source_turn": 55,
+              "quote": "When I looked at the board—DWP, DfE Skills England, MHCLG, Business and Trade, and Treasury—it did not look to me like there was anybody with any construction experience on that board, either."
+            }
+          ]
+        },
+        {
+          "speaker": "Alexandra Fitzpatrick",
+          "text": "That board manages the Government's delivery and spending. Separately, we work closely with an industry-chaired board made up entirely of construction-industry representatives.",
+          "evidence": [
+            {
+              "source_turn": 56,
+              "quote": "That is what we use to govern the package and make sure we deliver value for public money through the package. That is partnered by our construction skills mission board, which is our industry-led board, whom we work with extremely closely. It is made up entirely of industry representatives and is industry chaired."
+            }
+          ]
+        },
+        {
+          "speaker": "Matt Turmaine",
+          "text": "How will you update the estimates as the measures start to produce results?",
+          "evidence": [
+            {
+              "source_turn": 72,
+              "quote": "As the package progresses, how are you going to update your assumptions about the additional workers that are needed and that each initiative will support?"
+            }
+          ]
+        },
+        {
+          "speaker": "Alexandra Fitzpatrick",
+          "text": "A Government board checks progress every two months. Take-up of new foundation apprenticeships has been lower than expected, so we're working with employers on that and have also added existing construction apprenticeships to this part of the package. We believe those have a stronger record of leading to lasting construction work.",
+          "evidence": [
+            {
+              "source_turn": 73,
+              "quote": "every two months, we check delivery and progress against the package, and then use that information to check our assumptions underpinning the 60,000."
+            },
+            {
+              "source_turn": 73,
+              "quote": "we have seen lower than expected demand there, so we have managed that by working with employers to strengthen understanding and try to boost take-up"
+            },
+            {
+              "source_turn": 73,
+              "quote": "we have also expanded the offer in the package to include level 2 and 3 construction apprenticeships"
+            },
+            {
+              "source_turn": 73,
+              "quote": "it has a strong evidence base in terms of sustained employment in construction."
+            }
+          ]
+        },
+        {
+          "speaker": "Al Carns",
+          "text": "How low is take-up? Are these the apprenticeships for which you wanted 10,000 by 2028–29?",
+          "evidence": [
+            {
+              "source_turn": 169,
+              "quote": "Seventy?"
+            },
+            {
+              "source_turn": 172,
+              "quote": "Are these the apprenticeships that you are trying to get 10,000 of by 2028-29?"
+            }
+          ]
+        },
+        {
+          "speaker": "Alexandra Fitzpatrick",
+          "text": "The reported figure is around 70 young people, and it remains low. We'll explain the new offer better to employers and check whether its requirements work for them. We're also counting on the wider range of construction apprenticeships to help meet the 10,000-worker ambition.",
+          "evidence": [
+            {
+              "source_turn": 168,
+              "quote": "The rate for foundation apprenticeships has been very low. The Report quotes a number of around 70."
+            },
+            {
+              "source_turn": 170,
+              "quote": "there is no new public data, but the number remains low"
+            },
+            {
+              "source_turn": 174,
+              "quote": "We are working with employers to make sure that the offer is understood"
+            },
+            {
+              "source_turn": 174,
+              "quote": "We are checking with employers that the standards make sense for them, and if they do not, we will update them"
+            },
+            {
+              "source_turn": 174,
+              "quote": "we have expanded the offer to include wider level 2 and level 3 construction apprenticeships"
+            }
+          ]
+        },
+        {
+          "speaker": "Matt Turmaine",
+          "text": "You're counting apprentices as workers from the day they start, although only 58% finish their apprenticeships. Why?",
+          "evidence": [
+            {
+              "source_turn": 74,
+              "quote": "You are counting apprentices as new workers from the start of their apprenticeships, but only 58% of them are successfully completing them. How is that?"
+            }
+          ]
+        },
+        {
+          "speaker": "Alexandra Fitzpatrick",
+          "text": "An apprentice has already been hired, so they're in a job from the start. As with other jobs, some people leave.",
+          "evidence": [
+            {
+              "source_turn": 75,
+              "quote": "Apprenticeships are jobs. To become an apprentice, you have to be hired by an employer. That is the same as any other job. Yes, you have attrition, as you do in any other job"
+            }
+          ]
+        },
+        {
+          "speaker": "Sarah Maclean",
+          "text": "There's anecdotal evidence that some people don't finish because they get promoted or move to another construction job. That could affect the completion figure, but it isn't yet firm evidence of how many do so.",
+          "evidence": [
+            {
+              "source_turn": 77,
+              "quote": "There is some anecdotal evidence to suggest that completion rates are sometimes affected by people being promoted or taking a different job. Those people are still employed in the construction sector, but they may not actually officially complete their apprenticeship."
+            }
+          ]
+        },
+        {
+          "speaker": "Sarah Maclean",
+          "text": "We're linking education and employment records to understand how people enter construction. Our analysis suggests that much of the expected demand is for jobs requiring training around GCSE or A-level standard. Construction apprenticeships currently give the best results among the routes we've examined; we'll refine and publish our figures next year.",
+          "evidence": [
+            {
+              "source_turn": 79,
+              "quote": "Skills England has been doing some really interesting work linking education data with workforce data to understand how people move from their education or training through that route into the construction sector."
+            },
+            {
+              "source_turn": 79,
+              "quote": "Around 59% of projected demand is associated with level 2 and level 3 occupations, which is the equivalent level of training to GCSE and A-level."
+            },
+            {
+              "source_turn": 79,
+              "quote": "We will publish updated figures next year on this."
+            },
+            {
+              "source_turn": 79,
+              "quote": "The best outcomes at the moment are from construction apprenticeships."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Getting employers involved",
+      "takeaway": "Workplace placements could help college learners find jobs, but their scale and employers' willingness to offer them remain uncertain.",
+      "turns": [
+        {
+          "speaker": "Sarah Green",
+          "text": "What evidence shows that employers are actually engaging with this package?",
+          "evidence": [
+            {
+              "source_turn": 92,
+              "quote": "What evidence is there that your joint strategy has increased employers’ awareness of and engagement with the skills package that we are talking about today?"
+            }
+          ]
+        },
+        {
+          "speaker": "Sinead O’Sullivan",
+          "text": "So far, much of the evidence is anecdotal. Employers are involved with the new construction technical excellence colleges in every region, helping them identify local training needs. The colleges' first regular reports on employer involvement are due in February; we'd be happy to publish the information after checking it.",
+          "evidence": [
+            {
+              "source_turn": 93,
+              "quote": "We are gathering that evidence, but we have quite a rich amount of anecdotal evidence so far about the important relationship between employers and the new construction TECs. We have a TEC in every region, plus one overarching national TEC. Every single one of them has employers involved in its work and planning."
+            },
+            {
+              "source_turn": 97,
+              "quote": "the first set of which is due in February. In that space, there is a quarterly return that we are expecting on the number of hours of engagement with employers"
+            },
+            {
+              "source_turn": 99,
+              "quote": "We would be happy to, but it might not be in February if we have lots of questions on the data when it first comes in."
+            }
+          ]
+        },
+        {
+          "speaker": "Sarah Green",
+          "text": "Small construction firms may not have the time or steady work needed to take on an apprentice or offer a placement. How are you finding out what would help them?",
+          "evidence": [
+            {
+              "source_turn": 103,
+              "quote": "Sometimes these are really small businesses that do not have the capacity to do the paperwork, let alone to take on board a new person or offer an apprenticeship or placement. From your perspective, Sarah, how are you measuring whether the work to help those SMEs to navigate the skills system has been successful?"
+            },
+            {
+              "source_turn": 105,
+              "quote": "SMEs are really struggling because they do not get a continuous pipeline of work from the big, tier-1 contractors. Therefore, it is very difficult for them to plan how many apprenticeships they need."
+            }
+          ]
+        },
+        {
+          "speaker": "Sarah Maclean",
+          "text": "We're speaking to small firms that do and don't take apprentices. Some told us that training for a single trade doesn't always fit their work. A new general-building apprenticeship lets people learn skills such as bricklaying or plastering without specialising too early.",
+          "evidence": [
+            {
+              "source_turn": 104,
+              "quote": "we have been looking at a plan to talk to SMEs—some that are heavily involved and have taken on apprentices, and others that are further from that position—to try to understand what can really make the difference."
+            },
+            {
+              "source_turn": 104,
+              "quote": "When we talk to SMEs, some describe how existing apprenticeship standards do not always work for them. Earlier this year, we introduced a new standard for a level 2 apprenticeship in general building, which allows people to do some bricklaying or plastering without specialising too soon."
+            }
+          ]
+        },
+        {
+          "speaker": "Rupert Lowe",
+          "text": "The plan expects three-week workplace placements for college students to account for about 25,600 additional workers. Is three weeks really enough to make someone employable?",
+          "evidence": [
+            {
+              "source_turn": 125,
+              "quote": "your placements last for three weeks"
+            },
+            {
+              "source_turn": 125,
+              "quote": "if it is only a taster, it cannot be the thing that closes most of the gap with apprenticeships and delivers 42% of your target"
+            },
+            {
+              "source_turn": 133,
+              "quote": "It assumes 122,000 placements, lasting at least three weeks, between 2026/27 and 2028/29 will lead to 25,600 workers."
+            }
+          ]
+        },
+        {
+          "speaker": "Sinead O’Sullivan",
+          "text": "These aren't three-week apprenticeships. Students first learn their trade at college; the placement adds site experience. Employers have told us they're wary of hiring someone who's only worked in a classroom. We want students to leave knowing site safety rules and able to get a CSCS card. They could still go on to an apprenticeship.",
+          "evidence": [
+            {
+              "source_turn": 134,
+              "quote": "These are not apprenticeships. This is where young people in particular take courses at a college. They are not employed; they are not working for an employer."
+            },
+            {
+              "source_turn": 134,
+              "quote": "employers are reluctant to employ somebody who has never had on-site experience"
+            },
+            {
+              "source_turn": 136,
+              "quote": "I would be very happy to see people go on to an apprenticeship from those courses"
+            },
+            {
+              "source_turn": 136,
+              "quote": "They know the health and safety rules, they have their CSCS card, and they are not starting from scratch with experience only in the classroom."
+            }
+          ]
+        },
+        {
+          "speaker": "Dame Sarah Healey",
+          "text": "This placement approach is new. We're ambitious about the number we can arrange, and early signs from employers are positive, but we need to watch whether it actually improves the chances of college students getting work.",
+          "evidence": [
+            {
+              "source_turn": 137,
+              "quote": "the industry placements aspect of this is part of the innovation in this package. It is something we are trying afresh."
+            },
+            {
+              "source_turn": 137,
+              "quote": "We are being quite ambitious in what we are trying to achieve in terms of the number of industry placements, although early indications have been quite positive about the way that employers have responded to that. We will keep a really close eye on it"
+            }
+          ]
+        },
+        {
+          "speaker": "Rupert Lowe",
+          "text": "A small builder would receive £727 towards expenses, but nothing for their time. Why would they take a student onto a site, especially with safety responsibilities?",
+          "evidence": [
+            {
+              "source_turn": 144,
+              "quote": "you are giving employers £727 in expenses, but nothing for their time. Why would a small builder do this when you are giving very little to him?"
+            },
+            {
+              "source_turn": 148,
+              "quote": "it is more a health and safety issue, because the boards of these companies, as you probably know, are held to account if somebody hurts themselves."
+            }
+          ]
+        },
+        {
+          "speaker": "Sinead O’Sullivan",
+          "text": "The money can cover safety equipment and help ensure employers aren't out of pocket. We think they'll offer placements, but we'll check whether enough do. One college is using a former housing site for experience instead of asking employers to bring beginners onto an active site.",
+          "evidence": [
+            {
+              "source_turn": 147,
+              "quote": "it is certainly enough to buy PPE and to make sure that the employer is not out of pocket by having somebody who is new to the site."
+            },
+            {
+              "source_turn": 147,
+              "quote": "We think they will take it up, yes. We are going to monitor to see if they take it up in sufficient numbers."
+            },
+            {
+              "source_turn": 147,
+              "quote": "one of our construction TECs has taken over a derelict housing site and is bringing employers into that to offer the work experience to young people for a minimum of three weeks, so that the employer is not having them on a live site"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teachers, results and spending",
+      "takeaway": "Teacher shortages could restrict training, while the strongest evidence about jobs and value for money will arrive later than the early signs of take-up.",
+      "turns": [
+        {
+          "speaker": "Sarah Green",
+          "text": "Construction colleges struggle to recruit and keep teachers when the industry can pay more. Is the plan to bring workers into teaching—and send teachers onto sites—working?",
+          "evidence": [
+            {
+              "source_turn": 261,
+              "quote": "“further education teachers’ pay and conditions were widely regarded as less competitive than both secondary schools and industry”"
+            },
+            {
+              "source_turn": 265,
+              "quote": "How’s that going?"
+            }
+          ]
+        },
+        {
+          "speaker": "Sinead O’Sullivan",
+          "text": "We have commitments across the college groups for about 10,000 days of teaching by industry workers and 2,000 days for college teachers to update their skills in industry. But those are activities, not proof of success. We need to see whether teacher vacancies fall and retention improves. Recruitment remains challenging.",
+          "evidence": [
+            {
+              "source_turn": 266,
+              "quote": "Across the 10 TEC areas we currently have a commitment of around 10,000 teaching days, which is people from industry coming in to teach, and 2,000 CPD days, which is FE college teachers going out into industry to learn more about the current ways of working"
+            },
+            {
+              "source_turn": 271,
+              "quote": "I am not going to pretend it is not challenging"
+            },
+            {
+              "source_turn": 279,
+              "quote": "My description of having 10,000 teaching days from industry and 2,000 CPD days into industry is an input measure. We need to know that they are having the interactions. The output measure is that 7.2 figure going down year on year and whether our retention figures are improving."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "I know of a provider that had students, classrooms and employer placements for an engineering course but had to cancel it because it couldn't find enough teachers. Teacher numbers and the quality of teaching are real risks to this plan.",
+          "evidence": [
+            {
+              "source_turn": 284,
+              "quote": "It had the classrooms, employer placements and students, but it could not accommodate them because it did not have enough engineering teachers."
+            },
+            {
+              "source_turn": 284,
+              "quote": "it is not only about the number of teachers, but the quality."
+            }
+          ]
+        },
+        {
+          "speaker": "Al Carns",
+          "text": "What will you measure to decide whether the whole package has worked?",
+          "evidence": [
+            {
+              "source_turn": 153,
+              "quote": "What measurement of effect do you have for this programme?"
+            }
+          ]
+        },
+        {
+          "speaker": "Alexandra Fitzpatrick",
+          "text": "For each measure, we'll count the extra learners or apprentices and estimate how many go on to construction jobs. It can be hard to prove that this package alone caused an increase, so we'll also compare it with wider recruitment trends.",
+          "evidence": [
+            {
+              "source_turn": 156,
+              "quote": "We are measuring how many additional learners and how many of those learners end up in construction jobs."
+            },
+            {
+              "source_turn": 156,
+              "quote": "we don’t have absolutely direct lines of attribution where we can say that it is absolutely the construction skills package that has delivered, for example, the increase in construction skills bootcamps"
+            },
+            {
+              "source_turn": 156,
+              "quote": "we have seen strong numbers of construction skills apprentices continue to be recruited even where, in recent times, wider recruitment in construction has dropped."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "We need more than numbers starting and finishing courses. Are you tracking whether they get construction jobs and how long they stay?",
+          "evidence": [
+            {
+              "source_turn": 182,
+              "quote": "the number of people who qualify from courses and the number of those who go into a job and are retained in that job are very different things."
+            },
+            {
+              "source_turn": 184,
+              "quote": "Are you monitoring how many of those who come out of these courses and qualify actually go into jobs, and how long they remain in those jobs?"
+            }
+          ]
+        },
+        {
+          "speaker": "Sinead O’Sullivan",
+          "text": "Yes, we publish that annually, but the figures arrive late because we need time to see where people work. We're about to publish figures for 2023–24, so we also need earlier signs of progress.",
+          "evidence": [
+            {
+              "source_turn": 185,
+              "quote": "Yes, we already publish that annually. As Alex said, it is very lagged, which is frustrating, so we need some lead indicators as well. We are about to publish, later this week, the data for 2023-24; it is 2026 now."
+            }
+          ]
+        },
+        {
+          "speaker": "Mr Betts",
+          "text": "If job results arrive years late, can you really tell which measures offer good value soon enough to move money between them?",
+          "evidence": [
+            {
+              "source_turn": 187,
+              "quote": "do you have, or can you get, all the information you need to make sure you have a clear understanding of the costs and benefits of all the different initiatives and schemes and which are delivering the best value?"
+            },
+            {
+              "source_turn": 192,
+              "quote": "is that flexibility worth anything if you will be two years behind in analysing the outcomes, exactly what is happening and what the value is?"
+            }
+          ]
+        },
+        {
+          "speaker": "Dame Sarah Healey",
+          "text": "We'd use earlier evidence too: how many placements happened and what learners and employers say about them. If that looked poor, we'd reconsider the approach rather than wait for the final job figures.",
+          "evidence": [
+            {
+              "source_turn": 193,
+              "quote": "one would look at the numbers and range of industry placements we have managed to achieve and the feedback from learners and employers about how those have been going. If it did not appear to be going well, we would replan and consider whether we needed to do something differently."
+            }
+          ]
+        },
+        {
+          "speaker": "Sinead O’Sullivan",
+          "text": "Some course funding depends on each student completing the course, safety training and three weeks' work experience. If only some of those happen, only part of that funding is paid, leaving money that could be used elsewhere.",
+          "evidence": [
+            {
+              "source_turn": 194,
+              "quote": "there is an element of conditionality that allows us to claw money back and repurpose it if needed."
+            },
+            {
+              "source_turn": 196,
+              "quote": "there is funding for high-value course placements that requires three things: completion of the course, completion of health and safety training to get your CSCS card, and the three weeks of work experience. It is not all paid irrespective of those three things. If you complete only one, you only get a portion of that money, and the rest would be available to repurpose."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Who is responsible locally?",
+      "takeaway": "Regional authorities have flexibility to deliver the package, but members pressed officials on accountability if local results fall short.",
+      "turns": [
+        {
+          "speaker": "Mr Betts",
+          "text": "Much of the work is going to mayoral strategic authorities. Do they have the staff and capacity to deliver it alongside their other new responsibilities?",
+          "evidence": [
+            {
+              "source_turn": 286,
+              "quote": "Quite a bit of the responsibility for delivering these programmes will be passed over to strategic mayoral authorities."
+            },
+            {
+              "source_turn": 286,
+              "quote": "Have they got the wherewithal and capacity to deliver those programmes?"
+            }
+          ]
+        },
+        {
+          "speaker": "Dame Sarah Healey",
+          "text": "They know their local colleges, employers and building projects better than central government does. There are wider plans to give these authorities more money for administration as their responsibilities grow.",
+          "evidence": [
+            {
+              "source_turn": 287,
+              "quote": "there is an intention to give MSAs greater administrative funding. That aims to enable them to develop that capacity."
+            },
+            {
+              "source_turn": 287,
+              "quote": "it depends so much on knowledge—which they have—about your provider base and who is offering courses, and understanding the colleges that are doing things in their areas, understanding employers, and understanding what kind of infrastructure and housing projects are all under way."
+            }
+          ]
+        },
+        {
+          "speaker": "Mr Betts",
+          "text": "But if an authority falls behind, what can you actually do? You remain responsible for the overall skills programme.",
+          "evidence": [
+            {
+              "source_turn": 300,
+              "quote": "What I am trying to get to grips with is what happens if failure occurs?"
+            },
+            {
+              "source_turn": 302,
+              "quote": "If the delivery of this programme depends on mayoral authorities doing their bit in each part of the country, and they are not, you are failing as an accounting officer to deliver the overall programme, and you have no power to do anything about it. Is that right?"
+            }
+          ]
+        },
+        {
+          "speaker": "Dame Sarah Healey",
+          "text": "I'd raise a problem with the board overseeing the devolved funding and work with the department responsible for local government and the authority concerned. We could seek explanations or a revised delivery plan. The intention isn't for central departments to control every local decision.",
+          "evidence": [
+            {
+              "source_turn": 305,
+              "quote": "if I thought there was a problem in a particular area, I would want that raised at the programme board and action taken. I would want my officials, as well as jointly with MHCLG, to understand the situation in that particular mayoral strategic authority and take action."
+            },
+            {
+              "source_turn": 297,
+              "quote": "They might start with understanding, asking questions and getting reports from MSAs. They might also involve asking for a new delivery plan and following up and monitoring that."
+            },
+            {
+              "source_turn": 301,
+              "quote": "micromanagement of individual programmes by central Government Departments is not the way to get the benefits of devolution"
+            }
+          ]
+        },
+        {
+          "speaker": "Rupert Lowe",
+          "text": "Some regional authorities said they couldn't meet the original targets. And what happens in places such as my constituency that don't have a mayor—do they miss out?",
+          "evidence": [
+            {
+              "source_turn": 307,
+              "quote": "three authorities told you they could not deliver what you asked of them. Is that right?"
+            },
+            {
+              "source_turn": 316,
+              "quote": "my constituency is in the east of England, which has no mayor. Who is accountable for delivering in places like Great Yarmouth"
+            }
+          ]
+        },
+        {
+          "speaker": "Alexandra Fitzpatrick",
+          "text": "We agreed revised targets with authorities that said the originals weren't achievable. The package is meant to be available across England; where there's no strategic authority, we fund providers directly instead.",
+          "evidence": [
+            {
+              "source_turn": 308,
+              "quote": "we heard back from some of those strategic authorities that they were not willing or able to deliver what we had initially set out. We then adjusted those numbers to agree the final targets."
+            },
+            {
+              "source_turn": 317,
+              "quote": "everything in the construction skills package is a nationwide offer in England. Where strategic authorities do not yet exist, we fund it in a different way. For example, for the further education course provision, the college course provision, in an area that does not have a strategic authority, we fund directly to providers."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "Finally, are you doing enough to help young people who are NEET get construction jobs, especially with small employers?",
+          "evidence": [
+            {
+              "source_turn": 327,
+              "quote": "We have been asking about this all morning—SMEs and the incentive for employers."
+            },
+            {
+              "source_turn": 333,
+              "quote": "Are you doing all you can to encourage NEETs to come into the construction industry?"
+            }
+          ]
+        },
+        {
+          "speaker": "Alexandra Fitzpatrick",
+          "text": "We've explained the Government's existing offer for helping employers recruit these young people to the construction-industry board, to encourage firms to use it. Construction offers entry-level jobs with opportunities to progress, so it's an important industry for this work.",
+          "evidence": [
+            {
+              "source_turn": 334,
+              "quote": "we have worked with the construction skills mission board, our industry group, to take them through the youth guarantee offer. That is what Government can do to help employers take on NEET young people particularly"
+            },
+            {
+              "source_turn": 334,
+              "quote": "We have worked with employers, taking them through the offer, essentially to drum up demand for the youth guarantee initiatives for NEET recruitment directly with the construction industry."
+            },
+            {
+              "source_turn": 334,
+              "quote": "construction has the benefit of being both a growth industry and an industry with great entry-level opportunities that have enormous career progression."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

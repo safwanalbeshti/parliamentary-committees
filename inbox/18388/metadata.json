@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18388,
+  "activity_id": 39730,
+  "document_id": 316331,
+  "meeting_date": "2026-11-24",
+  "meeting_date_display": "24 November 2026",
+  "publication_date": "2026-11-30T13:15:48",
+  "title": "Entrepreneurship and business",
+  "committee": "Business, Innovation, Science and Trade Committee",
+  "committees": [
+    {
+      "id": 365,
+      "name": "Business, Innovation, Science and Trade Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10031,
+      "title": "Entrepreneurship and business",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Managing Director of Innovate UK Business Contact",
+      "organisation": "UK Research and Innovation"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Associate Director for Research and Innovation Policy",
+      "organisation": "The Russell Group"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Angel Investor and Former Chair",
+      "organisation": "Cambridge Angels"
+    }
+  ],
+  "speaker_candidates": [
+    "Science and Technology Committee member also present",
+    "Chair",
+    "Fran McIntyre",
+    "Nesil Caliskan",
+    "Stephanie Smith",
+    "Sarah Edwards",
+    "Simon Thorpe",
+    "Dan Aldridge"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18388/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18388",
+  "source_sha256": "b657f39a6bd4803fb1a997e23d3446f4af12eca7695fa048a9fba192b2f277cd",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

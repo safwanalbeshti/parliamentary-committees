@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18408,
+  "activity_id": 39892,
+  "document_id": 316610,
+  "meeting_date": "2026-12-01",
+  "meeting_date_display": "1 December 2026",
+  "publication_date": "2026-12-02T15:02:05",
+  "title": "UK trade with the EU",
+  "committee": "Business, Innovation, Science and Trade Committee",
+  "committees": [
+    {
+      "id": 365,
+      "name": "Business, Innovation, Science and Trade Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9733,
+      "title": "UK trade with the EU",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Europe and International Director",
+      "organisation": "Confederation of British Industry"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Head of International Affairs",
+      "organisation": "Federation of Small Businesses"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Head of International",
+      "organisation": "Trades Union Congress"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Sean McGuire",
+    "Rosa Crawford",
+    "Lucy Monks",
+    "Leigh Ingham",
+    "Charlie Maynard",
+    "Nesil Caliskan",
+    "Sarah Edwards",
+    "Antonia Bance"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18408/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18408",
+  "source_sha256": "217934bddcb854edc63c6a97d5e483b5fe2a8ee23a06a601b01c2e415866d064",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

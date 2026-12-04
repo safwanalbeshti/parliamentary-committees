@@ -1,0 +1,970 @@
+{
+  "schema_version": 1,
+  "source_id": 18349,
+  "source_sha256": "aa55b5db6ba6b778f8f0b789aff1c34b3d7434ba6d785eb9f8dfb2c012e14aa0",
+  "title": "Britain’s relationships with Europe and a more dangerous world",
+  "label": "24 November 2026 · UK foreign policy",
+  "summary": "The committee questioned Europe minister Hamish Falconer on new UK-EU agreements and the limits of Britain’s influence over future EU rules. Foreign Secretary Ed Miliband then faced questions on Russia, Gaza, sanctions, development and cuts to the Foreign Office. Ministers said closer European co-operation and support for Ukraine were priorities, while members pressed for clearer answers on trade risks, accountability and whether the department has enough people and money to do its work.",
+  "speakers": [
+    {
+      "label": "Chair",
+      "name": "Emily Thornberry",
+      "role": "Chair of the Foreign Affairs Committee",
+      "kind": "chair"
+    },
+    {
+      "label": "Mr Falconer",
+      "name": "Hamish Falconer",
+      "role": "Minister for Intergovernmental Relations and European Relations, Foreign, Commonwealth and Development Office",
+      "kind": "witness"
+    },
+    {
+      "label": "Jessica Toale",
+      "name": "Jessica Toale",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Aphra Brandreth",
+      "name": "Aphra Brandreth",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Dr Ahmed",
+      "name": "Dr Zubir Ahmed",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Alex Ballinger",
+      "name": "Alex Ballinger",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Richard Foord",
+      "name": "Richard Foord",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Fleur Anderson",
+      "name": "Fleur Anderson",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Ed Miliband",
+      "name": "Ed Miliband",
+      "role": "Foreign Secretary, Foreign, Commonwealth and Development Office",
+      "kind": "witness"
+    },
+    {
+      "label": "Abtisam Mohamed",
+      "name": "Abtisam Mohamed",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Edward Morello",
+      "name": "Edward Morello",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Sir John Whittingdale",
+      "name": "Sir John Whittingdale",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Nick Dyer",
+      "name": "Nick Dyer",
+      "role": "Second Permanent Under-Secretary, Foreign, Commonwealth and Development Office",
+      "kind": "witness"
+    },
+    {
+      "label": "Lindy Cameron",
+      "name": "Lindy Cameron",
+      "role": "Permanent Under-Secretary, Foreign, Commonwealth and Development Office",
+      "kind": "witness"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "dynamic alignment",
+      "definition": "An arrangement under which UK rules would keep changing to match new EU rules in the areas covered by an agreement."
+    },
+    {
+      "term": "Made in Europe",
+      "definition": "Proposed EU measures favouring goods made within Europe; the UK is concerned about how they might affect its manufacturers."
+    },
+    {
+      "term": "SAFE",
+      "definition": "An EU scheme intended to support joint defence purchases; the UK did not agree terms to participate."
+    },
+    {
+      "term": "NATO",
+      "definition": "A defence alliance whose members have committed to help protect one another."
+    },
+    {
+      "term": "Joint Expeditionary Force",
+      "definition": "A UK-led defence partnership of northern European countries."
+    },
+    {
+      "term": "International Criminal Court",
+      "definition": "A court that prosecutes individuals accused of crimes such as genocide and war crimes."
+    },
+    {
+      "term": "two-state solution",
+      "definition": "A proposed settlement in which Israel and a Palestinian state exist alongside each other."
+    },
+    {
+      "term": "G20",
+      "definition": "A forum where major economies discuss international economic issues."
+    },
+    {
+      "term": "overseas territories",
+      "definition": "Territories under UK sovereignty that have their own local governments."
+    },
+    {
+      "term": "loan guarantees",
+      "definition": "Promises to cover a borrower’s losses if a loan is not repaid."
+    }
+  ],
+  "chapters": [
+    {
+      "title": "What the UK and EU agreed",
+      "takeaway": "The Government wants a closer EU relationship, but several proposed deals and their effects remain unsettled.",
+      "turns": [
+        {
+          "speaker": "Chair",
+          "text": "Beyond the deals just announced, are you looking at closer EU rules for chemicals, medicines and medical equipment?",
+          "evidence": [
+            {
+              "source_turn": 10,
+              "quote": "I thought that that, as I say, included chemicals, medicines and medical equipment."
+            }
+          ]
+        },
+        {
+          "speaker": "Mr Falconer",
+          "text": "The Government is working on all three. I’m not ruling out progress, particularly on medicines and chemicals. But they aren’t among the next negotiations we’ve agreed with the EU; we had to choose priorities together.",
+          "evidence": [
+            {
+              "source_turn": 13,
+              "quote": "There is work internally on all those questions, but what I am setting out is what we have agreed with the European Union as the next step."
+            },
+            {
+              "source_turn": 15,
+              "quote": "Medicines in particular—I know we heard about it in the House yesterday—are potentially a very fertile area for going further, as are chemicals."
+            },
+            {
+              "source_turn": 17,
+              "quote": "You just have to prioritise what you are doing next, and the areas that we agreed were the areas that we agreed together to prioritise."
+            }
+          ]
+        },
+        {
+          "speaker": "Jessica Toale",
+          "text": "Are the new food, emissions and youth agreements dependent on a separate deal about tuition fees?",
+          "evidence": [
+            {
+              "source_turn": 27,
+              "quote": "the EU is insisting that a separate deal on tuition fees needs to be struck to ratify or complete these treaties"
+            }
+          ]
+        },
+        {
+          "speaker": "Mr Falconer",
+          "text": "No. We agreed three separate treaties and a fourth document covering tuition fees and other issues. Both sides intend to carry them all forward, but Parliament and the EU still have steps to take before the treaties come into force. The target dates are January 2028 for emissions, March 2028 for food and drink, and no later than early 2030 for the youth scheme.",
+          "evidence": [
+            {
+              "source_turn": 28,
+              "quote": "President von der Leyen was absolutely clear in the press conference, and the EU ambassador to the UK was clear this morning, that those four agreements are on separate pieces of paper; they are not linked."
+            },
+            {
+              "source_turn": 30,
+              "quote": "Obviously, I will not prejudge Parliament—we have the CRAG process and we will need to pass legislation, and there are processes on the EU side too—but both sides have reached agreement"
+            },
+            {
+              "source_turn": 32,
+              "quote": "It is January 2028 for the emissions trading scheme, March 2028 for the SPS scheme and March 2030—early 2030—for the youth mobility scheme."
+            },
+            {
+              "source_turn": 32,
+              "quote": "I think the language in the agreement is that the latest point is that date in 2030."
+            }
+          ]
+        },
+        {
+          "speaker": "Aphra Brandreth",
+          "text": "England currently allows some crops produced through precision breeding that EU rules restrict. Can you guarantee that crops already legal here won’t have to leave the market?",
+          "evidence": [
+            {
+              "source_turn": 33,
+              "quote": "Will any precision-bred crops that are currently legal in England become unlawful here after that date?"
+            },
+            {
+              "source_turn": 35,
+              "quote": "Are you saying that no products that are currently legal in the UK would have to be taken off the market? Can you guarantee that?"
+            }
+          ]
+        },
+        {
+          "speaker": "Mr Falconer",
+          "text": "Products cleared under UK rules have certainty until October 2029. After that, producers could apply under EU-wide rules that I expect to become more like ours. I’m confident those rules will be ready by then, but I can’t give the guarantee you’ve asked for.",
+          "evidence": [
+            {
+              "source_turn": 34,
+              "quote": "We have a transition timetable and a commitment from the European Union that they are moving towards arrangements much more similar to ours."
+            },
+            {
+              "source_turn": 36,
+              "quote": "If you are cleared under the UK framework, nothing is happening until October 2029. After October 2029, there would then be European-wide arrangements, similar to ours currently, which you could then apply for."
+            },
+            {
+              "source_turn": 38,
+              "quote": "I am confident that we will reach that stage by October 2029."
+            }
+          ]
+        },
+        {
+          "speaker": "Aphra Brandreth",
+          "text": "If Britain agrees to keep following new EU food and farming rules—dynamic alignment—what could it actually do when a rule hurts British farmers? And what could Parliament do?",
+          "evidence": [
+            {
+              "source_turn": 41,
+              "quote": "Is there a concrete example of how we could stop something if we deemed it not to be in the best interests of our food and farming producers?"
+            },
+            {
+              "source_turn": 43,
+              "quote": "If Parliament disagreed with a new rule, what would happen if we wanted to refuse to follow it?"
+            }
+          ]
+        },
+        {
+          "speaker": "Mr Falconer",
+          "text": "EU officials would consult the UK as rules are written, and UK experts could attend relevant meetings. UK and EU committees could agree technical changes; a dispute could ultimately go to independent arbitration. Parliament could vote down some measures needed to adopt a rule, but that would create a problem for the agreement. We’d rather resolve objections earlier.",
+          "evidence": [
+            {
+              "source_turn": 42,
+              "quote": "The Commission will consult us at every stage as new rules are developed, at the same time and on the same texts as the member states. Our experts will be in the room for relevant meetings on implementing the rules, and where a new rule does not work for the UK, joint committees can agree technical adaptations."
+            },
+            {
+              "source_turn": 42,
+              "quote": "there is a process to resolve it, with independent arbitration as a last resort."
+            },
+            {
+              "source_turn": 46,
+              "quote": "many of them will be subject to statutory instruments, which could be voted down in this place in the usual way. That would of course have a problem for the overall alignment"
+            },
+            {
+              "source_turn": 46,
+              "quote": "we would obviously prefer to fix any problems that would emerge from the UK as rules are being developed"
+            }
+          ]
+        },
+        {
+          "speaker": "Alex Ballinger",
+          "text": "Manufacturers worry that Made in Europe could damage their exports. Where do talks stand, especially for cars and steel?",
+          "evidence": [
+            {
+              "source_turn": 59,
+              "quote": "The manufacturing sector is of course very concerned about the Made in Europe deal and the effect it could have on the sector’s exports in the future."
+            },
+            {
+              "source_turn": 61,
+              "quote": "the current safeguarding arrangements around steel are already causing them damage from both sides of the channel."
+            }
+          ]
+        },
+        {
+          "speaker": "Mr Falconer",
+          "text": "The EU’s proposed industry law is still being debated, so we don’t yet have a final measure to respond to. We’ve agreed to meet regularly about avoiding harm to each other’s industries. Steel remains a priority, but I can’t give you a date for resolving its current problems.",
+          "evidence": [
+            {
+              "source_turn": 60,
+              "quote": "The Industrial Accelerator Act debate is certainly not concluded yet and may take some time before it is."
+            },
+            {
+              "source_turn": 60,
+              "quote": "I am really glad of the commitments we have in the joint statement to a shared approach and to minimising harm to each other."
+            },
+            {
+              "source_turn": 62,
+              "quote": "we are obviously following up directly with our counterparts in the EU to try to resolve some of these issues, both in relation to the current safeguarding measures and any future plans"
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "If tuition fees are settled before the EU finishes Made in Europe, won’t the UK lose something it could bargain with? We’d also like a written answer on whether the promise to avoid damage to British industry will give it lasting protection.",
+          "evidence": [
+            {
+              "source_turn": 63,
+              "quote": "If we agree tuition fees within six months, but the Europeans still have not got themselves organised as to what Made in Europe means—making it difficult for us to negotiate where we slot into their understanding of what is good for them—do we not lose a bargaining chip?"
+            },
+            {
+              "source_turn": 172,
+              "quote": "The risk of damage therefore remains. Will it be set out in the formal UK-EU agreement, to give us long-term certainty, or are we going to be reliant on the EU’s own laws and kind of hope for the best?"
+            }
+          ]
+        },
+        {
+          "speaker": "Mr Falconer",
+          "text": "I’m confident we can reach agreement, but I don’t want to explain how we might use one negotiation in another.",
+          "evidence": [
+            {
+              "source_turn": 66,
+              "quote": "I am confident that we will reach agreement on all those things."
+            },
+            {
+              "source_turn": 66,
+              "quote": "I do not want to get too drawn into how we might conduct the talks."
+            }
+          ]
+        },
+        {
+          "speaker": "Ed Miliband",
+          "text": "The three treaties aren’t conditional on tuition fees. On Made in Europe, I think the EU’s attitude towards including Britain has improved, and I expect a good outcome—but its proposed law is still being considered. We’ll write to the committee too.",
+          "evidence": [
+            {
+              "source_turn": 175,
+              "quote": "Are the three agreements contingent on what happens on tuition fees? Ursula von der Leyen could not have been clearer about this: the answer is no."
+            },
+            {
+              "source_turn": 175,
+              "quote": "it has not come in yet, and it is still being thought about and considered"
+            },
+            {
+              "source_turn": 175,
+              "quote": "My sense is that that view has been transformed"
+            },
+            {
+              "source_turn": 177,
+              "quote": "I think we are heading for a good outcome on Made in Europe."
+            },
+            {
+              "source_turn": 177,
+              "quote": "I am sure one of us will write to you as well."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Russia and Europe’s security",
+      "takeaway": "Miliband put Ukraine at the centre of Britain’s security policy, while members asked for a more consistent response to Russian attacks short of open war.",
+      "turns": [
+        {
+          "speaker": "Chair",
+          "text": "Who are Britain’s friends, and which countries threaten us?",
+          "evidence": [
+            {
+              "source_turn": 84,
+              "quote": "who are the friends who are going to help us to fight for those values and interests?"
+            },
+            {
+              "source_turn": 90,
+              "quote": "who threatens us, how are they doing that and how are we defending ourselves?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ed Miliband",
+          "text": "European countries share many of our interests, and our alliance with the US remains important despite serious disagreements with President Trump. Russia is the most immediate threat. Iran’s actions on British soil are also alarming; with China, there are both areas of co-operation and risks such as spying.",
+          "evidence": [
+            {
+              "source_turn": 85,
+              "quote": "our European friends have common values and interests with us. I think our friendship with the United States is also important. It is an enduring alliance."
+            },
+            {
+              "source_turn": 89,
+              "quote": "We have significant disagreements with President Trump—of course we do—but there are areas of common interest."
+            },
+            {
+              "source_turn": 91,
+              "quote": "Russia represented our most immediate threat."
+            },
+            {
+              "source_turn": 91,
+              "quote": "It is also right to call out what Iran has been doing on British soil"
+            },
+            {
+              "source_turn": 91,
+              "quote": "we have co-operation on some issues such as climate and investment, but there is also challenge with China, including on issues of espionage"
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "Are we planning for what happens to Ukraine and Russia after the fighting, including the human cost and future security threats?",
+          "evidence": [
+            {
+              "source_turn": 92,
+              "quote": "Have we thought through what the effect will be on us, them and their near neighbours?"
+            },
+            {
+              "source_turn": 92,
+              "quote": "How will a post-conflict Russia affect us, and how will a post-conflict Ukraine be supported by us?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ed Miliband",
+          "text": "We are discussing the post-war relationship with Russia, and I’m sure there’s more planning to do. But our immediate focus must be helping Ukraine succeed. If Russia’s invasion succeeds, it could leave us facing a greater threat for decades. Russia will remain a threat even after this war.",
+          "evidence": [
+            {
+              "source_turn": 93,
+              "quote": "I am sure there is more we can do on post-conflict planning."
+            },
+            {
+              "source_turn": 93,
+              "quote": "there will be a question about what the post-conflict architecture and co-existence with Russia look like. We are discussing that in Government."
+            },
+            {
+              "source_turn": 93,
+              "quote": "If Russia prevails in this conflict—if the war of aggression is seen to prevail—we are storing up decades of greater threat from Russia."
+            },
+            {
+              "source_turn": 95,
+              "quote": "the aggression and threat we face from Russia will endure beyond this conflict."
+            }
+          ]
+        },
+        {
+          "speaker": "Alex Ballinger",
+          "text": "We’ve heard that people supporting Ukraine are being targeted by Russian saboteurs. What else will you do, including to stop Russia getting around sanctions on its oil?",
+          "evidence": [
+            {
+              "source_turn": 113,
+              "quote": "UK firms and those in their supply chains that are supporting Ukraine are being targeted by Russian saboteurs."
+            },
+            {
+              "source_turn": 119,
+              "quote": "We heard from our witnesses that this fraud was rampant, yet the UK had issued no penalties at all."
+            }
+          ]
+        },
+        {
+          "speaker": "Ed Miliband",
+          "text": "We’ve worked with allies to expel Russian intelligence officers and have sanctioned people and organisations behind cyber-attacks. I want to do more. UK officials are examining claims that sellers falsely declare Russian oil to be below the permitted price; I’ll look again at whether enforcement needs to improve.",
+          "evidence": [
+            {
+              "source_turn": 114,
+              "quote": "750 intelligence officers have been expelled from Europe since 2022. We have taken action against cyber-attacks, including by sanctioning 63 individuals and entities conducting cyber-attacks"
+            },
+            {
+              "source_turn": 116,
+              "quote": "I always want to do more, and I think we as a Government need to do more."
+            },
+            {
+              "source_turn": 120,
+              "quote": "OFSI—the Office of Financial Sanctions Implementation—with HMRC and the National Crime Agency is looking at that."
+            },
+            {
+              "source_turn": 120,
+              "quote": "Let me take it away and look further at whether there is more to be done on this."
+            }
+          ]
+        },
+        {
+          "speaker": "Sir John Whittingdale",
+          "text": "Russia can carry out attacks that fall short of the threshold for NATO’s collective defence response. Could the UK-led Joint Expeditionary Force agree a more consistent response among the northern European countries most exposed?",
+          "evidence": [
+            {
+              "source_turn": 143,
+              "quote": "threats that are sub-threshold—that is, they do not constitute a breach, or at least grounds for exercising article 5, but they are nevertheless a clear attack by Russia."
+            },
+            {
+              "source_turn": 143,
+              "quote": "the Joint Expeditionary Force, and that might be a vehicle to build a stronger alliance among the member states."
+            },
+            {
+              "source_turn": 150,
+              "quote": "not to substitute for NATO, but to complement it."
+            }
+          ]
+        },
+        {
+          "speaker": "Ed Miliband",
+          "text": "I’ll consider that suggestion. The wider problem is that countries’ responses have been too isolated. We and our European partners need to work together on identifying attacks, practising responses and deciding how to deter them.",
+          "evidence": [
+            {
+              "source_turn": 149,
+              "quote": "whether it is how we respond to those threats, how we do attribution of those threats, or joint exercises around those threats, all those things are necessary, because I agree with you that at the moment the response seems too isolated and too piecemeal."
+            },
+            {
+              "source_turn": 151,
+              "quote": "The JEF is an important organisation, and I will take your suggestion away."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "International courts, settlements and Gaza",
+      "takeaway": "The Foreign Secretary defended international courts and proposed wider action against illegal settlements, while acknowledging the urgent suffering caused by blocked aid in Gaza.",
+      "turns": [
+        {
+          "speaker": "Abtisam Mohamed",
+          "text": "The US has threatened sanctions affecting the International Criminal Court. How can Britain protect the court and the British people who work for it?",
+          "evidence": [
+            {
+              "source_turn": 106,
+              "quote": "what can the UK do to protect the mandate of the ICC?"
+            },
+            {
+              "source_turn": 108,
+              "quote": "Is there anything specific we could do to protect UK lawyers or charities that are being targeted? Is legislation an option?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ed Miliband",
+          "text": "I’ve told the US we disagree with sanctioning the whole court. We’re trying to persuade it not to proceed, while working with the Netherlands, where the court is based, on ways to keep it operating. Protecting British staff matters, but the threat is to the court’s work as a whole.",
+          "evidence": [
+            {
+              "source_turn": 107,
+              "quote": "Its sanctioning of the whole Court, which I strongly disagree with, has been paused for six months until April next year."
+            },
+            {
+              "source_turn": 107,
+              "quote": "I have had the conversation directly with Marco Rubio where I said we have a difference of view about this."
+            },
+            {
+              "source_turn": 107,
+              "quote": "we are also looking, though, at the contingencies to make sure the Court can continue to operate."
+            },
+            {
+              "source_turn": 109,
+              "quote": "it starts with protecting the British nationals who work for the Court, but the challenge is not just the sanctioning of certain people who work for the Court; it is the sanctioning of the whole Court"
+            }
+          ]
+        },
+        {
+          "speaker": "Abtisam Mohamed",
+          "text": "You’ve sanctioned eight companies connected to settlements in the occupied Palestinian territories. Will the wider measures cover the finance and other services that allow settlements to expand?",
+          "evidence": [
+            {
+              "source_turn": 152,
+              "quote": "Last week, you put out sanctions that related specifically to eight construction and property companies"
+            },
+            {
+              "source_turn": 158,
+              "quote": "Where do you stand in relation to sanctions on financial services and banks?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ed Miliband",
+          "text": "Those eight companies are a first step. We’re preparing a broader ban on goods from illegal settlements and measures aimed at finance, construction, legal and advertising services that support them. Our goal is an end to the occupation and a two-state solution; postponing one proposed settlement hasn’t changed that.",
+          "evidence": [
+            {
+              "source_turn": 153,
+              "quote": "This is just the first step, under the extension of the old regime, towards the sanctions that we are doing."
+            },
+            {
+              "source_turn": 157,
+              "quote": "The sanctions regime that we will be bringing in on the import of goods and on services is designed eventually to see an end to the occupation and a two-state solution."
+            },
+            {
+              "source_turn": 157,
+              "quote": "The postponement of E1 is not changing our position on that."
+            },
+            {
+              "source_turn": 159,
+              "quote": "we do not want to see companies providing the supply lines, whether in finance, construction or legal services, for the expansion of settlements."
+            },
+            {
+              "source_turn": 159,
+              "quote": "this advertising services ban, which will be part of the sanctions regime as well."
+            }
+          ]
+        },
+        {
+          "speaker": "Aphra Brandreth",
+          "text": "Imports from settlements are relatively small. Could banning them do little beyond sending a message, while harming vital security co-operation with Israel?",
+          "evidence": [
+            {
+              "source_turn": 166,
+              "quote": "That raises a question about whether the ban will have much practical effect or whether it is largely symbolic."
+            },
+            {
+              "source_turn": 166,
+              "quote": "what advice did the Foreign Office and the security services give you about the potential impact on our counter-terrorism work, where co-operation with Israel has been vital?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ed Miliband",
+          "text": "I saw an assessment, and our intelligence work with Israel hasn’t been affected. Settlement imports may be small, but I think the goods ban, alongside restrictions on services, will have a real effect. These measures target the occupation, not Israel itself.",
+          "evidence": [
+            {
+              "source_turn": 167,
+              "quote": "It has had no impact on our intelligence work with Israel, which obviously continues."
+            },
+            {
+              "source_turn": 167,
+              "quote": "the amount that comes in from the illegal settlements is relatively small"
+            },
+            {
+              "source_turn": 167,
+              "quote": "Alongside the services, I think it will have a real effect, and I think it will have a deterrent effect."
+            },
+            {
+              "source_turn": 167,
+              "quote": "we are not seeking to target green line Israel."
+            },
+            {
+              "source_turn": 171,
+              "quote": "Absolutely, and it didn’t have an impact."
+            }
+          ]
+        },
+        {
+          "speaker": "Dr Ahmed",
+          "text": "I’ve met children evacuated from Gaza for treatment. Others are waiting, while medical supplies are being held outside Gaza. Should you also consider more sanctions against those blocking aid?",
+          "evidence": [
+            {
+              "source_turn": 162,
+              "quote": "children who are on the WHO list are not being evacuated as quickly and expediently as possible to receive lifesaving or life-changing treatment."
+            },
+            {
+              "source_turn": 162,
+              "quote": "there are stores in Manchester and Amman filled to the brim with scanners, X-ray machines, cochlear implants, injections and medicines that are expiring and not being let in."
+            },
+            {
+              "source_turn": 162,
+              "quote": "Perhaps it is time to consider a similar philosophy here towards state actors and individuals who continue to block aid."
+            }
+          ]
+        },
+        {
+          "speaker": "Ed Miliband",
+          "text": "It’s an avoidable and shameful situation. We sanctioned a group blocking aid last week and are considering others. But the best outcome would be for Israel’s Government to stop blocking what people in Gaza need.",
+          "evidence": [
+            {
+              "source_turn": 163,
+              "quote": "This is an utterly avoidable situation."
+            },
+            {
+              "source_turn": 163,
+              "quote": "last week we sanctioned Tsav 9, which was blocking aid. We will look at other sanctions, and we are looking at other sanctions."
+            },
+            {
+              "source_turn": 163,
+              "quote": "The best thing that could happen—and this is the right thing for the security of Israel and its place in the world—is to have an Israeli Government in place that says, “We are going to stop doing this—we’re just going to stop doing it.”"
+            }
+          ]
+        },
+        {
+          "speaker": "Dr Ahmed",
+          "text": "If there’s to be a peace process for Gaza, how will Palestinians get a proper voice in it?",
+          "evidence": [
+            {
+              "source_turn": 164,
+              "quote": "What can the Foreign Office do to ensure there is a more robust and recurring situation in which the Palestinian voice is heard in the peace process and on the supposed Board of Peace?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ed Miliband",
+          "text": "Britain isn’t on the Board of Peace, but it matters that the board has a proper Palestinian voice. I’ll take that away and work on it.",
+          "evidence": [
+            {
+              "source_turn": 165,
+              "quote": "We are obviously not on the Board of Peace"
+            },
+            {
+              "source_turn": 165,
+              "quote": "it is also important, though, that the Board of Peace has a proper Palestinian voice on it. That is an important thing for me to take away and work on."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Development and the Foreign Office",
+      "takeaway": "The Government wants to help poorer countries through debt relief and investment, while officials acknowledged pressure on aid spending and on Foreign Office staff.",
+      "turns": [
+        {
+          "speaker": "Fleur Anderson",
+          "text": "As the UK prepares to lead the G20, could it speed up debt negotiations for poorer countries? Could UK law stop private lenders using lawsuits to hold up agreements?",
+          "evidence": [
+            {
+              "source_turn": 184,
+              "quote": "In six years, the common framework has allowed only four countries to enter it, and three are still in debt distress, so it is very slow."
+            },
+            {
+              "source_turn": 184,
+              "quote": "introduce legislation specifically in the UK to stop creditors suing or threatening to sue and then frustrating the whole process."
+            }
+          ]
+        },
+        {
+          "speaker": "Ed Miliband",
+          "text": "Many poorer countries face high debt repayments even though their total debt hasn’t risen in the same way. We want development banks to use more of their financial resources to refinance debts at lower interest rates, leaving governments more money for their own needs. We’re also interested in pausing repayments when disasters strike.",
+          "evidence": [
+            {
+              "source_turn": 185,
+              "quote": "Debt-servicing costs are at a 25-year high, but the stock of debt is not."
+            },
+            {
+              "source_turn": 185,
+              "quote": "By refinancing them at a better interest rate, they can create much more fiscal space for those countries."
+            },
+            {
+              "source_turn": 188,
+              "quote": "There is this notion of pause clauses when it comes to disasters that strike developing countries. That is also something we want to produce: a pause in debt repayments."
+            }
+          ]
+        },
+        {
+          "speaker": "Nick Dyer",
+          "text": "We don’t currently think UK legislation against private lenders is needed. In the debt restructuring agreements we’ve observed, private lenders have participated rather than held out. We’ll keep reviewing that.",
+          "evidence": [
+            {
+              "source_turn": 187,
+              "quote": "The private sector has played its part in those sovereignty and debt restructuring agreements."
+            },
+            {
+              "source_turn": 187,
+              "quote": "At the moment, we do not see the need for legislation, but we will keep reviewing it and see what happens as those restructurings continue."
+            }
+          ]
+        },
+        {
+          "speaker": "Jessica Toale",
+          "text": "If Britain cuts or closes aid programmes in African countries, won’t it lose relationships it needs for trade and other work?",
+          "evidence": [
+            {
+              "source_turn": 189,
+              "quote": "the share of bilateral aid to Africa declining and us effectively leaving countries such as Malawi and Zambia?"
+            },
+            {
+              "source_turn": 192,
+              "quote": "when we close bilateral programmes or significantly scale them down, we lose really crucial relationships there."
+            }
+          ]
+        },
+        {
+          "speaker": "Nick Dyer",
+          "text": "African partners told us they don’t want simply to receive aid: they want trade, investment and help solving shared problems. For example, UK support for tax changes in Ethiopia has helped it raise more of its own money than it lost in aid.",
+          "evidence": [
+            {
+              "source_turn": 191,
+              "quote": "The basic message was, “We do not want to be an aid recipient; we want to be a strategic partner.”"
+            },
+            {
+              "source_turn": 191,
+              "quote": "We want to have relationships on trade. We want more investment."
+            },
+            {
+              "source_turn": 191,
+              "quote": "our support to funding tax policy and tax administration changes has led to Ethiopia raising more of its own finance domestically than it has lost in aid."
+            }
+          ]
+        },
+        {
+          "speaker": "Ed Miliband",
+          "text": "There are real limits on what we can spend on aid, so other forms of support will have to do more. I’ll argue for aid in the next spending review, but our commitment to return it to 0.7% of national income still depends on economic circumstances.",
+          "evidence": [
+            {
+              "source_turn": 193,
+              "quote": "it is partly because of the fiscal constraints we face. Less of that burden—burden is the wrong word, but less of that role is being played by development spending, and more of that role will be played by the other measures that we can take."
+            },
+            {
+              "source_turn": 236,
+              "quote": "I will absolutely be making that case in the spending review."
+            },
+            {
+              "source_turn": 236,
+              "quote": "The manifesto said that the return to 0.7% was contingent on the economic circumstances, and that remains the case."
+            }
+          ]
+        },
+        {
+          "speaker": "Jessica Toale",
+          "text": "The Foreign Office is being restructured while you’re asking it to do more. Will it still have enough people and skills?",
+          "evidence": [
+            {
+              "source_turn": 194,
+              "quote": "you have come in with an expanded list of priorities compared with the previous Foreign Secretary."
+            },
+            {
+              "source_turn": 194,
+              "quote": "are you worried that the efficiency or transformation programmes will leave the Department without the capacity it needs in a few years"
+            }
+          ]
+        },
+        {
+          "speaker": "Ed Miliband",
+          "text": "The staff are excellent, but the department has been through a bruising period of change. I want to restore its sense of purpose and make sure junior staff feel valued, not just senior people.",
+          "evidence": [
+            {
+              "source_turn": 195,
+              "quote": "These are the best, best people—expert, professional, dedicated people."
+            },
+            {
+              "source_turn": 195,
+              "quote": "This restructuring was particularly hard and has bruised a lot of people."
+            },
+            {
+              "source_turn": 195,
+              "quote": "Part of my purpose in providing political leadership is to give the Department back a greater sense of purpose, direction and, frankly, confidence."
+            },
+            {
+              "source_turn": 206,
+              "quote": "a less hierarchical Foreign Office, where the more junior staff feel properly valued, is incredibly important to her, and it is certainly incredibly important to me."
+            }
+          ]
+        },
+        {
+          "speaker": "Edward Morello",
+          "text": "How many more jobs will be cut, and where? We need to understand what that means for Britain’s presence overseas.",
+          "evidence": [
+            {
+              "source_turn": 199,
+              "quote": "Is the plan still to push ahead with that level of cuts and if so, where will they come from?"
+            },
+            {
+              "source_turn": 219,
+              "quote": "we keep asking about where numbers will decrease because we are trying to get an understanding of what the FCDO’s priorities are"
+            }
+          ]
+        },
+        {
+          "speaker": "Lindy Cameron",
+          "text": "UK-based staffing has fallen by 17% over 18 months. We’re reducing the number of senior roles but also recruiting more junior staff with skills we need. I don’t think the figures you’ve cited and mine measure the same thing; I’ll send updated numbers before our next meeting.",
+          "evidence": [
+            {
+              "source_turn": 198,
+              "quote": "We have become 17% smaller over the last 18 months in terms of our UK-based staff."
+            },
+            {
+              "source_turn": 204,
+              "quote": "I do not think we are comparing like with like."
+            },
+            {
+              "source_turn": 204,
+              "quote": "We will also be recruiting at the lower grades to make sure that we have staff who have the future skills that we need."
+            },
+            {
+              "source_turn": 211,
+              "quote": "Yes, we can definitely do that."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unfinished commitments",
+      "takeaway": "Members sought firmer answers on overseas transparency, humanitarian diplomacy and the financial risks of helping Ukraine.",
+      "turns": [
+        {
+          "speaker": "Chair",
+          "text": "Some overseas territories still haven’t made company ownership information public, years after Parliament called for it. Will you require them to do so?",
+          "evidence": [
+            {
+              "source_turn": 270,
+              "quote": "Parliament passed legislation for greater transparency with regard to public registers of beneficial ownership of companies. Some of the overseas territories have applied it—Gibraltar, Montserrat and so on—but other places, such as the BVI and others, have not."
+            },
+            {
+              "source_turn": 270,
+              "quote": "You are in a position to mandate the OTs to have a register of beneficial ownership."
+            }
+          ]
+        },
+        {
+          "speaker": "Ed Miliband",
+          "text": "We don’t want wrongdoing hidden behind secret company ownership in our overseas territories. We’re pressing those that haven’t acted to change. We can use legislation if necessary, though that would be a last resort.",
+          "evidence": [
+            {
+              "source_turn": 271,
+              "quote": "We do not want wrongdoing to be conducted through our overseas territories, because of the lack of transparency, with people hiding under the cloak of secrecy."
+            },
+            {
+              "source_turn": 275,
+              "quote": "there are legislative ways that we can act on. That is a last resort—but it is a last resort that we will use, if necessary, because we need to get change."
+            }
+          ]
+        },
+        {
+          "speaker": "Abtisam Mohamed",
+          "text": "People in my Yemeni community say Britain’s work towards a political settlement has stalled. Will we do more, rather than wait for another crisis?",
+          "evidence": [
+            {
+              "source_turn": 276,
+              "quote": "the feedback that I often hear is that the work of the UK behind the scenes has stagnated."
+            },
+            {
+              "source_turn": 276,
+              "quote": "will we just wait for another big situation to escalate before we actually do anything about the political situation there?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ed Miliband",
+          "text": "Yemen needs a political settlement; a military response alone won’t solve it. The Houthis aren’t currently engaging in meaningful talks. We’re working with the UN envoy and providing humanitarian support. I’ll look at whether Britain should do more.",
+          "evidence": [
+            {
+              "source_turn": 277,
+              "quote": "there is not a military-only solution; there will have to be a political settlement in Yemen."
+            },
+            {
+              "source_turn": 277,
+              "quote": "the Houthis are sufficiently confident that they are seeking to drive forward and are not really engaging in meaningful talks for a political way forward."
+            },
+            {
+              "source_turn": 277,
+              "quote": "we continue to work, including with the UN special envoy, on this. We are also providing £104 million to Yemen on the humanitarian side."
+            },
+            {
+              "source_turn": 277,
+              "quote": "let me take that away to see what more we can do."
+            }
+          ]
+        },
+        {
+          "speaker": "Edward Morello",
+          "text": "With the aid budget cut, how much more can the Foreign Office promise in loan guarantees? Have you reached the limit of the risk you’re willing to take this year?",
+          "evidence": [
+            {
+              "source_turn": 279,
+              "quote": "as ODA has been cut, the FCDO has relied more heavily on finance guarantees and loan guarantees."
+            },
+            {
+              "source_turn": 285,
+              "quote": "how much more can the FCDO issue as loan guarantees in this financial year?"
+            },
+            {
+              "source_turn": 289,
+              "quote": "So we are maxed out, effectively, for this financial year?"
+            }
+          ]
+        },
+        {
+          "speaker": "Nick Dyer",
+          "text": "We lowered our internal risk target when aid was cut and are already above it because we chose to support Ukraine. Previously agreed guarantees will still go ahead. To take on more beyond those, we’d need to be persuaded or discuss sharing the risk with the Treasury.",
+          "evidence": [
+            {
+              "source_turn": 282,
+              "quote": "The target that we set was originally about £90 million, and when we cut the aid budget, we pulled it down to £60 million. We are currently above that and that is because of Ukraine."
+            },
+            {
+              "source_turn": 286,
+              "quote": "we will be making additional guarantees, because we have a pipeline of guarantees that we have already agreed, including for Ukraine."
+            },
+            {
+              "source_turn": 288,
+              "quote": "we would need to be persuaded to take more risk on that, or we would have to have a conversation with the Treasury about how we could share that risk."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

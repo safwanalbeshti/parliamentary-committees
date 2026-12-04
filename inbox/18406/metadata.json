@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18406,
+  "activity_id": 39896,
+  "document_id": 316497,
+  "meeting_date": "2026-12-01",
+  "meeting_date_display": "1 December 2026",
+  "publication_date": "2026-12-01T16:34:29",
+  "title": "Russia",
+  "committee": "Foreign Affairs Committee",
+  "committees": [
+    {
+      "id": 78,
+      "name": "Foreign Affairs Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9929,
+      "title": "Russia",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Dr Michelle Grisé",
+      "role": "Senior Political Scientist",
+      "organisation": "RAND Corporation"
+    },
+    {
+      "name": "Dr Edward Howell",
+      "role": "Lecturer in International Relations",
+      "organisation": "University of Oxford"
+    },
+    {
+      "name": "Dr Marcin Kaczmarski",
+      "role": "Senior Lecturer in Security Studies",
+      "organisation": "University of Glasgow"
+    }
+  ],
+  "speaker_candidates": [
+    "II",
+    "Chair",
+    "Dr Chietigj Bajpaee",
+    "Dr Manu Lekunze",
+    "Dr Bajpaee",
+    "Fleur Anderson",
+    "Dr Lekunze",
+    "Alex Ballinger",
+    "Abtisam Mohamed",
+    "Dr Kaczmarski",
+    "Dr Howell",
+    "Dr Grisé",
+    "Richard Foord",
+    "Dan Carden",
+    "Jessica Toale"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18406/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18406",
+  "source_sha256": "28ad6640a55c04562b734d7780dc37ee83056169fb4dc52cae92828376d44894",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

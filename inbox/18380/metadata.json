@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18380,
+  "activity_id": 39342,
+  "document_id": 316286,
+  "meeting_date": "2026-11-24",
+  "meeting_date_display": "24 November 2026",
+  "publication_date": "2026-11-30T10:40:51",
+  "title": "Work-based immigration",
+  "committee": "Home Affairs Committee",
+  "committees": [
+    {
+      "id": 83,
+      "name": "Home Affairs Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9997,
+      "title": "Work-based immigration",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Dr Madeleine Sumption MBE",
+      "role": "Deputy Chair",
+      "organisation": "Migration Advisory Committee"
+    },
+    {
+      "name": "Phil Smith CBE",
+      "role": "Chair",
+      "organisation": "Skills England"
+    },
+    {
+      "name": "Dame Nancy Rothwell DBE",
+      "role": "Deputy Chair",
+      "organisation": "Industrial Strategy Advisory Council"
+    },
+    {
+      "name": "Tom Younger",
+      "role": "Deputy Director (Labour Market Analysis Division) and Chief Economist",
+      "organisation": "Department for Work and Pensions"
+    }
+  ],
+  "speaker_candidates": [
+    "Business, Innovation, Science and Trade Committee member present",
+    "Chair",
+    "Tom Younger",
+    "Phil Smith",
+    "Dr Sumption",
+    "Dr Prinsley",
+    "Dame Nancy Rothwell",
+    "Antonia Bance",
+    "Mr Kohler",
+    "Matt Bishop",
+    "Bell Ribeiro-Addy",
+    "Preet Kaur Gill",
+    "Robbie Moore",
+    "Phil Smith CBE"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18380/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18380",
+  "source_sha256": "1bdd2822af527235161e359265bc67fedd7edf22756150e309d3e3ae609366a4",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

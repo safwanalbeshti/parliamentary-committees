@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18391,
+  "activity_id": 39533,
+  "document_id": 316351,
+  "meeting_date": "2026-11-26",
+  "meeting_date_display": "26 November 2026",
+  "publication_date": "2026-11-30T14:24:11",
+  "title": "Electronic Monitoring: follow-up",
+  "committee": "Public Accounts Committee",
+  "committees": [
+    {
+      "id": 127,
+      "name": "Public Accounts Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9912,
+      "title": "Electronic Monitoring: follow-up",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Permanent Secretary",
+      "organisation": "Ministry of Justice"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Chief Operating Officer",
+      "organisation": "Ministry of Justice"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Chief Executive",
+      "organisation": "HMPPS"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Director General for Probation",
+      "organisation": "HMPPS"
+    }
+  ],
+  "speaker_candidates": [
+    "Electronic Monitoring",
+    "Chair",
+    "Dr Farrar",
+    "Rupert Lowe",
+    "Jim Barton",
+    "James McEwen",
+    "Chris Kane",
+    "Mr Betts",
+    "Sarah Olney",
+    "Nick Donlevy"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18391/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18391",
+  "source_sha256": "244c7f956516c4eb2ff4b236ef13c0f2f4476cf980ec5f172f48ad5295a5c65d",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

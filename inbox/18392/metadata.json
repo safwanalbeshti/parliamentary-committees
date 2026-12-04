@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18392,
+  "activity_id": 39697,
+  "document_id": 316354,
+  "meeting_date": "2026-11-25",
+  "meeting_date_display": "25 November 2026",
+  "publication_date": "2026-11-30T14:44:45",
+  "title": "Managing the future of UK oil and gas",
+  "committee": "Energy Security and Net Zero Committee",
+  "committees": [
+    {
+      "id": 664,
+      "name": "Energy Security and Net Zero Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9414,
+      "title": "Managing the future of UK oil and gas",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Stuart Payne CBE",
+      "role": "Chief Executive",
+      "organisation": "North Sea Transition Authority"
+    },
+    {
+      "name": "Hedvig Ljungerud",
+      "role": "Director of Strategy and Policy",
+      "organisation": "North Sea Transition Authority"
+    },
+    {
+      "name": "Jack Presley Abbott",
+      "role": "Interim Director of Energy Systems Management & Security",
+      "organisation": "Ofgem"
+    }
+  ],
+  "speaker_candidates": [
+    "II",
+    "Chair",
+    "Hedvig Ljungerud",
+    "Stuart Payne",
+    "Jack Presley Abbott",
+    "Lizzi Collinge",
+    "Graeme Downie",
+    "Claire Young",
+    "Melanie Onn",
+    "Michael Shanks",
+    "Jonathan Mills"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18392/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18392",
+  "source_sha256": "bb979ce8d4511b53d83e1e2d5e3f63d121c1ddb098c352d7d3347298253018cf",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18387,
+  "activity_id": 39729,
+  "document_id": 316329,
+  "meeting_date": "2026-11-24",
+  "meeting_date_display": "24 November 2026",
+  "publication_date": "2026-11-30T13:15:03",
+  "title": "Entrepreneurship and business",
+  "committee": "Business, Innovation, Science and Trade Committee",
+  "committees": [
+    {
+      "id": 365,
+      "name": "Business, Innovation, Science and Trade Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10031,
+      "title": "Entrepreneurship and business",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Young Ambassador",
+      "organisation": "The King's Trust"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Chief Executive Officer and Group Principal",
+      "organisation": "United Colleges Group"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Chief Executive Officer",
+      "organisation": "Young Enterprise"
+    }
+  ],
+  "speaker_candidates": [
+    "Science and Technology Committee member also present",
+    "Chair",
+    "Tulasi Parmar",
+    "Sarah Porretta",
+    "Maya Ellis",
+    "Stephen Davis",
+    "Leigh Ingham",
+    "Nesil Caliskan",
+    "Sarah Edwards",
+    "Dan Aldridge"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18387/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18387",
+  "source_sha256": "d58e4892b73aa11f5f5f0eb2c3a2d90683baecfdbd4d05ddd8ecde34bacc5c36",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

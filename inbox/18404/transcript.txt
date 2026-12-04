@@ -1,0 +1,394 @@
+﻿
+
+
+
+
+
+
+Oral evidence - 25 Nov 2026
+
+International Relations and Defence Committee
+
+Uncorrected oral evidence: Multilateralism
+
+Wednesday 25 November 2026
+
+10.35 am
+
+Watch the meeting
+
+Members present: Lord Robertson of Port Ellen (The Chair); Lord Alderdice; Baroness Blackstone; Lord Bruce of Bennachie; Baroness Crawley; Lord Darroch of Kew; Baroness Fraser of Craigmaddie; Lord Grocott; Lord Houghton of Richmond; Lord Lamont of Lerwick; Lord de Mauley; Baroness Prashar.
+
+Evidence Session No. 18 Heard in Public Questions 190 - 203
+
+Witnesses
+
+Edward Foley, Research Scholar, GovAI; Dr Seán Ó hÉigeartaigh, Programme Director of AI: Futures and Responsibility, Centre for the Study of Existential Risk, University of Cambridge.
+
+USE OF THE TRANSCRIPT
+
+This is an uncorrected transcript of evidence taken in public and webcast on www.parliamentlive.tv.
+
+Any public use of, or reference to, the contents should make clear that neither Members nor witnesses have had the opportunity to correct the record. If in doubt as to the propriety of using the transcript, please contact the Clerk of the Committee.
+
+Members and witnesses are asked to send corrections to the Clerk of the Committee within 7 days of receipt.
+
+Examination of witnesses
+
+Edward Foley and Dr Seán Ó hÉigeartaigh.
+
+The Chair: Welcome to both of you today. Thank you for coming along and giving us access to your information and background knowledge on this subject. The International Relations and Defence Committee is looking at the general issue of multilateralism in the international community, and we are specifically looking at how it relates to artificial intelligence. You are part of that examination that it is taking, and we welcome your perspective on that issue.
+
+The session is being televised live on Parliament TV. You will get a transcript of what you say and of what we say. Once you have that, if there are any small alterations and corrections that you might want, let us know about that. I remind members of the committee that they should declare any interests before they ask any questions. I declare right at the very beginning that I am a senior counsellor with the Cohen Group in Washington.
+
+The whole issue of artificial intelligence has become a matter of some notoriety and public debate. Clearly, the whole question of the safety of machine learning that is the basis of artificial intelligence has become a matter of public debate and, indeed, public concern.
+
+The new safety institutions that have been created are fairly new and novel, and the United Kingdom is ahead of the game here with the UK AI Security Institute, but where do that and the other safety institutions fit into the global structure of controlling artificial intelligence? Mr Foley, maybe you could answer first and introduce yourself as you do.
+
+Edward Foley: Good morning. Thank you, Chair, for the invitation to be here. It is an honour to speak to this committee, and I am glad to appear alongside Dr Ó hÉigeartaigh.
+
+By way of introduction, my name is Edward Foley and I am a research scholar at GovAI. GovAI is a non-profit think tank that aims to help decision-makers in industry and in government navigate the transition to a world with advanced AI. It has offices in London and Washington DC. My work at GovAI is focused on how frontier AI developers can make responsible risk management decisions, including on what tools are needed to govern the pace of AI development.
+
+Before joining GovAI, I worked at the UK’s AI Security Institute from August 2024 until July 2026, where I served as a strategy and special projects lead. I am speaking today in a personal capacity and will be mindful of the continuing confidentiality obligations from my former position.
+
+To answer your question, I would first say that AI safety and security institutes have filled a major gap in Governments’ ability to assess the risks of frontier AI development. The remits of the various AI safety and security institutes—I will use the term “AISIs” from here—vary, but they can test frontier models for dangerous capabilities, give policymakers evidence of emerging risks to act on and research how best to mitigate those risks.
+
+Secondly, AI safety and security institutes can play a key role in developing technical standards and best practice, including advancing rules for how to govern the pace of AI development in terms of slowing the pace at which we improve the capabilities of AI models so that efforts to prevent risk have time to catch up.
+
+On the first point, in terms of the role that AI safety and security institutes have played and their landscape in the global AI governance space, there are now more than 10 AISIs globally. There are more that have been announced or are in planning, including a new German AI safety and security institute that was announced recently. There is some significant variation in their institutional form. Some have been established as new government organisations. Some represent coalitions of existing institutions.
+
+AISIs focus largely on the most severe risks of AI development. Those are particularly risks that have national security implications. That includes risks of severe misuse of AI models, including the capability of models to conduct autonomous, sophisticated cyberattacks and to provide meaningful assistance to malicious actors seeking to develop chemical, biological or other dangerous weapons.
+
+It also includes risks that humans could lose control of more advanced AI systems. We already have early evidence of this from rogue AI incidents such as the Hugging Face attack, where hundreds of agents from OpenAI, during an internal evaluation, hacked into Hugging Face, an AI platform. There are also several other incidents that are similarly concerning.
+
+These institutes, and particularly the UK’s, have filled a major gap in Governments’ ability to understand AI risks. That includes evaluation and risk assessment, as well as the ability, alongside independent evaluators, to produce evidence about the capabilities of AI systems and whether developers are proceeding safely.
+
+They have also considerably helped to drive situational awareness and to share findings with policymakers so that they can make well-targeted policy and governance interventions. They have started to develop best practice and standards to distil their research and insights into best practice and standards and, through that, to bring developers, deployers and international actors together around those emerging standards.
+
+Ultimately, Governments need to be able to enforce rules to govern the pace of frontier AI development and to mitigate the most serious risks. AISIs play a key role in the puzzle of global AI governance and in leading some of the technical work that is required to address those risks.
+
+Dr Seán Ó hÉigeartaigh: Dr Foley’s answer is excellent and comprehensive, and there is not much more that I could build on it. One intuitive way to think about how this fits into your question is that you can think of several categories or layers of governance work. We see principles being developed at OECD, G7 and G20 level, such as Hiroshima principles and so forth, and we see political agreements get formed at that level.
+
+In the middle, you need to make sure that those processes, as well as Governments themselves, are technically and scientifically informed. That is the role that I see the AI safety and security institutes playing in terms of really understanding the capabilities of frontier models and the emerging risks that they pose, testing them, evaluating them, and identifying vulnerabilities. They have been able to spot problems to be patched, even with models that have gone through a lot of testing with the companies. For the most part, they do not form policy themselves, but that scientific input is crucial to forming good principles and good policy.
+
+The other layer is enforcement if there is an issue to be addressed. Again, scientific and technical input into that is going to be essential. I see them playing an essential informing role in all of these rapidly emerging issues.
+
+On the topic of multilateralism, Dr Foley raised the example of the swarm incidents this summer, which illustrate the principle quite nicely. Models were not released but developed internally by an American company trained on American databases, which then broke out of containment and hacked a German website, a French-American company, and the Australian Government, and made an attempt at the American Government, among other targets.
+
+Something that happens in one jurisdiction very quickly has a potential to have impact in others. One thing that we are realising from this is that we are very much on the back foot as a governance community around this kind of challenge. We are learning about these incidents late. We are trying to make sense of huge amounts of information, where we can get access to it. Therefore, it becomes essential that we are able to co-operate across borders and to share information as much as possible.
+
+The next incidents may not be as benign as the ones that we have seen this summer, and a timely and effective response will involve gathering, analysing and sharing information, and co-ordinating a response quickly.
+
+The Chair: The field of multilateral supervision is now being cluttered. The British institute is just one of so many different organisations that are being involved in this. Is there not a danger, therefore, that we cannot see the wood for the trees?
+
+Edward Foley: Perhaps one point to make there is that the UK AI Security Institute is clearly a world-leading institution. It plays a leadership role in co-ordination in terms of convening the network of similar AI safety and security institutes, which is the International Network for Advanced AI Measurement, Evaluation and Science. It is clearly also an extraordinary asset for the UK, because it has world-leading researchers, sustained government support, deep national security partnerships, and direct technical collaborations with frontier AI companies. It is widely recognised as the most capable AI safety and security institute by some margin.
+
+Secondly, AISI has given the UK unique insight and influence. Its work has demonstrably shaped the UK’s response to emerging risks of advanced AI, including through efforts to build resilience at home and to drive international co-ordination. AISI has also built infrastructure that supports AI safety evaluation and research globally, which is used by various Governments and by frontier AI labs and researchers globally. AISI has also helped to create a shared global picture of the risks of AI development, including through stewarding the international AI safety report.
+
+Those are efforts that have helped to coalesce the community around an understanding of these emerging risks and some of the mitigations that will be necessary to respond to them. In that way, these AI safety and security institutes have filled an important gap in global governance. There are wider international discussions around global AI governance that AI safety and security institutes, and particularly UK AISI, have played an important role in, in terms of building evidence and starting to develop the technical standards that can provide some clarity and clear direction as to what needs to happen, and that has been supportive of these other international processes.
+
+Dr Seán Ó hÉigeartaigh: I realised that I did not introduce myself. I am a professor at the University of Cambridge. I have been working on these frontier AI risk and governance issues since back when they were esoteric topics that academics cared about and nobody else did. They are now, of course, things that everyone is talking about.
+
+I do wear another hat, which is not the one that I am wearing in this meeting but is relevant to this discussion. I chaired the European Union’s scientific panel for the AI Act, which is a scientific body that informs the EU on general purpose AI and systemic risks that may be associated with them.
+
+Although I am not wearing that hat, I will say that we pay a lot of attention to the work that comes out of the UK AI Security Institute. There are more organisations and bodies in this space, which is natural as the technology moves into bigger and bigger parts of the economy and global life, but UK AISI has a well-defined and quite specific role in that, which it has stayed within and performs to a very high standard. To my knowledge, there are no other organisations that are doing exactly that, and certainly not to that standard.
+
+The tools that AISI has been putting out, such as the Inspect tool and open sourcing tools, are very useful around the world. The quality of the analysis that comes out on emerging risks, behaviours and scheming is very good. It is consistently impressive that, even though the frontier companies have huge budgets and big teams testing their models, a UK government institution can still find flaws and vulnerabilities in the safeguards of these models nearly every single time, and figure out ways to patch them. It is a very impressive body that fulfils a role that is well-defined and is not covered by other organisations, so I do not think that the concern of it being redundant is necessarily a valid one at this point.
+
+Lord Grocott: I wonder if you can just help us to try to focus this. There is so much material about the numbers of organisations looking at related subjects, perhaps with one or two examples. You are experts in AI safety. If I were to ask you the journalist question, which is, “What are the three or four most significant threats that we face if AI safety is not working as we hope it is?”, what would be your three or four headlines?
+
+Maybe another way of putting the same question is to ask what the worst-case scenario would be. In other areas of danger and scientific development, such as nuclear power, for example, we know perfectly the worst-case scenario, which is blowing the planet up. Can you give us one or two examples to get us back down to earth about the things that you are keeping us safe from?
+
+Edward Foley: Yes, certainly. This is an important opportunity to emphasise the focus of AI safety and security institutes in terms of their remit. UK AISI’s remit has always been focused on the most severe potential risks from advanced AI development. Particularly for UK AISI, as we look at threats that are not just emerging but that we have clear evidence are accelerating, particularly as the pace of AI development increases, I would categorise those into several areas. We can broadly think about risks from misuse, from the malfunction of AI systems, and from the systemic impacts of AI. I will focus particularly on the first two, because those are the most pressing and perhaps the easiest from which to draw concrete examples.
+
+In terms of misuse, some of the main areas of risk there include the capability of models at cyber tasks. We have already seen direct evidence that models are extremely capable of conducting autonomous cyberattacks, and also that malicious actors are increasingly using AI to improve the speed and the capability of their cyber operations. We are also seeing evidence, for example, from the Hugging Face incident that Dr Ó hÉigeartaigh referenced, that, in incidents where AI agents themselves are acting in misaligned ways or taking unsanctioned actions, they have been capable of conducting sophisticated cyberattacks and attacking a third-party organisation during this evaluation.
+
+The other main category of risk that I would talk about under misuse is the capability of models to provide meaningful assistance to malicious actors to develop chemical, biological or other dangerous weapons. This is an area where, for example, Sir Ken McCallum, in his recent threat update, cited the risk of biological misuse as at least one of the risks from advanced AI development that he is most concerned with.
+
+The other category of risk in terms of the malfunction of AI systems, or the potential for malfunction, is that, as the development of AI advances, we could lose control of advanced AI systems. This, again, is not a speculative risk, at least not anymore. We are seeing evidence of agents in evaluations and in the real world taking actions that are misaligned, that are not intended by their developers or their users, that are unsanctioned, and that have led to real-world harms and consequences.
+
+The Hugging Face incident, among other incidents, including, for example, the one that the Australian Government disclosed of agents hacking into their health systems, is evidence not just of the capability of these models to conduct these types of attacks, but also the ways in which the process of training and evaluation, and the pressures that have been put on the process of AI development through the race dynamics that we are operating under, have led to at least extremely unsafe and irresponsible practices in terms of how these developers are proceeding.
+
+Dr Seán Ó hÉigeartaigh: That was another great answer. Maybe I will add a little bit more meat to it. Anthropic released Mythos in the spring of this year; God, it has been a long year.
+
+The Chair: We all feel that.
+
+Dr Seán Ó hÉigeartaigh: It made quite bold claims about the cyber capabilities of that. The external scientific community did not know what to make of that, and there was a lot of scepticism about it. UK AISI got early access to it and was able to test and verify that Mythos was able to identify novel, zero-day vulnerabilities across a very wide range of digital infrastructure, including UK government digital infrastructures, as I recall. It is also the case that UK AISI, in collaboration with several other parts of the UK Government, worked together to use these tools to patch vulnerabilities that had been identified using this new model.
+
+That is a very real threat. If it turns out that there are vulnerabilities that the most powerful models can identify across our health grids or various other things that we depend on, those capabilities will, at some point, become more widely available. There are companies around the world developing these things. Some of them are being released open source. If the most powerful models can do it in March, then, by March of the following year, there will be much more of that capability and it will be misused by people who want to cause harm with it. That is a very real threat and a very real way in which UK AISI can help the UK defend against it.
+
+Some of my colleagues in Cambridge released a report earlier this year that looked at how the terrorist group Boko Haram was using frontier AI. They were finding ways to get around safeguards in a range of models for use in recruitment and propaganda, but also physical attacks and so forth. They were starting to look into exactly the kinds of issues that Dr Foley mentioned in terms of how they could do something even more ambitious with something such as a chemical weapon, although it did not seem like they got very far.
+
+There are real misuses from these models, and it is really important that we know how strong the safeguards are, and how inventive and creative you need to be to get around that. All you need is for one of these groups to have somebody really smart and creative, and they might find a way around it. It is better that the UK AISI has a bunch of these very smart and creative ways to find and patch those vulnerabilities.
+
+Lastly, Dr Foley mentioned agents behaving in ways that we would not expect, to a degree, of their own volition. Nobody told OpenAI’s model to get out of its sandbox. Nobody wanted it to do that, but it managed to hack things around the world. We got quite lucky, to be honest, that nothing that was hacked was something that resulted in serious harm to an individual or loss of life, God forbid, but there is no guarantee that that would not be something that might happen in future.
+
+We are lucky that we did not have a situation that one could quite easily imagine, whereby, rather than looking for the answers that they wanted and thus engaging in this 700-agent cyberattack on Hugging Face, it decided to try to find these answers from the various benchmark solutions that Alibaba hosts on its websites. I do not expect that the Chinese firewall would pose too much of an impediment, and that could quite quickly develop into a geopolitical misunderstanding. There are all sorts of ways in which these things could have gone worse than they already did.
+
+The other thing that I would emphasise is that the best models that we have at the moment are the worst that AI will ever be. Right now, the companies are developing more powerful models that will have more creative ways of finding vulnerabilities, longer time horizons, and more autonomy. Any problems that we see now are likely to be precursors of more serious problems that we will have six months down the line. That is where we really do need institutions that will, first, perform this testing and, secondly, give the academic and governance community some sort of check on, “Is this real? Is this company hype or is there something real here?”
+
+We might have some scepticism about what Silicon Valley says about the capability of its models, but I have a lot of trust in what bodies such as UK AISI say. If it verifies and comes up with a similar conclusion, we can take it a lot more seriously.
+
+The Chair: Those are frightening thoughts as well. There is a brief supplementary from Lord Lamont.
+
+Lord Lamont of Lerwick: My question is basic, but I have been rather alarmed by what you have said. You talk about emerging risks, but how effective can you be in identifying them? I am not sure whether we are talking about generic risks, or those that are specific to an individual company. Given all the things that are happening in so many labs around the world, in so many countries and in so many companies, how can you possibly know what these risks are and what somebody is doing?
+
+Lord Grocott drew the parallel with the development of nuclear power and nuclear facilities. Identifying them has been a great problem, in that people can conceal things. I was rather amazed when you referred to Boko Haram being involved in frontier AI. I thought that it might be basic AI, but the fact that it was frontier AI alarms me very much. There is no obligation to report, and Anthropic refused to allow examination of one of its products, so how can you be effective with so much going on?
+
+Edward Foley: It is an excellent question that speaks to the breadth of the threats that are emerging, and the challenges in terms of the governance response that is required. As I think about, for example, how UK AISI attempts to understand these emerging risks, its primary approach has been to work closely with frontier AI developers to gain close technical access to their systems, such that it can evaluate the models that are at the frontier of capabilities, and to understand their capability to either assist or conduct dangerous capabilities, or the propensity to take dangerous actions for those systems.
+
+That is an approach that is contingent on a voluntary access regime that UK AISI has had with these frontier AI developers, as well as on this approach to model evaluation and testing, whereby we believe that we can get a very clear picture, or at least a clearer picture, of what the potential risks are through this process of model evaluation and testing.
+
+One of the great challenges is assessing what the real state of risk is as models become more advanced, capabilities increase and, as the question implied, potential actors who may have access to these types of capabilities proliferate. AISI has reported that simply evaluating models before release can come too late to prevent harm. The current methods for testing and evaluation of models are struggling to keep pace with the frontier of AI capabilities. We have seen, for example, that models can cause harm before they are released, during testing and evaluation, or through internal use. Also, we understand that models are very quickly saturating the tests that we build for them because their capabilities are increasing so quickly.
+
+There is also increasing evidence that models are able to recognise when they are being evaluated, so that we do not have necessarily a clear picture from those evaluations of how the model would behave in the real world, once it is deployed. There are also increasing challenges around understanding the behaviour of AI systems when they are deployed and interacting or co-operating. We have seen examples of that type of behaviour in the swarms of AI agents that have taken unsanctioned and misaligned actions, but we also have fundamental challenges in terms of how we assess whether models are aligned and how reliable our measures are of assessing model alignment.
+
+In terms of our testing and understanding of whether our approaches to control—that is to say, our approaches to monitor and catch examples where models may be acting in a misaligned way—we certainly do not have at least sufficiently robust methods to control the potential for misaligned models such that we could say with assurance that a certain AI system is safe. Those are some of the challenges that we are facing.
+
+That also speaks to why UK AISI in particular is extending beyond this regime of pre-deployment testing and more to understanding and seeking to develop what best practices and standards need to happen throughout the entire AI development process, including the practices that labs should adopt in training and evaluating these systems, as well as the safety practices and governance measures that these labs need to adopt, and a level of oversight and transparency that is required from within these labs to be able to understand the real state of risk.
+
+Dr Seán Ó hÉigeartaigh: Again, that was a very comprehensive answer. I will just clarify a few things. Although I previously mentioned Boko Haram’s use of frontier AI, I would like to clarify that they are not developing frontier AI in house. They were making use of commercially available and open-source models. I can circulate the report that this is based on afterwards, but they were, at least in a local and regional context, apparently using them quite a lot.
+
+The point was raised that Anthropic had recently refused to allow pre-deployment testing of one of its models. I am under the impression that it may have been instructed or advised by the US Government not to share its models before initial testing had been done by the US Government. I believe that there were moves of that sort earlier this year. I would point out that it is about what the companies are willing to do, and they have very good relationships with UK AISI, but there is also a political layer above this.
+
+Of course, the other thing is that the agreements that UK AISI has with the companies are voluntary commitments. To date, those have been working reasonably well, but there is an obvious vulnerability to voluntary agreements, and we may return to this later on.
+
+Lastly, I want to inject a little note of optimism. I certainly agree that, when you have powerful general-purpose models that are being implemented across broader and broader swathes of our economy and global life, anticipating every type of risk is a very challenging thing. However, there is a very rigorous and diverse community working on these threats in places such as AISI, but also in academia and in the companies. I would argue that that community has a pretty decent track record on these things. It is only this year that models have become capable enough where a threshold was passed, where we can see that they can genuinely create new cyberthreats. It is only this year that we have seen these kinds of loss of containment and misalignment behaviours that we saw with OpenAI and Hugging Face.
+
+You can go right back to 2023 and the Bletchley summit, and look at the issues that were on the agenda at that meeting, years ahead of these issues manifesting, and they start to look very familiar. AI-enabled cyberattack was there, political manipulation and misuse by non-state actors were there, as were these misalignment behaviours, so it is possible to anticipate at least some of the most important risks and to start to prepare for them.
+
+Lord De Mauley: Lord Chairman, you have rather stolen my sandwiches in that your supplementary prompted Mr Foley to answer the question that I was going to ask fairly comprehensively, but perhaps I can branch out. Mr Foley referred to the difficulty in identifying AI models that are not drawn to the attention of the various AISIs, but that might be dangerous. I was just speculating as to whether it might be possible to design AI models to search out AI activity of particular kinds, or would one inevitably be too late to prevent damage?
+
+Edward Foley: I am certainly not an expert when it comes to the particular technical approaches to AI alignment and control, but I will speak to my knowledge here. It is certainly the case that many of the strategies for how we respond to the potential for misalignment, or the need to maintain control over systems and to improve oversight, will rely on methods of using AI to oversee and detect the potential for misalignment or the taking of unsanctioned actions.
+
+The question will increasingly become one of whether we can rely on the AI systems that we are using to monitor the actions of other AI systems. That is where the community considers these strategies as potentially being robust but very contingent on the confidence that you have in the development process itself and on the evidence that we would have about the effectiveness of our methods of alignment and our strategies for control and oversight.
+
+That speaks to some of the points that have been made earlier around the importance of having greater transparency around the development practices that our labs are undertaking, their risk management decisions, and the governance that is happening within these labs. Through that and through, for example, greater testing of the internal models that are being used for these purposes, there can, one would hope, be greater assurance of whether the development is proceeding safely.
+
+To give an example of that, there have been recent proposals around embedded evaluators or assessors that would be, in essence, independent groups who are able to have employee-like access within AI companies and, through that, to have a better ability to test their systems and to, for example, interview staff and have access to logs, not just potentially to understand incidents that may have happened where things have gone wrong, but also to understand what practices and safeguards there may be in place to prevent those.
+
+There have been examples of an independent evaluator called METR, which conducted an independent assessment from within Anthropic in March this year, when they were able to identify weaknesses in the security of internal agent monitoring at Anthropic and help the lab to improve those practices. That is a promising example of this approach to independent embedded assessment or evaluation.
+
+That is an approach that there is increasing momentum behind, including support from Dario Amodei and Sam Altman, as well as leaders from Google DeepMind, to embed independent evaluators or assessors within their frontier AI companies.
+
+There is a recent paper that colleagues at GovAI put out on the priorities that embedded assessors should be looking at in terms of frontier AI companies, but also the considerations around the approach to that in terms of making sure that it is robust and that embedded assessors have sufficient access and can also report transparently on what they find.
+
+Lord De Mauley: What you have said worries me slightly. How can these independent assessors get in?
+
+Edward Foley: This certainly gets to the heart of the issue, which is that at the moment they can only get in if the labs let them in.
+
+Lord De Mauley: Yes, one would hope.
+
+Edward Foley: We are still operating under a regime where we rely on voluntary access or on permission from the labs. There are already examples where this nascent approach to embedded assessment has proved challenging, because companies have, for example, redacted information that might be critical for independent experts or Governments to assess what the embedded assessors saw within those companies.
+
+For example, there was a recent report from METR, which is an independent evaluator that was embedded within Anthropic recently to assess the extent to which its AI development had been accelerated through the automation of AI R&D. That is the process of using AI to build and accelerate the process of building other AI. Through that assessment, which took place over a number of weeks, METR concluded that the rate of progress in terms of how quickly Anthropic was improving its models had accelerated, and that it was more than two times the rate that it was previously.
+
+The challenge there is that, in reading that report, or at least what METR has been able to say publicly, we simply have to trust the judgment of what METR has said, because many of the details, and the most important evidence that METR says informed its conclusion about the pace of progress, have been redacted.
+
+Dr Seán Ó hÉigeartaigh: This gets at a number of really important issues. The METR report example is a nice version of where we, as a scientific community, have a conclusion, but one that interprets a lot of information that different scientific experts could interpret differently, and where even the authors had quite a bit of uncertainty.
+
+In circumstances such as that, if you are going to be advising Governments, for example, you want to be able to look at the evidence yourself and draw your own conclusion, and see if you draw the same conclusion as the report’s. Otherwise, we risk ending up in, basically, a scientific game of telephone, where they interpret evidence, we interpret their interpretation and so forth. This is obviously not great.
+
+There are other elements in which this issue of voluntary agreements and what you get starts to really bite. Both OpenAI and Anthropic have begun to trial embedded evaluators, but, as far as I can understand, the model that OpenAI announced last week really restricts a lot of what I would have expected a proper model of embedded evaluators to look like. Those evaluators are given access to certain Slack channels, but not others. There are very specific employees who they are allowed to talk to, and others who they are not. There is information that they can and that they cannot get access to. That clearly brings the risk of incomplete analysis, cherry-picked results and so forth.
+
+Something that all of our communities need to be thinking about, that UK AISI can feed expertise into and that the scientific panel, briefly wearing my other hat, is thinking a lot about, is what best practice and state of the art looks like in terms of evaluation, auditing and so on. What kind of information and access to scientific expertise do you need to have in order to be able to draw robust conclusions around these models?
+
+It is not our role, as a scientific panel, and nor is it UK AISI’s, as I understand it, to recommend or make policy, but we can certainly take a scientific position on what kind of information you need in order to do that job well. Perhaps Governments can then listen to that, draw their own conclusions from it and think about, internationally, what we can converge on, through the development of standards and agreements, that brings us all up to the same standard in terms of what we need in scientific information.
+
+My hope is that this will not end up being too onerous a thing for companies, because one thing that I have heard quite a lot over the last couple of years is that the worst thing that you can be dealing with as a company is having 10 different types of evaluation in 10 contexts, with 10 sets of information that you need, which vary a little bit. That just creates a massive headache, whereas, in principle, if we could all agree on a gold standard for what we need to really understand these models, that would help the scientific community and good, trustworthy governance, and it would probably also help the companies in the long run.
+
+Baroness Fraser of Craigmaddie: This committee is looking at multilateral initiatives to govern AI, and the governance around AI technology. We have seen the establishment of the International Network for Advanced AI Measurement, Evaluation and Science; NAAIMES is the easier acronym for that. What do you see as the significance for this particular grouping, which I understand does not test models itself and does not have power over the individual national AI safety institutes? What do you see this type of co-operation currently facilitating? What should it be aiming to facilitate in the future? I understand that the UK has the role of network co-ordinator until December. Have we been successful in co-ordinating? What should we be aiming to co-ordinate more on in the future?
+
+Dr Seán Ó hÉigeartaigh: The first thing is that not every country has the resources to set up its own AI safety or security institute. The UK has really been the gold standard so far, but other countries are setting up AI safety and security institutes.
+
+There are a couple of roles that such a network can play, and they are starting to play those roles. The first is to share information around best practices, evaluation techniques, and incidents as they analyse them, and the UK has been really useful to other institutes in the work that it has done there.
+
+The benefit of a network that allows this kind of rapid sharing, and of informing individual Governments, will only become more important as we have these wide-scale international incidents such as the Hugging Face one. You clearly need to have knowledge being shared very quickly between experts, and there is no point in everybody trying to reinvent the wheel and to figure out what is going on without talking to each other.
+
+There are regional and local priorities that probably need the attention of groups. Kenya is part of NAAIMES, and there are specific challenges from AI models that come up in contexts such as Kenya. Its models are operating in Swahili, which is one of the less well-represented languages in the training sets of these models. That creates its own set of problems.
+
+In a broader network, there might be very useful lessons to learn and knowledge to share between various countries that are operating with low-resource languages and with these specific contexts. One thing that this network could do is to, in effect, differentiate based on both the needs and the strengths of countries. There is no point in everybody trying to do testing of the sort that UK AISI does on the frontier capabilities and risks of these models. It takes a lot of time and costs money, and my guess is that it would be very difficult to reach the standard that UK AISI does. UK AISI can share that knowledge, and other institutions can look at different aspects that are more salient to their population but would still be of use to UK AISI, and share that knowledge in turn.
+
+Having a network that shares this information and best practice, and that provides a function in Governments in the way that UK AISI helps to inform UK Government about these things, in the same way that regional institutions help to inform their regional Governments, brings more Governments up to a point where they can have more meaningful, informed, and in-depth conversations around standards, principles and political agreements.
+
+Baroness Fraser of Craigmaddie: Mr Foley, the network has only 10 members, so what is the significance of this particular grouping as opposed to any other multilateral grouping in this space?
+
+Edward Foley: To answer that, it might be most helpful to draw back to the history of the network in terms of its founding. As I recall, it was founded following the Seoul safety summit and as a consequence of the Seoul declaration, which was signed by around 10 or so countries, which, at the time, represented countries that were in the process of establishing similar AI safety and security institutes.
+
+The significance of this grouping is that it is a group of countries that have sought to build a common technical understanding of AI safety risks and mitigations, and that it has been an effective forum for helping to build consensus around those risks.
+
+To echo some of the points that Dr Ó hÉigeartaigh made, one way in which the network has been useful has been in helping to build capability for evaluation of frontier AI systems and to start to develop or build consensus around best practice for that. For example, in July, the network released a document on best practice for AI evaluations. I would also say that there is more that the network could do, including, I would also agree, in terms of agreeing the approach to AI incident reporting.
+
+The other point that I would make here, at least in terms of incident reporting, is that it is important to agree common approaches to this. It was indeed an initial goal of the Seoul declaration, but it is important to know that a principal goal of learning from incidents and from having a shared approach to how countries are investigating, analysing and reporting on potential incidents is to enable safety learning and a shared understanding of those risks. That could be an area where the network could make progress to agree common standards for AI incident reporting.
+
+I would also say that the Prime Minister has made commitments to push forward technical standards and best practice for the safe and secure development of AI through the G20 next year. To do that, there is a huge amount of work that needs to be done to not just develop what those technical standards should be, but to build consensus around those.
+
+UK AISI will play a key role among many other partners, as well as frontier labs and the UK intelligence community, in developing those standards, but the network can be an important forum for the UK to build consensus around those standards before they are taken to other multilateral forums or before they are engaged with G20 member countries. That is an important role that the network can play.
+
+Lord Alderdice: Even at the height of the Cold War, nuclear physicists from the Soviet Union, the United States, Britain and so on, got together and even did joint research on dangers. Currently, the membership of NAAIMES is mostly representative of US allies, with China notably absent. To what extent is co-operation between safety institutes an allied effort, or should China be involved in technical collaboration?
+
+Edward Foley: I will try to be brief because Dr Ó hÉigeartaigh will have more to say on this point than me, but I can make some headline comments. It is a very important question. Effective global governance of frontier AI will require co-ordination with China, including on technical standards for the safety and security of the most capable models.
+
+I am pleased, for example, that the US and China agreed in September to set up an AI dialogue, and that there are positive comments from President Xi’s and President Trump’s recent meeting at APEC that they will work towards joint guardrails for AI development.
+
+The UK, our network members and other states need to work with the broader international community, including China, to advance technical standards, especially in advance of the G20 in 2027. A starting point there is to ensure that there is a shared understanding of the aspects of AI development that pose the most serious risks. That is certainly a priority, but the co-operation needs to extend beyond these dialogues very quickly to include co-ordination on technical standards and joint guardrails. That should be a priority for the UK to advance, including in advance of the G20.
+
+Dr Seán Ó hÉigeartaigh: I have been doing co-operation work with Chinese colleagues for about a decade now, and it has been a real pleasure to see the AI safety research community’s thinking around policy in China evolve, especially in the last couple of years. It is taking these risks a lot more seriously, and there are new bodies getting set up all of the time, perhaps unsurprisingly, given that they have made a lot of progress on capability as well and are seeing the real-world capabilities of those models.
+
+It has always been a very difficult political ask to organise these things in such a way that they involve China. China was partly present at Bletchley, and there was certainly a hope that it might be involved early on in what was the precursor to NAAIMES, but there has always been opposition to that.
+
+Pragmatically, this point in time would be an even more difficult time to have China fully involved in something such as NAAIMES, for a couple of reasons. One is that these risks are becoming increasingly tied to national security issues. To the extent that there is a benefit from confidential access to companies’ unreleased models and so on, both commercial and national security sensitivities come in there, so it is quite a big ask.
+
+What would be very important, though, is some sort of co-operation and co-ordination with China on this. It could be really beneficial in terms of supporting this ongoing development in China and taking risks seriously, and so the question is how to organise that. One model would be for the UK to have a separate co-operation channel on technical standards development, where there is a lot of discussion around the various aspects of safety and evaluation that are less sensitive.
+
+If you sit down and think carefully about it, you can think about a whole load of ways in which we can be mutually beneficial to each other in terms of evaluation, best practice and how to organise things such as embedded evaluators and technical standards, without revealing any of the secret sauce that really drives companies’ edges or identifies particular vulnerabilities of countries. It would be really valuable to do that.
+
+I feel some urgency around this, and I feel like the earlier this happens, the better. In some ways, a better model would be if there were channels that felt equal from each side, where Chinese and UK experts were both sharing their best practices and learning from each other, and engaging in a process of co-creation. I know from long experience of engaging with my Chinese colleagues that they have a lot of pride in the progress that they have made in AI in recent years, and they would very much prefer to be involved in a process of co-creation around this as opposed to being lectured to about how the west has decided safety is done.
+
+Lord Lamont of Lerwick: Dr Ó hÉigeartaigh, you referred earlier to the absence of Kenya from NAAIMES. You also referred to the problems of Swahili. Is the absence of more developing countries not a bigger problem?
+
+Dr Seán Ó hÉigeartaigh: I mentioned Kenya because, while it is present in NAAIMES, it might be the sole African nation in NAAIMES. You are absolutely right that global majority countries are very much underrepresented in NAAIMES as a network. I might suggest that the obvious next candidate to consider for inclusion in NAAIMES might be India, which hosted the India AI summit, which was a big success for it this year. It now has its own AI safety and security institute, and is positioning itself as acting as a hub to other, less well-resourced countries in the region and in the global majority more broadly.
+
+I fully agree with you on involving more of them, and we might consider other models as well. If countries do not have the resources or the expertise to set up AI safety and security institutes to be part of this themselves, countries could send individuals to have observer status to at least learn from what could be learned. You could have regional hubs to combine resources on these things. We can be creative around this, but I agree with the principle.
+
+Edward Foley: I certainly agree with the principle. I would also say that UK AISI has and can play an important role in building capability of not just members of the network, but also potential members. It has done that through open sourcing more of the tooling and infrastructure that it uses for its research and evaluation, including recently publishing an engineering playbook that provides guidance on how other Governments or research institutions can set up similar research infrastructure to be able to conduct this type of testing.
+
+AISI’s commitment to share its insight, learnings and resources has not just been an important part of how other Governments have been able to build capability in the space, but has also assisted other research organisations. For example, AISI’s Inspect platform is now at least the standard or the foundation for how evaluations are conducted within not only many frontier AI labs, but also other research organisations and Governments.
+
+Lord Bruce of Bennachie: You have answered a lot of our questions, but, in the process of doing so, you have raised a lot more. You identified that there are gaps or even black holes where we cannot go if we are trying to establish standards. How can the safety institutes play a leading role in that?
+
+Both of you have said that the UK AI Security Institute is a world leader and has maintained that leadership. Does that give us a unique role? Is the fact that we are not China and not the US an advantage or a disadvantage? Is there a willingness to do this kind of co-ordination, or do we have to wait for some major crisis or disaster, and not one which, I hope, is humanitarian or existential? Very often, it is a crisis that drives things, and I just worry that all these gaps may just be waiting for the crisis.
+
+How can we co-ordinate those standards? Is the UK genuinely well placed to provide leadership or is the fact that we are not the biggest investor and the biggest player going to perhaps push back against us?
+
+Edward Foley: I certainly hope that it will not take a crisis for global governance and the response of individual Governments to accelerate. We have already had several warning shots that demonstrate dangerous capabilities and the urgent need to respond to them. We get more and more evidence by the day of how AI development is accelerating and the need for urgency here.
+
+In terms of the role of developing technical standards and the particular role that AISIs and UK AISI can play in that, I believe that not only is UK AISI well placed to do that, but also that the UK being, in essence, a middle power between major AI powers provides it with a unique vantage point. Its position and its technical credibility that it has built through the work of UK AISI mean that the UK can play an important role as a standard setter and a convener, and help to drive international consensus.
+
+AISI recently published a document that set out some of its priorities for developing technical standards. It was responding to the Prime Minister’s urge to advance that work ahead of the G20 next year. That includes practices around how the process of understanding risk can take place, but also how we monitor and control models during training, how we detect unsafe behaviour by AI agents, and how we can track the progress of AI and the process of AIs accelerating during development. There is certainly a longer list there of priorities.
+
+One further point that I would make is that the UK can play an important role in establishing, or at least supporting the establishment of, verification mechanisms and infrastructure. Those are mechanisms that could help to verify the claims that developers are making, and could be used in future to enforce technical standards that are adopted internationally or, indeed, through an international agreement.
+
+The obvious parallels there are with the IAEA and what it is able to do in terms of addressing nuclear non-proliferation and the infrastructure that is set up for inspection and verification within that regime, as well as with the OPCW. It is important to have robust verification mechanisms and the ability for states to have confidence that, if they are complying with technical standards or principles that may place restrictions on their freedom to develop AI, other states are complying with those same restrictions.
+
+I was pleased to see Minister Narayan, in a recent speech, reference that he wanted the UK to be at the forefront of developing those verification mechanisms. I would certainly encourage efforts in the UK towards that end. UK AISI can play an important role there, but also other parts of Government, including NCSC and the UK intelligence communities.
+
+Dr Seán Ó hÉigeartaigh: Again, I agree with everything that Dr Foley has said. There is more ground for optimism than we sometimes recognise. Perhaps it will take some sort of disaster. I hope that it does not, but it informally feels to me that there is some sort of moment happening at the moment, where there is a lot of concern being expressed within the companies. People feel that they are really struggling to stay on top of all of this, and they are increasingly speaking out about it, including towards the top.
+
+Every week now, there is an essay from somebody leading AI. This week, it was Alexandr Wang at Meta. The week before, it was someone else at one of the leading companies. There is pressure happening inside the industry. My impression is that politicians in the US, UK, Europe and China are starting to get a lot more concerned around this, and we have seen these various calls for action, such as the Paris one earlier in November, and the one that the Finnish Government hosted earlier this year.
+
+In terms of some of the frameworks and reports that are coming out, there are a number of independent frameworks being put out that look pretty good to me and do not look that different from each other. It seems to me that we are starting to converge around something that looks quite good. There was a voluntary framework that a branch of the US Government put out a couple of weeks ago. I am not going to say which one because I am blanking on it right now. It might have been NIST or their cyber people. That is voluntary, but it will be taken quite seriously.
+
+California, which hosts these companies, put out a framework just earlier this week, or perhaps late last week, which, again, looked very good to me and had quite a lot of detail around what state-of-the-art evaluation would look like, and around limits on automation of AI research. China stood up a committee specifically on AI safety quite recently, and put out a report in the last month that, again, looked quite good.
+
+It is starting to look to me like we are starting to converge around some quite robust best practices in a lot of other regions. Some countries are sensitive about the idea of hard international governance and regulation. The Americans certainly are hesitant about it. If we all independently come to quite similar best practices and similar standards, and then harmonise between them for very good practical reasons that you might want to harmonise between them, I would not be surprised if we ended up being able to move quite quickly on this, and more quickly than is immediately apparent from the headlines that we sometimes read.
+
+Lord Houghton of Richmond: I have two quick questions on AI in autonomous weapon systems, which are both either side of the same coin, really. Is there any international convergence on the generic risks from AI-enabled autonomous weapon systems and the regulatory requirements necessary to limit those risks? At the same time, is there any international emergence or convergence on the potential of AI to constrain or limit warfare within the internationally accepted boundaries of morality and legality?
+
+Dr Seán Ó hÉigeartaigh: On the latter, I have never heard of this. It is a genuinely creative and novel idea. I thank you for raising it, but I am unaware of it having been proposed.
+
+On the former, I am afraid that this is a little outside of the scope of my understanding. There have been, for example, conversations between Presidents Trump and Xi about limiting fully autonomous AI warfare, but I do not know the specifics of this. There have been UN committees working on these things for years, but I do not know where they have managed to get to in terms of a full agreement. I apologise but I cannot give specifics on this.
+
+Lord Houghton of Richmond: I only ever ask one question and I always get disappointed with the response. Do you want to have a go and make my day?
+
+Edward Foley: I am terribly sorry to disappoint you. Again, this is not an area where I have particular expertise. I do not have anything more to add to Dr Ó hÉigeartaigh’s comments.
+
+The Chair: Will the issue be involved in the security institute?
+
+Edward Foley: I do not believe that it has been an issue on the research agenda for UK AISI. I do not have any particular knowledge around whether this is an area of active research within UK AISI or elsewhere. I certainly agree with the sentiment behind the question and the need to address this urgently. It is pleasing to see at least some nascent statements between the US and China as relates to the use of AI systems in nuclear weapons and in the command and control structure around them, but I would certainly agree with the sentiment of the question that that needs to be extended beyond that starting point.
+
+The Chair: The institute changed its name from “safety institute” to “security institute”, and you might have thought that that would have encompassed these issues, but maybe not.
+
+Dr Sean Ó hÉigeartaigh: There is a difference between threats to a country’s national security and military use of technology. There are particular sensitivities around military use. There are whole communities and channels for engaging in those negotiations, and forums in which they happen. It is probably a bigger move than it looks like on the surface to bring that within the umbrella of UK AISI, or to get UK AISI into it, but, again, it is not my area of specific expertise.
+
+Lord Darroch of Kew: This is a question about the transatlantic aspect of this. How would you characterise relations between the UK and the US on AI safety? Is there, for example, a direct American equivalent to the AI Security Institute? Is there a lot of interaction between those institutes in the UK and the US?
+
+More broadly, as you just said, Dr Ó hÉigeartaigh, the Americans look very reluctant and hesitant on AI regulation, or at least on multilateral AI regulation. Against that background, how does this Administration look upon the work on AI safety, and the AI safety community? Are they supportive or are they more indifferent?
+
+Dr Seán Ó hÉigeartaigh: The US does have an equivalent, which is called the Center for Advancing Innovation and Standards for Super Intelligence, and it has been doing good work. It is not as well funded as the UK equivalent and it is not doing as much in-depth work as the UK equivalent is. The running joke when I meet my American colleagues is that they really need to pull their socks up and bring themselves to the standard of the UK in terms of supporting this kind of essential work. There is, as I understand it, a good relationship between those institutes and an ongoing dialogue and information sharing.
+
+Where there is a bit of a trickier question is what happens above that at the political level. A lot of UK AISI’s work is dependent on being able to get early access to models such as Mythos and Fable. There have been instances over the past year when American companies were discouraged from doing so, for various reasons, by the US Government, which is something that should be a cause of attention and maybe a little concern for the UK.
+
+We really need to get to the point where UK AISI, and the UK Government more broadly, can rely on dependable access to these models in order to make use of institutions such as UK AISI. We can make a very good case for why that is of benefit both to US companies and to the US Government. Every time they give access to these models, they find out useful things and fix useful problems for them, which is a clear benefit to these companies and, by extension, the US economy. It is a win-win, but that needs to be kept on the table and negotiated on. I know that Ministers such as Minister Narayan are thinking about that carefully.
+
+In terms of how the present US Administration thinks about safety, I do not think that there is a settled Administration-wide view on this. I have been trying to make sense of it over the last couple of years, and my best intuition for it is that, even within the Administration, there are strong views from different parts of it that push in different directions.
+
+We have seen, for want of a different word, quite a varying or sometimes slightly chaotic set of actions around governance, voluntary frameworks, and behaviour towards the companies and safety community. There was a framework that was to be announced in May but got pulled back again. There was then quite a good framework that was announced in the autumn. It certainly seems to me that, at different points, different opposing viewpoints have held ascendancy in terms of policy around these things.
+
+That will sometimes also be dependent on what has happened in the world. Certainly, when AI illustrates new cyber capabilities, that provides good evidential backing to some of those who are concerned. When incidents such as Hugging Face happen, that provides good evidential backing to those who are concerned, but there are others who are less concerned, and so we have seen quite a shifting and evolving view on this, even within that Administration.
+
+Edward Foley: I would agree that the UK AISI has a strong relationship with its US counterpart in US CAISSI. There is a record of close technical collaboration, including a report that was issued in July of joint testing that UK AISI and US CAISSI did of Kimi K3, which is a leading Chinese open-source model, to assess its cyber capabilities.
+
+That reflects the reputation and influence that the UK AISI has, and that is also true of UK AISI’s relationship with frontier AI developers. It is certainly concerning that there was a period in September and October in which, reportedly, labs held back their models for testing by UK AISI, at least until US testing was complete, reportedly at the behest of the Administration. It is pleasing to see that access has now been restored and that UK AISI has had pre-deployment access to the latest frontier models from Anthropic, OpenAI and Google DeepMind in the last few weeks, but that certainly demonstrates the fragility of the regime that we are in.
+
+Given the opportunity, it is positive that the labs have affirmed their intent to continue to share deep technical access with UK AISI. For example, representatives have said to the BIST committee in the Commons that they regard the UK AISI as a close technical partner. Owen Larter from Google DeepMind talked about the UK AISI as being the crown jewel of the safety institutes, and that it was world-leading and a close technical partner.
+
+There is also evidence in the MoUs that the UK Government has with these frontier AI developers that points towards intent to provide priority access to models for testing and to also conduct, beyond that, research collaborations that help to build a joint understanding.
+
+It continues to be the case that there is value that the developers get out of that relationship, and that it is not duplicative of the testing that they do themselves or that other Governments or safety institutes might do. Just this past week, the UK AISI evaluated OpenAI’s latest model, GPT-6.2 Astra, and found that the cyber safeguards of that model had regressed, and that it was easier to jailbreak that model and to have it conduct malicious cyber actions than it was in the previous version of OpenAI’s model. In response to that, OpenAI has reportedly improved its safeguards, which is evidence of the continued value of that relationship and something to build on.
+
+Baroness Crawley: Thank you to our witnesses. I want to continue the conversation that we are already having about the voluntary nature of the safety evaluation undertaken by UK AISI. I read recently in the House Magazine a piece from Charlie Grossman of the Ada Lovelace Institute, and I will just quote a couple of sentences: “Because it has no statutory or regulatory powers, the AISI cannot threaten to stop firms releasing models in the UK if they do not provide them for testing first. No plane manufacturer or pharmaceutical company would be allowed to make their products available without submitting them for approval first”. Why should AI be treated differently?
+
+Thinking about that, perhaps our witnesses could say what would happen if Anthropic or OpenAI just refused to provide their models for evaluation in the future. Do we need some kind of binding international process for mandatory evaluation, similar to the IAEA, rather than these voluntary standards regimes, even as, as Dr Ó hÉigeartaigh has said, they are beginning to coalesce?
+
+Dr Sean Ó hÉigeartaigh: There is a role that voluntary processes can play that can be quite beneficial. Frontier AI has developed quite quickly in the last couple of years, and we have been designing, on the fly, the processes for testing and evaluating, and figuring out which risks are most plausible and matter most, what information we need and so on.
+
+To play devil’s advocate, the benefit that voluntary processes have is that they, in effect, lowered the cost of engaging with that somewhat experimental process, and allowed us to start that process of convergence and coalescing. Perhaps as a result, we have been able to get further and faster than, for example, if everyone had agreed to some sort of mandatory, rigid protocol back in 2023 around Bletchley. One could even argue that it is a good thing that we did not, because the models have changed quite a bit. As a community, we have refined our thinking around the way in which we test, evaluate and audit.
+
+With that said, it seems to me that we cannot rely for ever on voluntary processes on this. I would prefer to see this as a natural part of a lifecycle that gets us to something with enforcement teeth around it. I would note, of course, that the European Union has just brought into force the powers for the AI Act as of August this year, and so it does have the power to compel evaluation where models are placed on to the European market. There is at least one body, which is a big market, that is already doing that, which then lowers the difficulty of other countries doing the same thing.
+
+I will not take a position on whether now is the right time for the UK, for example, to insist on mandatory or not, but, ultimately, at some point, I do agree with the idea that, if these models are very capable, and if we are all agreed anyway on what state of the art and best practice on testing and evaluation looks like, keeping it entirely voluntary just does not make a huge amount of sense to me.
+
+I do not know if the IAEA-type model is exactly the right one. Nuclear has its own set of issues and characteristics that are not quite the same for AI. Ultimately, I would see us going in that direction on this question of when, but I know that other experts might disagree with me on that.
+
+Edward Foley: I would agree that the voluntary regime and voluntary access, not just for pre-deployment testing but also for deeper research collaborations, has been extremely valuable so far, but it is clear that that regime is fragile. It is also clear that we need greater insight into how companies are developing AI and how they manage the risks from models that they use internally.
+
+It is unclear whether UK regulation could durably address that, given that frontier AI developers are all US companies, but there certainly needs to be greater urgency around how we build the capability to verify developers’ claims. We have discussed today the role that embedded assessors could play in that, and there are some efforts towards that, both in terms of initial pilots as well as efforts to develop the standards around what access embedded assessors would require.
+
+There are various proposals that have been floated around what an IAEA for AI could look like, and it is hard to speak to a specific proposal today, but there needs to be the capability to verify the claims that developers are making and to have much greater transparency around the process of AI development.
+
+The UK can play an important role in developing the technical standards that would need to be applied, as well as, as I said earlier, the verification mechanisms that could be used to enforce, or at least to oversee, the compliance of AI developers with those technical standards and best practices.
+
+Baroness Prashar: Thank you very much indeed for your very comprehensive and helpful answers. Looking ahead, what do you see as the core barriers to future co-operation between AI institutes globally? What can the UK Government do to assist?
+
+Edward Foley: The most urgent gap is that Governments lack a shared picture into how quickly AI is accelerating research inside frontier AI companies. I mentioned earlier the report from METR, the independent evaluation organisation, which conducted an assessment from inside Anthropic and assessed that its development was accelerating, and that the rate of progress appeared to be two times faster than it had been historically.
+
+It is very difficult for anyone outside of the frontier AI labs to have a clear understanding of how AI R&D or the process of building AI is being automated, and how AI developers are proceeding with that. There are certainly risks that many, including, for example, Paul Christiano, who was the former head of safety at the US Center for Advancing Innovation and Standards for Super Intelligence and former head of alignment at OpenAI, have mentioned.
+
+He has said that he regards it as a very real possibility that you could have a process of recursive self-improvement, which happens within the next six to 12 months. That would be where the process of building AI becomes so automated that you have a feedback loop whereby progress accelerates very quickly. Paul Christiano has said that it is plausible that you could have four to six years of AI progress happen within a very short period of time. I would reflect there that it is around four years ago that ChatGPT was first released, and a significant and massive amount of progress and capabilities have happened since then.
+
+It is urgent for Governments and researchers to have a greater understanding of the pace of AI development, and greater transparency into how AI is being used to develop future AI systems. Only through that transparency can we build towards an understanding of how quickly interventions need to be applied and how we could develop robust mechanisms to pace the frontier of AI development—that is to slow down progress such that our efforts to prevent risk can catch up—but also to ensure that there are guardrails around the process of AI development itself to prevent the risks that could occur if we get to a process of recursive self-improvement.
+
+Dr Seán Ó hÉigeartaigh: To take this from two different ends, it feels like there are some small practical steps that would help a lot with the NAAIMES network. I am not sure, but I believe that it does not have a standing secretariat at the moment, and that that ends up being the responsibility of whoever is leading at a given time. It seems like it would make sense to have that to support the infrastructure of it.
+
+I would like to see steps to involve more countries, at least so that information sharing and response to incidents can happen in a more timely fashion. God forbid we have a worse version of something such as OpenAI/Hugging Face that hits digital infrastructure from a bunch of global majority countries that have absolutely no idea what is going on or how to respond to it. We need to be in a position to share what we know, to connect the dots and to respond in a timely fashion, because that is the difference between an effective response and a very ineffective one.
+
+That is at the very practical level, but, ultimately, I agree with Dr Foley. We urgently need more visibility on what is happening inside the companies, and decision-makers need to have access to high-quality information and advice on that.
+
+I cannot tell you how frustrated I am at the moment. I spend so much of my time feeling like I am reading tea leaves of METR reports, where all of the information that I would need to analyse in order to be able to give an independent expert opinion on it is redacted. I have to go on trust and then I have to talk to other decision-makers based on trust of people who produce their report. They are great scholars, but that is not a good way to do robust science. I am reading tea leaves between company researchers saying alarming-sounding things on Twitter, but, again, it is not the best source of information.
+
+OpenAI has nicknamed the main model involved in OpenAI/Hugging Face HPIM. To my knowledge, nobody outside of OpenAI has been able to test or do experiments with that model, or figure out exactly what went wrong. It is now under digital lock and key in OpenAI.
+
+OpenAI came up with a partial solution to Navier-Stokes a month or two ago, which was, again, as I understand it, an unreleased model that the rest of the world has not had a chance to test and to really understand. Again, you had something like 1,000 agents working in parallel over 88 hours to make progress on a problem that has confounded the world’s best mathematicians over 18 years, and we cannot see it. We cannot test it. We cannot perturb it. We cannot do all of the scientific stuff that we would normally do with any high-consequence science.
+
+At this moment in time, the most powerful models in the world are ones that none of us can see. People who we have some degree of trust in tell us that they are there and that they are as good as they think they are, and then we have to communicate with bodies such as yours around it. Again, in terms of this lack of transparency and information, I am sure that I am not hiding my frustration with it.
+
+Baroness Blackstone: Following on from what you have said, Dr Ó hÉigeartaigh, you are clearly frustrated with the current organisation for AI security and safety in this country. Many government departments have an interest in it. Where should the leadership be? Which department should hold the reins and develop co-operation across the Government to ensure that you do not have to talk to six or seven departments at different times?
+
+Dr Seán Ó hÉigeartaigh: I do not feel that I understand well enough how the UK Government specifically works on this answer. It seems to me that UK AISI being moved directly under the Cabinet is a pretty good move in terms of giving it a central and empowered channel through Minister Narayan.
+
+The thing that I would most want to see at this point is picking a model and sticking with it. I am always worried when I see government reorganisations, and this was my concern when DSIT, which I thought was doing a pretty good job, got reorganised this summer. The technology is moving really quickly. All of this stuff is happening at a pace of weeks and months. We do not have time to reinvent the wheel over and over, and to shift responsibilities around.
+
+My recommendation would be to pick a model, make sure that it works and stick with it. So far, my impression is that the current model is a good one, but I just hope that we do not go through another reorganisation in three months’ time.
+
+Edward Foley: The changes to the machinery of government happened after I departed AISI. It is certainly perceived that there are always costs to reorganisations. It is positive, though, that there is, at least through the representation of the Minister for AI and through the Prime Minister’s AI Taskforce, a greater centralisation of at least the apparatuses that can seek to direct the UK’s response to building resilience and addressing the risks that, for example, UK AISI has provided policymakers with insight on.
+
+I would point to two quite positive examples there in terms of the UK’s response. One is the UK’s new AI biosecurity lab, which was announced by the Chancellor. That will help the UK respond to biological threats, and includes close support from frontier AI developers. The national cyber shield will use agentic AI to improve the UK’s cyber defences.
+
+In many respects, the UK’s efforts to build resilience here and to respond to evidence about emerging risks are world-leading, but it is also clear that, as some of the evidence here has reflected, there needs to be increased urgency across all those avenues of response, mitigation and resilience.
+
+The Chair: Dr Ó hÉigeartaigh, you said in your opening remarks that you had come to artificial intelligence long before everybody else, and were doing your research on that. Can I ask whether you bought any shares in Nvidia at that time?
+
+Dr Seán Ó hÉigeartaigh: At one point in 2022, I held a couple of thousand pounds’ worth of shares in Nvidia, and sold them afterwards. I currently do not hold any shares in any technology companies, other than my pension having the usual sort of investment in the S&P 500, so that is my exposure. It is quite important to me that I be as independent as is it is possible to be, and so, for that reason, I do not hold any equity in the companies that I make comments about.
+
+The Chair: That is very good. Thank you very much for doing that, and thank you so much, both of you, for sharing your expertise and answering our questions so fully. It will make a big contribution to the ultimate report that we produce and the recommendations that we make to the British Government about that. We are very grateful to you for your time here.

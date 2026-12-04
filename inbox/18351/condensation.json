@@ -1,0 +1,774 @@
+{
+  "schema_version": 1,
+  "source_id": 18351,
+  "source_sha256": "cce6c98afc7b1608360f1a756a77406094961c63a534c2b51c43e4ce6b701583",
+  "title": "Digital trade rules: a useful start, but will businesses use them?",
+  "label": "25 November 2026 · E-commerce agreement",
+  "summary": "Witnesses said the e-commerce agreement could make it easier for UK businesses, especially smaller ones, to trade with more countries using electronic documents and payments. They saw value in moving ahead despite objections from some countries, but stressed that the agreement leaves out difficult rules on data and software. Their strongest practical warning was that signing agreements achieves little unless governments help businesses use them.",
+  "speakers": [
+    {
+      "label": "Chair",
+      "name": "Lord Johnson of Lainston",
+      "role": "Chair of the committee",
+      "kind": "chair"
+    },
+    {
+      "label": "Baroness Bi",
+      "name": "Baroness Bi",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Neil Ross",
+      "name": "Neil Ross",
+      "role": "Head of Practice for Tech, Media, and Telecoms, Public First",
+      "kind": "witness"
+    },
+    {
+      "label": "Chris Southworth",
+      "name": "Chris Southworth",
+      "role": "Chair, International Centre for Digital Trade and Innovation",
+      "kind": "witness"
+    },
+    {
+      "label": "Lord Hannay of Chiswick",
+      "name": "Lord Hannay of Chiswick",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Lord McDonald of Salford",
+      "name": "Lord McDonald of Salford",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Ana Peres",
+      "name": "Ana Peres",
+      "role": "Assistant Professor in Law, University of Sussex",
+      "kind": "witness"
+    },
+    {
+      "label": "Lord Anderson of Swansea",
+      "name": "Lord Anderson of Swansea",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Lord German",
+      "name": "Lord German",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Baroness Anelay of St Johns",
+      "name": "Baroness Anelay of St Johns",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Lord Stevenson of Balmacara",
+      "name": "Lord Stevenson of Balmacara",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Baroness Bonham-Carter of Yarnbury",
+      "name": "Baroness Bonham-Carter of Yarnbury",
+      "role": "Committee member",
+      "kind": "member"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "WTO",
+      "definition": "The World Trade Organization, where member governments negotiate trade rules and settle trade disputes."
+    },
+    {
+      "term": "bill of lading",
+      "definition": "A shipping document that records goods being carried and helps establish who can claim them."
+    },
+    {
+      "term": "moratorium",
+      "definition": "An agreement not to do something for a period of time; here, not to charge customs duties on electronic transmissions."
+    },
+    {
+      "term": "source code",
+      "definition": "The instructions written by programmers that make software work."
+    },
+    {
+      "term": "customs duties",
+      "definition": "Taxes charged when goods cross a border."
+    }
+  ],
+  "chapters": [
+    {
+      "title": "What businesses might gain",
+      "takeaway": "The agreement extends basic digital trading rules to more markets, but smaller businesses may need help to use them.",
+      "turns": [
+        {
+          "speaker": "Baroness Bi",
+          "text": "What new opportunities or limits does this agreement create for UK businesses?",
+          "evidence": [
+            {
+              "source_turn": 2,
+              "quote": "In practical terms, what new opportunities, obligations or constraints do you think the agreement creates for UK businesses?"
+            }
+          ]
+        },
+        {
+          "speaker": "Neil Ross",
+          "text": "It extends rules for things such as electronic signatures and payments to markets where we don't already have similar agreements, notably the Gulf states and China. That could make it easier to sell goods and services abroad.",
+          "evidence": [
+            {
+              "source_turn": 4,
+              "quote": "Digital trade provisions, largely speaking, allow you to take advantage of non-discrimination clauses, electronic signatures, e-payments and various other digital systems to sell goods and services abroad."
+            },
+            {
+              "source_turn": 4,
+              "quote": "expands these to a whole host of markets where we do not currently have such agreements, most notably the Gulf states and China."
+            }
+          ]
+        },
+        {
+          "speaker": "Neil Ross",
+          "text": "Smaller businesses could benefit most, particularly if AI helps them handle paperwork. But many assume exporting is too difficult. Government and business groups will have to show them what's possible.",
+          "evidence": [
+            {
+              "source_turn": 4,
+              "quote": "the advent of AI and AI agents being able to much more effectively streamline those paper and compliance processes means that smaller businesses in particular can take advantage of these provisions."
+            },
+            {
+              "source_turn": 4,
+              "quote": "Most businesses tend to look at international trade and think, “It’s not really for me; this will be too difficult”. The Government and business groups will need to do a lot of legwork"
+            }
+          ]
+        },
+        {
+          "speaker": "Baroness Bi",
+          "text": "Might larger businesses be quicker to take advantage?",
+          "evidence": [
+            {
+              "source_turn": 5,
+              "quote": "do you think that big businesses will take advantage of this agreement?"
+            }
+          ]
+        },
+        {
+          "speaker": "Neil Ross",
+          "text": "Larger firms have often found their own ways to operate in these markets. Small and medium-sized firms are more likely to find a new opportunity, if someone helps them spot it. The UK hasn't always been as effective as the EU at explaining trade agreements to businesses.",
+          "evidence": [
+            {
+              "source_turn": 6,
+              "quote": "Big businesses will largely have their own agreements."
+            },
+            {
+              "source_turn": 6,
+              "quote": "It is largely the smaller and medium-sized businesses that are the ones most likely to find an opportunity here. The question is whether we can help them to find it."
+            },
+            {
+              "source_turn": 6,
+              "quote": "The EU puts a lot of effort into socialising its trade agreements with its businesses, which can sometimes be more effective than what we do here in the UK."
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Southworth",
+          "text": "This makes digital trade easier and more predictable, but using it means changing familiar paper-based ways of working. The agreement sets a basic level of rules across many countries; it doesn't meet everything the UK wants.",
+          "evidence": [
+            {
+              "source_turn": 7,
+              "quote": "it makes digital trade easier, more predictable and more secure for companies in general."
+            },
+            {
+              "source_turn": 7,
+              "quote": "what we are doing here is making a big transition away from very traditional paper-based processes to very different ways of doing business that are much faster. That needs a behavioural change, a mindset change and a process change."
+            },
+            {
+              "source_turn": 7,
+              "quote": "the WTO agreement raises the baseline for a large swathe of the world—all our trading partners in various forms—which is a good thing. It will never meet all the objectives and ambitions of the UK"
+            }
+          ]
+        },
+        {
+          "speaker": "Lord Hannay of Chiswick",
+          "text": "How much trade is already done electronically, and how fast is that changing?",
+          "evidence": [
+            {
+              "source_turn": 8,
+              "quote": "Can any of the three of you give a rough order of magnitude for the trade that is being done now through e-commerce as a proportion of overall world trade?"
+            },
+            {
+              "source_turn": 8,
+              "quote": "could you give an order of magnitude of that growth in recent years and its likely continuation?"
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Southworth",
+          "text": "I can't give an overall share here, but take the bill of lading, a shipping document. A few years ago, about 1% to 2% were electronic; now it's 15%. Adoption is much higher among the biggest shippers of bulk commodities. Progress is real, but most companies still aren't using what's available.",
+          "evidence": [
+            {
+              "source_turn": 10,
+              "quote": "Only a fraction of companies are leveraging the agreements and leveraging the laws, policies and frameworks that we have in the UK"
+            },
+            {
+              "source_turn": 10,
+              "quote": "the usage of electronic bills of lading has gone up from an average of 1% to 2% a few years ago to 15%, and is climbing like a hockey stick. There is a much larger adoption rate in commodity bulk trade, which is up around 60% to 70% across the biggest shippers."
+            }
+          ]
+        },
+        {
+          "speaker": "Lord McDonald of Salford",
+          "text": "Does this agreement create something new, or mainly bring existing practices together?",
+          "evidence": [
+            {
+              "source_turn": 11,
+              "quote": "to what extent does this agreement mainly consolidate existing practice? What is actually new in this agreement?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ana Peres",
+          "text": "The new feature is its reach: 67 countries have accepted the text and the interim arrangement. It focuses on making trade easier through electronic contracts, signatures and documents, and less customs paperwork. It doesn't chiefly regulate the trade in digital technologies themselves.",
+          "evidence": [
+            {
+              "source_turn": 12,
+              "quote": "the UK already has free trade agreements and digital economy agreements with selected partners but no agreement that reaches this scale of participation, where 67 countries have accepted the final text of the agreement and the interim arrangement."
+            },
+            {
+              "source_turn": 12,
+              "quote": "The first is the facilitation of trade through digital technologies and the other one is the regulation of the trade of digital technologies itself. This agreement focuses on the first area; it is about facilitating trade and covers how to use digital technologies in contracts with electronic signatures and electronic documents, and also how to cut red tape in customs procedures."
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Southworth",
+          "text": "The agreement's rules are less ambitious than some of the UK's other deals. But companies already trading electronically show what might be gained: in case studies, we've seen large cuts in costs and border delays. The challenge is extending those gains beyond the firms already doing it.",
+          "evidence": [
+            {
+              "source_turn": 13,
+              "quote": "This agreement is, as I said, a very low baseline for the UK. It by no means goes anywhere close to the UK-Singapore Digital Economy Agreement, the UK-India digital economy agreement or the UK-GCC digital economy agreement."
+            },
+            {
+              "source_turn": 13,
+              "quote": "there are at least 50-plus case studies and use cases of companies that are transacting digitally, and the results are dramatic. We are seeing 80% reductions in transaction costs; 80% reductions in cross-border processing times, which means fewer delays at the border"
+            },
+            {
+              "source_turn": 13,
+              "quote": "The challenge is to scale those benefits across all businesses so that everybody can benefit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why some countries object",
+      "takeaway": "Countries outside the agreement have different concerns, from how WTO decisions are made to who benefits from the rules.",
+      "turns": [
+        {
+          "speaker": "Lord Anderson of Swansea",
+          "text": "Why have some countries objected, and why did the UK join an agreement that doesn't include everyone?",
+          "evidence": [
+            {
+              "source_turn": 15,
+              "quote": "Were those objections in principle or to particular elements of the agreement? Is there any prospect of movement on the part of those five countries? Given all the advantages you just outlined, why did the UK think it proper to join this partial agreement?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ana Peres",
+          "text": "The objections differ. India opposes this kind of agreement among only some WTO members on principle; it wants talks involving all members. The US has raised questions about how the agreement would fit within the WTO and who would administer it.",
+          "evidence": [
+            {
+              "source_turn": 16,
+              "quote": "For India it is a matter of principle; it objects to open plurilateral agreements at the WTO in general and thinks that we should pursue the multilateral route"
+            },
+            {
+              "source_turn": 16,
+              "quote": "The US has, more recently, also voiced a list of concerns: the involvement of the secretariat, the role of the new committee, the relationship between this new committee on e-commerce and the existing committees in the WTO, budget issues, and the role of the WTO director-general as a depository of the ratifications of this agreement."
+            }
+          ]
+        },
+        {
+          "speaker": "Ana Peres",
+          "text": "Brazil, Turkey and Indonesia have questioned whether the deal does enough for countries still developing their digital economies, rather than favouring established players and big companies. The US also wants to retain freedom to set its own rules on AI, data and software.",
+          "evidence": [
+            {
+              "source_turn": 16,
+              "quote": "Brazil, Turkey and Indonesia, for example, are voicing concerns about the development dimension of this agreement. They feel that the agreement does not do enough to promote the digital economy in those countries that are still lagging behind, and that there is a disproportionate balance here favouring those countries and big companies that already participate in the digital economy."
+            },
+            {
+              "source_turn": 16,
+              "quote": "The US Government believe that they need to preserve policy space to regulate pressing issues such as AI data, algorithms and source code"
+            }
+          ]
+        },
+        {
+          "speaker": "Lord Anderson of Swansea",
+          "text": "With so many different objections, will it be difficult to bring the agreement fully into the WTO?",
+          "evidence": [
+            {
+              "source_turn": 17,
+              "quote": "there is not one concern but a multiplicity of various concerns. This suggests that it will perhaps be very difficult to make the move to incorporation within the WTO. Is that fair?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ana Peres",
+          "text": "Yes. It raises unresolved questions about how WTO members can negotiate and what form agreements should take when countries can't agree on a traditional treaty.",
+          "evidence": [
+            {
+              "source_turn": 18,
+              "quote": "Yes. The agreement is exciting for us trade lawyers because it basically raises questions about how to negotiate agreements in the WTO and what the legal outcomes are that we should expect from now on because of the geopolitical scenario: should we still wait for traditional treaties as we know them, or should we focus on creative solutions, both in procedures and legal outcomes?"
+            },
+            {
+              "source_turn": 18,
+              "quote": "we unfortunately do not yet have the answers to."
+            }
+          ]
+        },
+        {
+          "speaker": "Lord Hannay of Chiswick",
+          "text": "Could some objections be bargaining tactics? Might evidence that businesses benefit persuade governments to change their minds?",
+          "evidence": [
+            {
+              "source_turn": 19,
+              "quote": "the objectives of those who do not want to sign up are simply attempts—fairly classical in the WTO, given the unanimity requirement—to achieve leverage to shift their position?"
+            },
+            {
+              "source_turn": 19,
+              "quote": "Do you think a lot of the objections will simply be washed away by the evidence that e-digital trade is good both for sellers and buyers?"
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Southworth",
+          "text": "In my view, much of this is about WTO politics, not opposition to digital trade: countries blocking this deal also promote digital trade elsewhere. I don't think major agreements can advance without changes to the WTO's decision-making. Meanwhile, technology is moving faster than the rules.",
+          "evidence": [
+            {
+              "source_turn": 20,
+              "quote": "In many ways, this has nothing to do with digital trade. Ultimately, the bottom issue here is the lack of reform at the WTO."
+            },
+            {
+              "source_turn": 20,
+              "quote": "All the countries you named are promoting digital trade outside the WTO, so this is purely about WTO politics."
+            },
+            {
+              "source_turn": 20,
+              "quote": "we simply will not be able to move forward on any sizeable agreements until the reform question is addressed."
+            },
+            {
+              "source_turn": 20,
+              "quote": "Technology is moving so fast and the rules are so far behind the market"
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "If countries that haven't signed are already introducing electronic customs documents, does staying outside actually make much difference?",
+          "evidence": [
+            {
+              "source_turn": 21,
+              "quote": "Are India, Brazil, Turkey and whichever other countries did not sign the e-commerce agreement implementing e-commerce customs documentation, et cetera?"
+            },
+            {
+              "source_turn": 23,
+              "quote": "So does it make a practical difference that they have not signed the e-commerce agreement?"
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Southworth",
+          "text": "Those countries are using electronic customs documents. But smaller firms and less-developed countries need common rules most. Large economies shouldn't prevent them from taking part while moving ahead themselves.",
+          "evidence": [
+            {
+              "source_turn": 22,
+              "quote": "They are."
+            },
+            {
+              "source_turn": 24,
+              "quote": "The biggest beneficiaries of digital trade are small companies—SMEs—and the least developed countries are the smallest."
+            },
+            {
+              "source_turn": 24,
+              "quote": "it is not fair for the bigger economies, especially the G20, to prevent their ability to participate properly in a digital trade environment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How this deal fits with others",
+      "takeaway": "Witnesses preferred rules shared by as many countries as possible, while allowing more ambitious deals between willing partners.",
+      "turns": [
+        {
+          "speaker": "Chair",
+          "text": "Does this agreement add anything where the UK already has a more detailed digital trade deal, such as with Singapore?",
+          "evidence": [
+            {
+              "source_turn": 25,
+              "quote": "Is it necessary between countries that already have digital agreements? For example, does this make a difference to our relationship with Singapore on digital trade?"
+            }
+          ]
+        },
+        {
+          "speaker": "Neil Ross",
+          "text": "I don't believe it changes that relationship. Its value is breadth: trade negotiations don't always produce the rules countries want, so getting basic provisions across many markets matters.",
+          "evidence": [
+            {
+              "source_turn": 26,
+              "quote": "I do not believe it does."
+            },
+            {
+              "source_turn": 26,
+              "quote": "there is no guarantee that you will necessarily get them in a negotiation, so the real benefit of WTO-style agreements—this kind of agreement—is their breadth, and expanding those still quite basic provisions to a very broad range of countries."
+            }
+          ]
+        },
+        {
+          "speaker": "Lord German",
+          "text": "Does making deals among willing countries mean giving up on rules for everyone?",
+          "evidence": [
+            {
+              "source_turn": 27,
+              "quote": "does plurilateralism mean that we are going to give up on multilateral approaches—in other words, move out of the current system into a new one—or should the search go on to try to find a rules-based approach that applies to everyone?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ana Peres",
+          "text": "No, but the WTO must find new ways to work. This deal covers both goods and services and needs countries to cooperate on how rules are put into practice. Earlier deals among smaller groups don't offer a complete model for it.",
+          "evidence": [
+            {
+              "source_turn": 28,
+              "quote": "No, it is not the end of the road, but it shows us that we need to change how things are done in the WTO."
+            },
+            {
+              "source_turn": 28,
+              "quote": "The difference—the big novelty—with this e-commerce agreement is that it has rules on both goods and services, and those rules imply bigger changes than just changing singular entries in members’ schedules of concessions. They require institutional arrangements and co-operation."
+            },
+            {
+              "source_turn": 28,
+              "quote": "We cannot rely on past experiences to show us the way ahead"
+            }
+          ]
+        },
+        {
+          "speaker": "Lord Hannay of Chiswick",
+          "text": "Should the UK insist that countries join this agreement when negotiating with them, rather than arranging separate digital trade deals?",
+          "evidence": [
+            {
+              "source_turn": 33,
+              "quote": "Should the UK be switching the way it deals with digital commerce in bilateral negotiations and simply say to the partner it is dealing with, “Either you sign an e-commerce agreement or there is no agreement”, rather than trying to cobble together a separate one"
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Southworth",
+          "text": "One set of rules for everyone would be best for business. Since countries currently disagree, a deal among many willing countries is the next-best option. But we shouldn't insist on this agreement instead of seeking stronger rules with partners willing to go further.",
+          "evidence": [
+            {
+              "source_turn": 34,
+              "quote": "one set of rules for business is always the best option."
+            },
+            {
+              "source_turn": 34,
+              "quote": "Plurilateral is the second-best option. As many countries as possible—a coalition of the willing—is the pragmatic approach."
+            },
+            {
+              "source_turn": 34,
+              "quote": "In terms of the ECA, deal or no deal, that is not completely fair. When it comes to countries like Singapore, India, Australia or the US, we are always going to want more."
+            },
+            {
+              "source_turn": 34,
+              "quote": "I do not think you can force it on countries."
+            }
+          ]
+        },
+        {
+          "speaker": "Lord Anderson of Swansea",
+          "text": "Are businesses in countries that object putting pressure on their own governments to join?",
+          "evidence": [
+            {
+              "source_turn": 39,
+              "quote": "pressure on those defaulting Governments from their own business."
+            }
+          ]
+        },
+        {
+          "speaker": "Ana Peres",
+          "text": "There is business demand for digital tools in countries such as Brazil. But those governments also want control over their own policies, particularly when dealing with large US companies. That makes the question more complicated than whether businesses find digital trade useful.",
+          "evidence": [
+            {
+              "source_turn": 40,
+              "quote": "We have lots of initiatives from companies in Brazil pushing for a digital economy and digital tools."
+            },
+            {
+              "source_turn": 40,
+              "quote": "These companies and the Brazilian Government regard policy space as a matter of sovereignty against the big companies from the United States, so we also have to factor in geopolitics and rivalry."
+            },
+            {
+              "source_turn": 40,
+              "quote": "Yes, for the companies inside those countries it is quite dynamic."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The risks and the missing rules",
+      "takeaway": "Moving ahead has diplomatic risks, but witnesses worried more about inaction and about important issues the agreement leaves unsettled.",
+      "turns": [
+        {
+          "speaker": "Baroness Anelay of St Johns",
+          "text": "Does joining a deal that doesn't include all WTO members create risks for a UK committed to shared international trade rules?",
+          "evidence": [
+            {
+              "source_turn": 41,
+              "quote": "what are the risks for us in ploughing ahead with something that is not multilateral and is not necessarily the normal rules-based trade version of the WTO system?"
+            }
+          ]
+        },
+        {
+          "speaker": "Neil Ross",
+          "text": "It could upset diplomatic partners or affect other talks. But the UK's services-focused economy needs reliable rules across countries. We should pursue the gains from this deal while continuing to work towards wider agreement.",
+          "evidence": [
+            {
+              "source_turn": 42,
+              "quote": "There is always a risk that you upset some of your diplomatic partners and you roll back discussions in other areas."
+            },
+            {
+              "source_turn": 42,
+              "quote": "The UK, because of the structure and nature of our economy, and particularly because of our very services-focused and quite internationally-outlooking way of doing things, needs to fully embrace a rules-based order."
+            },
+            {
+              "source_turn": 42,
+              "quote": "We all hope that at some point we will get back to a more multilateral way of doing things"
+            },
+            {
+              "source_turn": 42,
+              "quote": "we have to lean into the positives and the upsides."
+            }
+          ]
+        },
+        {
+          "speaker": "Ana Peres",
+          "text": "Doing nothing is a bigger risk. The UK could help keep this process open so other WTO members can join and influence it. But this should be a starting point: a broader digital agreement would also have to address data and AI.",
+          "evidence": [
+            {
+              "source_turn": 47,
+              "quote": "There are risks, but we need to weigh them against the risk of doing nothing, and the risk of doing nothing is way higher."
+            },
+            {
+              "source_turn": 47,
+              "quote": "The UK can promote or advocate for some guardrails to ensure that this process continues to be transparent, open and inclusive so that any WTO members can join and influence the process at any point."
+            },
+            {
+              "source_turn": 47,
+              "quote": "We still need a broader, more ambitious agreement to cover issues such as data, AI, data transfer and data localisation."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "Why is the moratorium on customs duties for electronic transmissions so important? What would happen if countries started charging them?",
+          "evidence": [
+            {
+              "source_turn": 48,
+              "quote": "How serious would it be if people started trying to charge customs duties on e-commerce activities? How would that work?"
+            },
+            {
+              "source_turn": 48,
+              "quote": "I have always slightly wrestled with why it is such an important issue"
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Southworth",
+          "text": "There's no established way to impose those duties. Electronic transmissions could include emails, designs and other digital material, not just videos. I think opening the door to taxing them would be a major risk for the UK's services economy and would especially hurt the smallest and poorest.",
+          "evidence": [
+            {
+              "source_turn": 49,
+              "quote": "There is no established implementation mechanism for applying customs duties on electronic transmissions. “Electronic transmissions” is effectively anything digital. It is not just videos and web content but email, design, IP going through email and everything. Anything digital can be taxed."
+            },
+            {
+              "source_turn": 49,
+              "quote": "From a services economy point of view, for us that is a huge risk"
+            },
+            {
+              "source_turn": 49,
+              "quote": "the ones who will be penalised are the poorest and smallest."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "What is the main weakness of this agreement that we should examine further?",
+          "evidence": [
+            {
+              "source_turn": 50,
+              "quote": "If you had one negative each about this agreement or a particular area on which you think we should do further scrutiny, what would that be?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ana Peres",
+          "text": "Its lack of ambition. I understand why: rules on AI and the movement and storage of data raise more politically difficult questions.",
+          "evidence": [
+            {
+              "source_turn": 51,
+              "quote": "I think it is the lack of ambition, but I understand that is because it is different trying to regulate these issues of AI, data localisation and free flow of data that are more sensitive and have more political debate around them."
+            }
+          ]
+        },
+        {
+          "speaker": "Neil Ross",
+          "text": "I'd also point to the absence of rules on data moving between countries or requirements to store it locally. There's no protection for source code, either. Those are significant omissions in a digital trade agreement.",
+          "evidence": [
+            {
+              "source_turn": 52,
+              "quote": "there are the lack of data localisation and data flows provisions, and then the fact that there is no protection for source code. To me those are significant drawbacks."
+            },
+            {
+              "source_turn": 52,
+              "quote": "Those are often the minimum things you would ask for in any kind of digital trade agreement with your partners."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Making the agreement work",
+      "takeaway": "The witnesses urged practical help for businesses and developing countries, rather than treating signature of the agreement as the finish line.",
+      "turns": [
+        {
+          "speaker": "Baroness Anelay of St Johns",
+          "text": "From a business's point of view, how much should the risks of this agreement affect a decision to trade?",
+          "evidence": [
+            {
+              "source_turn": 43,
+              "quote": "If you were someone wanting to trade at the moment and you knew there was some kind of risk, what do you think would be your percentage of success? Where is the level of risk low enough to let you go forward?"
+            }
+          ]
+        },
+        {
+          "speaker": "Neil Ross",
+          "text": "Businesses will welcome simpler processes, but many small UK firms still use little digital technology. An agreement can make a route to overseas customers available; domestic policy must help firms acquire the tools and understand how to use that route.",
+          "evidence": [
+            {
+              "source_turn": 44,
+              "quote": "most businesses will be happy to get whatever easing of process that they can get through."
+            },
+            {
+              "source_turn": 44,
+              "quote": "we have a very low uptake of digital technology among our smallest businesses, particularly at the micro and small end, and it is probably through domestic policy that we will see the biggest gains by encouraging those companies to digitise."
+            },
+            {
+              "source_turn": 44,
+              "quote": "The agreements that we have struck around the world give you the channel through which to sell things, but most businesses might not know that it is there or how to make full use of it."
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Southworth",
+          "text": "Government could give firms stronger reasons to switch: digitise customs more quickly and use electronic transactions when buying goods and services itself. Existing agreements won't deliver their full benefits if companies keep working on paper.",
+          "evidence": [
+            {
+              "source_turn": 10,
+              "quote": "there is a need to incentivise that change. There are not enough strong incentives and demands in the marketplace to push companies to start to move towards digital trade."
+            },
+            {
+              "source_turn": 10,
+              "quote": "the Government could be moving much faster on digitising customs. They could leverage public procurement for electronic transactions."
+            },
+            {
+              "source_turn": 57,
+              "quote": "one area where we absolutely fall over enormously is execution and the utilisation of the agreements. There is so much we are not doing but could be."
+            }
+          ]
+        },
+        {
+          "speaker": "Lord Anderson of Swansea",
+          "text": "What help does the UK provide to developing countries that may lack the people or systems needed for digital trade?",
+          "evidence": [
+            {
+              "source_turn": 58,
+              "quote": "Could you comment please on the technical assistance provided by the UK to developing countries or those that may not have the human infrastructure to deal adequately with the demands of the digital era?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ana Peres",
+          "text": "I'm not sure how much the UK provides. But countries can't benefit from these rules unless they can get the technology, infrastructure and expertise to use them.",
+          "evidence": [
+            {
+              "source_turn": 60,
+              "quote": "I am not sure how much the UK is doing."
+            },
+            {
+              "source_turn": 60,
+              "quote": "You cannot have these rules if countries cannot implement them, so you need to make sure that countries can access digital technologies, digital infrastructure and, if necessary, expertise to be able to benefit from these rules."
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Southworth",
+          "text": "The UK does support projects, but I think its funding is scattered across departments in small amounts. Using those resources together at a larger scale could help other countries and create opportunities to export UK expertise.",
+          "evidence": [
+            {
+              "source_turn": 61,
+              "quote": "The role of the UK in technical assistance is to help and support, because we benefit too, but this also creates enormous export opportunities for us in exporting our own services and expertise."
+            },
+            {
+              "source_turn": 61,
+              "quote": "we have so many fragmented pots of small amounts of money across departments that do not join up"
+            },
+            {
+              "source_turn": 61,
+              "quote": "We have the resources but need to use them much more efficiently and be out there at a much bigger scale in supporting other parts of the world"
+            }
+          ]
+        },
+        {
+          "speaker": "Lord Stevenson of Balmacara",
+          "text": "Could you send us detailed suggestions for government incentives that would get industry moving?",
+          "evidence": [
+            {
+              "source_turn": 63,
+              "quote": "could you write in with the sort of detailed plans you suggest we could include in our report to get industry moving in the direction we want?"
+            }
+          ]
+        },
+        {
+          "speaker": "Baroness Bonham-Carter of Yarnbury",
+          "text": "Chris, are you saying that better coordination would also let us export our expertise?",
+          "evidence": [
+            {
+              "source_turn": 64,
+              "quote": "Chris, were you saying that we could export our expertise if we were more joined up?"
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Southworth",
+          "text": "Absolutely. A government-funded research facility in Teesside has developed a way to clear goods while they're moving. We should develop and export ideas like that, but I don't think we're funding or planning that work strategically.",
+          "evidence": [
+            {
+              "source_turn": 65,
+              "quote": "Absolutely. We have the only R&D facility in the world, a £3.5 million government-funded facility in Teesside."
+            },
+            {
+              "source_turn": 65,
+              "quote": "we have just developed what is called in-motion clearance; we are the only country in the world which has it, so let us develop and export it. But there is no funding to do it."
+            },
+            {
+              "source_turn": 65,
+              "quote": "we are just not being strategic in how we develop them and then export and support everybody else."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

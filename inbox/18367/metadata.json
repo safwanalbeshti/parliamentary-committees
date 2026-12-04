@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18367,
+  "activity_id": 39750,
+  "document_id": 316213,
+  "meeting_date": "2026-11-24",
+  "meeting_date_display": "24 November 2026",
+  "publication_date": "2026-12-01T12:08:26",
+  "title": "Future of UK compute in the age of AI",
+  "committee": "Science and Technology Committee",
+  "committees": [
+    {
+      "id": 193,
+      "name": "Science and Technology Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10109,
+      "title": "Future of UK compute in the age of AI",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Professor Michael Wooldridge",
+      "role": "Ashall Professor of Foundations of Aritifical Intelligence",
+      "organisation": "University of Oxford"
+    },
+    {
+      "name": "Professor Anne Trefethen",
+      "role": "Pro-Vice Chancellor and Professor of Scientific Computing",
+      "organisation": "University of Oxford"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "Professor Michael Wooldridge",
+    "Professor Anne Trefethen",
+    "Baroness Willis of Summertown",
+    "Lord Ranger of Northwood",
+    "Lord Patel",
+    "Lord Drayson",
+    "Lord Winston",
+    "Lord Berkeley",
+    "Lord Verjee",
+    "If I had to identify a skills gap in the UK, it would be this",
+    "Baroness Nicholson of Winterbourne"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18367/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18367",
+  "source_sha256": "90ee982d696ebaa51d12147463207e4c8a48523bd23d44eff38821d1540d0b79",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

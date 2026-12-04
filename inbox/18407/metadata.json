@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18407,
+  "activity_id": 39067,
+  "document_id": 316588,
+  "meeting_date": "2026-12-01",
+  "meeting_date_display": "1 December 2026",
+  "publication_date": "2026-12-02T14:42:59",
+  "title": "UK Defence in the Gulf",
+  "committee": "Defence Committee",
+  "committees": [
+    {
+      "id": 24,
+      "name": "Defence Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9987,
+      "title": "UK Defence in the Gulf",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Senior Fellow for Naval Forces and Maritime Security",
+      "organisation": "The International Institute for Strategic Studies (IISS)"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Director of Military Sciences",
+      "organisation": "Royal United Services Institute (RUSI)"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Director of the Middle East and North Africa Programme",
+      "organisation": "Chatham House"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Jesse Norman",
+    "Matthew Savill",
+    "Nick Childs",
+    "Lincoln Jopp",
+    "Mike Martin",
+    "Dr Vakil",
+    "Emma Lewell",
+    "Michelle Scrogham",
+    "Derek Twigg",
+    "Ian Roome",
+    "Graeme Downie"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18407/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18407",
+  "source_sha256": "59383c05f41aa1bf21f4e18fa41b7bf249a56f07611f3b8cdc4e90ad05c6d8cf",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

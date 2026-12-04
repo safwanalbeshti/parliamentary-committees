@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18411,
+  "activity_id": 39817,
+  "document_id": 316640,
+  "meeting_date": "2026-12-02",
+  "meeting_date_display": "2 December 2026",
+  "publication_date": "2026-12-02T16:16:13",
+  "title": "Young people and work: the Milburn Review",
+  "committee": "Work and Pensions Committee",
+  "committees": [
+    {
+      "id": 164,
+      "name": "Work and Pensions Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10141,
+      "title": "Young people and work: the Milburn Review",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Maddy Moore",
+      "role": "Senior Campaigns and Public Affairs Manager",
+      "organisation": "Joseph Rowntree Foundation"
+    },
+    {
+      "name": "Dr Philip McHale",
+      "role": "Senior Clinical Lecturer in Public Health",
+      "organisation": "University of Liverpool"
+    },
+    {
+      "name": "Scott Compton",
+      "role": "Policy and Research Manager",
+      "organisation": "Action for Children"
+    },
+    {
+      "name": "Svetlana Kotova",
+      "role": "Director of Campaigns and Justice",
+      "organisation": "Inclusion London"
+    }
+  ],
+  "speaker_candidates": [
+    "Digital, Culture, Media and Sport Committee member present",
+    "Health and Social Care Committee member present",
+    "II",
+    "Chair",
+    "Maddy Moore",
+    "Dr McHale",
+    "Svetlana Kotova",
+    "Scott Compton",
+    "Neil Duncan-Jordan",
+    "Alison Hume",
+    "Patrick Hurley",
+    "Liz Twist",
+    "Damien Egan",
+    "Steve Darling",
+    "Andrew Pakes",
+    "John Milne",
+    "Josh Fenton-Glynn",
+    "Rushanara Ali",
+    "Laura Davis",
+    "Richard Rigby",
+    "Sarah Yong",
+    "On your public sector question, there are two good recommendations in there"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18411/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18411",
+  "source_sha256": "9878f6482a4e1beb807cb00109fc396ef547353d2121506e441e1996098ed116",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

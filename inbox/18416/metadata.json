@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18416,
+  "activity_id": 39663,
+  "document_id": 316737,
+  "meeting_date": "2026-12-03",
+  "meeting_date_display": "3 December 2026",
+  "publication_date": "2026-12-03T13:08:41",
+  "title": "Equality at work: flexible working and disability",
+  "committee": "Women and Equalities Committee",
+  "committees": [
+    {
+      "id": 328,
+      "name": "Women and Equalities Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9760,
+      "title": "Equality at work: flexible working and disability",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Kate Dearden MP",
+      "role": "Minister of State (Minister for the Future of Work)",
+      "organisation": "Department for Business, Innovation, Science and Trade"
+    },
+    {
+      "name": "Connor O'Shea",
+      "role": "Deputy Director, Labour Market Participation",
+      "organisation": "Department for Business, Innovation, Science and Trade"
+    },
+    {
+      "name": "Matthew Davies",
+      "role": "Deputy Director, HR Policy and Practice",
+      "organisation": "Cabinet Office"
+    },
+    {
+      "name": "The Rt Hon Sir Stephen Timms MP",
+      "role": "Minister for Equalities; Minister for Social Security and Disability",
+      "organisation": "Office for Equality and Opportunity; Department for Work and Pensions"
+    },
+    {
+      "name": "Angus Gray",
+      "role": "Director, Disability and Disadvantaged Employment",
+      "organisation": "Department for Work and Pensions"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Sir Stephen Timms",
+    "Kate Dearden",
+    "Kevin McKenna",
+    "Angus Gray",
+    "Connor O’Shea",
+    "Alex Brewer",
+    "Mr Quigley",
+    "Christine Jardine",
+    "Matthew Davies",
+    "Dame Nia Griffith",
+    "Rachel Taylor"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18416/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18416",
+  "source_sha256": "11c914ecfa96195258df47a68b65c9d99e9665ce8c553e7ca7eaf217e8fc0067",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

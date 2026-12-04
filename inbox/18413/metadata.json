@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18413,
+  "activity_id": 39815,
+  "document_id": 316714,
+  "meeting_date": "2026-12-02",
+  "meeting_date_display": "2 December 2026",
+  "publication_date": "2026-12-03T10:49:09",
+  "title": "Reappointment of Professor David Miles CBE to the OBR's Budget Responsibility Committee",
+  "committee": "Treasury Committee",
+  "committees": [
+    {
+      "id": 158,
+      "name": "Treasury Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10147,
+      "title": "Reappointment of Professor David Miles CBE to the OBR's Budget Responsibility Committee",
+      "type": "Pre-appointment hearing"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Professor David Miles CBE",
+      "role": "Member",
+      "organisation": "Budget Responsibility Committee"
+    }
+  ],
+  "speaker_candidates": [
+    "Witness",
+    "Chair",
+    "Professor Miles",
+    "Andrew Lewin",
+    "Dame Harriett Baldwin",
+    "Ms Minns",
+    "Seema Malhotra",
+    "Catherine West",
+    "John Glen",
+    "Actually, let me make it a slightly more negative statement"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18413/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18413",
+  "source_sha256": "3079d8fed7e6605f6160e03497fe9435a4354d92a9b290a0b45faefe67d615b7",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

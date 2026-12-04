@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18369,
+  "activity_id": 39673,
+  "document_id": 316220,
+  "meeting_date": "2026-11-18",
+  "meeting_date_display": "18 November 2026",
+  "publication_date": "2026-11-27T13:18:13",
+  "title": "Industrial Action",
+  "committee": "Health and Social Care Committee",
+  "committees": [
+    {
+      "id": 81,
+      "name": "Health and Social Care Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10111,
+      "title": "Industrial Action",
+      "type": "Non-inquiry session"
+    }
+  ],
+  "witnesses": [],
+  "speaker_candidates": [
+    "II",
+    "Chair",
+    "Dr Dolphin",
+    "Dr Burn",
+    "Sadik Al-Hassan",
+    "Paulette Hamilton",
+    "Gregory Stafford",
+    "It will be other stuff that gets lost",
+    "Joe Robertson",
+    "Dr Gardner",
+    "Sir Ciarán Devane",
+    "Ben Morrin",
+    "Ben Coleman",
+    "You are also absolutely right",
+    "Andrew George"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18369/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18369",
+  "source_sha256": "398e7ebf1ec53a348dc6c3b65f413a60df6638d53ac1d3f47c114786ec373885",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

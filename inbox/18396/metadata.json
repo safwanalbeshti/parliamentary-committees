@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18396,
+  "activity_id": 39766,
+  "document_id": 316373,
+  "meeting_date": "2026-11-26",
+  "meeting_date_display": "26 November 2026",
+  "publication_date": "2026-11-30T15:12:15",
+  "title": "Draft Finance Bill 2026–27",
+  "committee": "Finance Bill Sub-Committee",
+  "committees": [
+    {
+      "id": 230,
+      "name": "Finance Bill Sub-Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10007,
+      "title": "Draft Finance Bill 2026–27",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Financial Secretary to The Treasury and Paymaster General",
+      "organisation": "The Treasury"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Deputy Director for Non-Freight, Border Information and Safety & Security",
+      "organisation": "HMRC"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Deputy Director for Public Service Pensions Remedy & Income Tax Policy",
+      "organisation": "HMRC"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Deputy Director for Tax Administration Reform and Modernisation",
+      "organisation": "HMRC"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "James Murray",
+    "Baroness Wheatcroft",
+    "Lord Leigh of Hurley",
+    "Reshma Prajapat",
+    "Lord Carrington of Fulham",
+    "Lord Newby",
+    "Gareth Cooper",
+    "Sara Albores Nodar"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18396/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18396",
+  "source_sha256": "15f7d3574ee6c19693ee55533b81e07ec26117bec7a7ec5bb9a366b71b089651",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

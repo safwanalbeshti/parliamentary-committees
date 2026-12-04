@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18423,
+  "activity_id": 39416,
+  "document_id": 316748,
+  "meeting_date": "2026-11-30",
+  "meeting_date_display": "30 November 2026",
+  "publication_date": "2026-12-03T14:30:51",
+  "title": "Tourism",
+  "committee": "Digital, Culture, Media and Sport Committee",
+  "committees": [
+    {
+      "id": 378,
+      "name": "Digital, Culture, Media and Sport Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9732,
+      "title": "Tourism",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Chief Executive",
+      "organisation": "The Scottish Tourism Alliance"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Sales and Marketing Director",
+      "organisation": "Best Of Scotland Holidays"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Chief Executive",
+      "organisation": "VisitScotland"
+    }
+  ],
+  "speaker_candidates": [
+    "II",
+    "Chair",
+    "Tony Lankester",
+    "Francesca Hegyi",
+    "Neil Ellis",
+    "Tom Rutland",
+    "Hospitality is one of the highest-taxed industries",
+    "Jeff Smith",
+    "Liz Jarvis",
+    "Alison Hume",
+    "Gill German",
+    "Nigel Huddleston",
+    "You have had strong international growth in Scotland",
+    "Vicki Miller",
+    "Marc Crothall",
+    "Kirsten Laing",
+    "This is the other one",
+    "I am sorry"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18423/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18423",
+  "source_sha256": "36492e7401212f673b2537713c8314e05e48249d04834b251885b4c02b3a1dd2",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

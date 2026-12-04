@@ -1,0 +1,982 @@
+{
+  "schema_version": 1,
+  "source_id": 18354,
+  "source_sha256": "0db0ba44b35217a7379e47ad8b83f30bb39aabb310a64ac4debe420e1c72273c",
+  "title": "How should Research England fund a changing university system?",
+  "label": "25 November 2026 · Research England appointment hearing",
+  "summary": "The committee questioned Professor Christopher Smith, the Government’s preferred candidate to lead Research England, about how research funding is awarded, financial pressure on universities, regional inequality and the changing nature of science. Smith defended the research assessment system while accepting that funding rules could be simpler and that established universities have a lasting advantage. He said he would work more closely with universities as they adapt, connect different kinds of research funding and seek their trust when difficult decisions are needed. The hearing ended without a decision on his appointment.",
+  "speakers": [
+    {
+      "label": "Chair",
+      "name": "Dame Chi Onwurah",
+      "role": "Chair of the committee",
+      "kind": "chair"
+    },
+    {
+      "label": "Professor Smith",
+      "name": "Professor Christopher Smith",
+      "role": "Government’s preferred candidate for Executive Chair of Research England; Executive Chair of the Arts and Humanities Research Council",
+      "kind": "witness"
+    },
+    {
+      "label": "Kit Malthouse",
+      "name": "Kit Malthouse",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Maya Ellis",
+      "name": "Maya Ellis",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Martin Wrigley",
+      "name": "Martin Wrigley",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Steve Yemm",
+      "name": "Steve Yemm",
+      "role": "Committee member",
+      "kind": "member"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Research England",
+      "definition": "The organisation within UKRI that funds research and related work at English universities."
+    },
+    {
+      "term": "UKRI",
+      "definition": "UK Research and Innovation, the public body that brings together UK research councils, Research England and an innovation agency."
+    },
+    {
+      "term": "Arts and Humanities Research Council",
+      "definition": "The UKRI council that funds research in subjects such as history, literature, art and design."
+    },
+    {
+      "term": "REF",
+      "definition": "The Research Excellence Framework, an assessment of universities’ research that influences how much continuing research funding they receive."
+    },
+    {
+      "term": "quality-related funding",
+      "definition": "Continuing funding for universities, allocated partly according to the quality of their research as assessed by the REF."
+    },
+    {
+      "term": "dual funding",
+      "definition": "A system that combines grants for particular research projects with continuing research funding for universities."
+    },
+    {
+      "term": "peer review",
+      "definition": "Assessment of research or funding proposals by other people with relevant expertise."
+    },
+    {
+      "term": "HEIF",
+      "definition": "The Higher Education Innovation Fund, which supports universities in putting knowledge to use beyond academia."
+    },
+    {
+      "term": "industrial strategy",
+      "definition": "The Government’s plan to focus support on sectors it sees as having strong potential for economic growth."
+    },
+    {
+      "term": "research-focused organisations",
+      "definition": "Organisations set up to concentrate researchers on particular problems, rather than covering the broad range of work done by universities."
+    },
+    {
+      "term": "spin-outs",
+      "definition": "Companies formed to develop or sell ideas and inventions that originated in universities."
+    },
+    {
+      "term": "CoSTAR",
+      "definition": "A UK-wide programme giving creative businesses access to advanced screen and performance technologies."
+    },
+    {
+      "term": "mayoral strategic authorities",
+      "definition": "Regional authorities led by mayors that have powers over some local economic decisions and funding."
+    },
+    {
+      "term": "golden triangle",
+      "definition": "A name for the concentration of research institutions around London, Oxford and Cambridge."
+    }
+  ],
+  "chapters": [
+    {
+      "title": "The job and its reach",
+      "takeaway": "Smith wants to connect Research England’s work with wider UK research programmes, but says he would not decide where UK-wide infrastructure money goes.",
+      "turns": [
+        {
+          "speaker": "Chair",
+          "text": "Research England directs about £2 billion, mainly to English universities. Why do you want to lead it?",
+          "evidence": [
+            {
+              "source_turn": 1,
+              "quote": "Research England is responsible for £2 billion-worth of funding, mainly directed at English universities."
+            },
+            {
+              "source_turn": 1,
+              "quote": "what attracted you to apply for the role of Research England executive chair?"
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "After six years at UKRI, I want to work across the full range of research. Research England also puts me in the middle of an important question: how do we sustain universities for the long term?",
+          "evidence": [
+            {
+              "source_turn": 2,
+              "quote": "Research England represents a tremendous opportunity to continue the work that I have done for six years in UKRI."
+            },
+            {
+              "source_turn": 2,
+              "quote": "It allows me to look right across the science landscape, which fascinates me. It also allows me to participate in what I think is an extraordinarily important debate, on the way that we sustain the university sector for the long-term future."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "You’ll also oversee staff working on international research, skills and major research facilities. Since Research England funds England but that other work covers the UK, could you favour English projects?",
+          "evidence": [
+            {
+              "source_turn": 3,
+              "quote": "Can you take us through your other major commitments and how they will generate benefits in practice?"
+            },
+            {
+              "source_turn": 7,
+              "quote": "Is that for the United Kingdom or only for England?"
+            },
+            {
+              "source_turn": 9,
+              "quote": "at Research England you will be responsible for funding in England, and then in your other role, in relation to infrastructure funding, you will have responsibility for the whole United Kingdom. Will you not have a bias towards English funding"
+            },
+            {
+              "source_turn": 4,
+              "quote": "the international team, talent and skills, and our research culture and environment team. To that, we will be adding the management of the infrastructure team—not the budget, but the management"
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "I don’t think so. Another committee, which I won’t chair, will decide on funding for major facilities. I’ll manage the staff, not make those decisions. I also want strong relationships with the bodies that fund higher education elsewhere in the UK.",
+          "evidence": [
+            {
+              "source_turn": 10,
+              "quote": "the decisions on infrastructure funding will be made by a different committee, which I will not chair. I will be responsible for the staff, rather than the decision making—I hope that I would contribute to the strategic thinking—so I do not think I will have a bias in that way."
+            },
+            {
+              "source_turn": 10,
+              "quote": "part of my role in Research England is to foster a very strong relationship, as I know David Sweeney and Jessica Corner have, with the Scottish Funding Council, Medr and the Northern Ireland authorities."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "Why have you said you won’t seek another term after four years?",
+          "evidence": [
+            {
+              "source_turn": 11,
+              "quote": "You said that you do not intend to seek reappointment at the end of the four-year term. Why?"
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "By then I’ll have spent a decade at UKRI. The current round of research assessment will have finished, and we should have laid the groundwork for future rounds. That seems a good time to hand over.",
+          "evidence": [
+            {
+              "source_turn": 12,
+              "quote": "I will have done a decade in UKRI—that is a good stint. I see this as the last substantive working role that I shall have. The termination will come after the closure of the current REF, but we will have put in place the thinking for future REFs. That looks to me, at the moment, like a good moment to pass over."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Judging research and sharing the money",
+      "takeaway": "Smith defends the REF as a careful assessment, while accepting that the resulting funding formula needs review and can disadvantage smaller or less research-intensive universities.",
+      "turns": [
+        {
+          "speaker": "Kit Malthouse",
+          "text": "For someone unfamiliar with it, what is the REF, and what does it do?",
+          "evidence": [
+            {
+              "source_turn": 13,
+              "quote": "can you just explain to us how the REF works? First of all, for the public, what does it stand for, and what is it designed to do?"
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "The Research Excellence Framework assesses universities’ research: what it produces, its effects beyond academia and the environment in which it was done. The results help determine quality-related funding. In simple terms, higher REF scores mean more money. That continuing funding helps universities meet research costs that individual project grants don’t cover.",
+          "evidence": [
+            {
+              "source_turn": 14,
+              "quote": "The research excellence framework is a framework for assessing the excellence of research outcomes—that is to say, the thing that research produces, such as a publication, or the impact that it has, within an analysis of the research culture that produced it."
+            },
+            {
+              "source_turn": 14,
+              "quote": "Bluntly, the higher you score in REF, the more money you will receive. That money is then the underpinning to support grants, which UKRI are offered at 80% of full economic cost. That means universities are required to find some other part of that full economic cost."
+            }
+          ]
+        },
+        {
+          "speaker": "Kit Malthouse",
+          "text": "It sounds complicated. Is that complexity necessary, especially after the recent controversy about the REF?",
+          "evidence": [
+            {
+              "source_turn": 15,
+              "quote": "It sounds like quite a complicated system. Do you see it as a strength of the operation of the organisation, or could it be improved?"
+            },
+            {
+              "source_turn": 19,
+              "quote": "There has been some controversy about it over the last couple of years."
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "The assessment is demanding, but I think that helps make it rigorous. Research England has to agree its approach with the funding bodies in Scotland, Wales and Northern Ireland, and universities have views too. After a pause and debate about the next REF, I think we’ve reached a sound approach for 2029.",
+          "evidence": [
+            {
+              "source_turn": 18,
+              "quote": "I think the complexity is underpinning rigour rather than an unnecessary set of layers."
+            },
+            {
+              "source_turn": 18,
+              "quote": "it has to be negotiated, pretty much by statute, between ourselves and the other funding councils—the Scottish Funding Council, Medr and Northern Ireland."
+            },
+            {
+              "source_turn": 18,
+              "quote": "We have consulted substantially with universities who also have their own views on what should be in and out."
+            },
+            {
+              "source_turn": 20,
+              "quote": "I believe we have arrived now at a very solid accepted REF for 2029. We had a pause instigated by the previous Science Minister, Lord Vallance, to consider some issues, and there was debate."
+            }
+          ]
+        },
+        {
+          "speaker": "Kit Malthouse",
+          "text": "If the assessment itself is settled, what would you change about how its results affect funding?",
+          "evidence": [
+            {
+              "source_turn": 23,
+              "quote": "As you contemplate this job, what other areas of weakness do you think require attention? If that is now sorted, what else needs sorting?"
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "The calculation used to divide up the money is complex. Research England has begun reviewing it, and I’d expect a simpler formula to be ready when the next REF results arrive. But that won’t remove the differences between universities: the existing formula already gives substantially more to stronger research performers.",
+          "evidence": [
+            {
+              "source_turn": 24,
+              "quote": "What happens with the outcome of REF is quite a complex formula for distribution of money. Over time, Jessica Corner, the current holder of the position, has started to try to unpick some of that complexity and move towards simplification."
+            },
+            {
+              "source_turn": 24,
+              "quote": "We are looking at a further review, which needs to align to the end of REF so that the moment the results are announced we move to a new formulaic system."
+            },
+            {
+              "source_turn": 26,
+              "quote": "The calculation includes quite a sharp gradient, so if you want more winners and losers, or an appropriate gradient for research excellence, that already exists."
+            }
+          ]
+        },
+        {
+          "speaker": "Kit Malthouse",
+          "text": "Doesn’t that hit smaller institutions particularly hard?",
+          "evidence": [
+            {
+              "source_turn": 27,
+              "quote": "But that has a particular impact on smaller institutions, doesn’t it?"
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "Universities that do less research are less likely to score highly across the board, though excellent work exists throughout the system. Small institutions devoted to one subject need particular attention: they can be highly innovative, but their size, student numbers and income differ from larger universities. A review will consider how best to protect their strongest research.",
+          "evidence": [
+            {
+              "source_turn": 28,
+              "quote": "the less research intensive you are, the less likely you are to receive very strong marks across the board in the REF, and therefore there will be a consequence in the formula. It is worth saying that on every occasion that we have run this exercise, we have found centres of excellence right across the university system."
+            },
+            {
+              "source_turn": 28,
+              "quote": "small specialist institutions that are single-subject providers. That is going to be the subject of a review that has been announced"
+            },
+            {
+              "source_turn": 28,
+              "quote": "Their income streams are different because they have different numbers of undergraduates, but they are often highly innovative."
+            },
+            {
+              "source_turn": 28,
+              "quote": "We want to protect that capacity for innovation and research at the highest end. We need to see what the right mechanisms are to do that."
+            }
+          ]
+        },
+        {
+          "speaker": "Kit Malthouse",
+          "text": "Can research count as excellent if it reaches a dead end but shows that an idea doesn’t work? And might reviewers miss discoveries that go against the prevailing view?",
+          "evidence": [
+            {
+              "source_turn": 31,
+              "quote": "is it possible for a research programme that reaches a dead end to be seen as excellent if it rules something out?"
+            },
+            {
+              "source_turn": 33,
+              "quote": "It does not come from consensus all the time. Some of the greatest discoveries have been made by people who were seen by the scientific establishment as mad."
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "Yes. Confirming an earlier finding or showing that something won’t work can be valuable research. But there’s a real challenge when peer reviewers sharply disagree about a new proposal: averaging their scores can push an unusual idea down the list.",
+          "evidence": [
+            {
+              "source_turn": 32,
+              "quote": "we are better now than in the past at recognising both confirmatory and negative results as an important science contribution. In other words, reaffirming that something is in fact true—reproducibility, if you like—or saying, “Actually, this is not going to work,” have to have value, and we can recognise them."
+            },
+            {
+              "source_turn": 34,
+              "quote": "The challenge of divergent peer review is something that we have been looking at a lot."
+            },
+            {
+              "source_turn": 34,
+              "quote": "The natural habit of averaging will take that down."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pressure on funding and universities",
+      "takeaway": "Smith distinguishes pressure on universities from pressure within Research England’s own budget, while the Chair insists that every public body must show it spends well.",
+      "turns": [
+        {
+          "speaker": "Kit Malthouse",
+          "text": "With inflation reducing what money can buy and much of UKRI’s budget held flat, how do you see Research England’s funding position?",
+          "evidence": [
+            {
+              "source_turn": 39,
+              "quote": "Some of your funding is effectively being depreciated by inflation and that is going to cause you all sorts of problems. You are not getting massive increases over the next few years. If anything, I think some parts of your money are being held flat, are they not?"
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "Quite a lot of UKRI’s budget is flat, but we’ve broadly kept a balance between project grants and funding through Research England. That matters because universities also need money for research that has no individual project grant. More money would help, but I wouldn’t take a disproportionate share from other UKRI activities.",
+          "evidence": [
+            {
+              "source_turn": 40,
+              "quote": "Across UKRI, some parts of the budget are held flat—quite a lot of the budget is being held flat"
+            },
+            {
+              "source_turn": 40,
+              "quote": "our obligation is to manage a balance of funding so that the amount of money that is spent on grants is matched by a proportion that is spent through Research England. We have more or less sustained that balance."
+            },
+            {
+              "source_turn": 40,
+              "quote": "It is important that we keep that balance of funding because one of the key things is that allows universities to continue to fund research that is not project funded through their own funding."
+            },
+            {
+              "source_turn": 45,
+              "quote": "Yes and yes, but I would not say that what we should be doing is taking that disproportionately from other sides because that would create other problems."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "But do you recognise that Research England faces funding pressure? Public bodies should be under pressure to make every pound count.",
+          "evidence": [
+            {
+              "source_turn": 42,
+              "quote": "do you recognise or not, Professor Smith, that Research England is facing funding pressures?"
+            },
+            {
+              "source_turn": 52,
+              "quote": "There should be pressures on all bodies to make the best use of public funding. There certainly should be pressures on Research England to ensure that every pound is well spent."
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "I’m not convinced Research England has a funding squeeze peculiar to it; it shares the wider pressure on UKRI’s allocation. But I misunderstood your point about value for money. There’s a serious challenge to make Research England’s funding as effective as possible. A simpler funding formula and evidence of universities’ research performance are part of that.",
+          "evidence": [
+            {
+              "source_turn": 43,
+              "quote": "I am not convinced that Research England is facing a specific funding pressure. I believe that UKRI has sustained a reasonable balance of funding across its various responsibilities."
+            },
+            {
+              "source_turn": 49,
+              "quote": "It is a rising science budget, but the UKRI allocation is fixed through the comprehensive spending review—that is what I meant."
+            },
+            {
+              "source_turn": 53,
+              "quote": "I misunderstood your challenge. To address that, the challenge to make the Research England pound go as far as it can, and to be as efficient and effective as it can, is profound."
+            },
+            {
+              "source_turn": 53,
+              "quote": "Part of the reason for looking at the formula is to ensure that its simplicity makes it easier to deliver and use"
+            },
+            {
+              "source_turn": 53,
+              "quote": "if we have not seen an extremely strong performance by universities in REF, then somehow or other we are not producing the excellence that our funding should do."
+            }
+          ]
+        },
+        {
+          "speaker": "Maya Ellis",
+          "text": "What are the main pressures on universities, and what can Research England do about them?",
+          "evidence": [
+            {
+              "source_turn": 55,
+              "quote": "how you would characterise the state of the university system at the moment. What are the two or three things that you see as the key pressures? Secondly, what do you see as Research England’s role in supporting the university sector?"
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "We should start by recognising that universities do excellent work; this isn’t a failing sector. The hard question is how to fund institutions that differ in what they do, while allowing them to teach, conduct research and meet other needs. I’d continue discussions already under way with universities and the bodies responsible for higher education across the UK.",
+          "evidence": [
+            {
+              "source_turn": 56,
+              "quote": "It is not a non-performing or failing sector; it is a brilliant sector."
+            },
+            {
+              "source_turn": 56,
+              "quote": "how we maintain and fund a diverse university sector that is excellent in research but also able to do the other things that universities across the sector and ecosystem do."
+            },
+            {
+              "source_turn": 56,
+              "quote": "Jessica Corner has already begun many of the conversations that we now need to continue in depth: the review of the distribution of funding; the conversations with the new leadership at the Office for Students and the maintenance of conversations with the new leader at the Scottish Funding Council"
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "Universities already pay for a substantial share of their research themselves because grants don’t cover every cost. If teaching income comes under pressure, their ability to do that may shrink. We’ll need to assess the effect on research, not treat teaching and research finances as separate questions.",
+          "evidence": [
+            {
+              "source_turn": 56,
+              "quote": "cost under-recovery of research means that universities have made a massive investment in our research ecosystem. They have paid for a lot of the research themselves. If that is reduced because of pressures of teaching income, then we will need to assess what that does"
+            },
+            {
+              "source_turn": 56,
+              "quote": "undergraduate funding and teaching income streams that will impact on the capacity of universities to do research."
+            }
+          ]
+        },
+        {
+          "speaker": "Maya Ellis",
+          "text": "What do university leaders most want you to understand, and what difficult message might they need to hear?",
+          "evidence": [
+            {
+              "source_turn": 57,
+              "quote": "Can you tell me the key thing that you have heard from vice-chancellors that you think they want you to understand? Also, what is one hard truth that you think they will have to hear and accept over the next few years?"
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "They want their achievements recognised. But we also need to discuss how universities can build on strong work that is often very local, including by specialising and working together, so it has a wider effect across regions and the country.",
+          "evidence": [
+            {
+              "source_turn": 58,
+              "quote": "My sense is that vice-chancellors want us to hear about the extraordinary things that they do, and to be ever more determined to celebrate that success."
+            },
+            {
+              "source_turn": 58,
+              "quote": "that achievement is often quite granular and can be quite localised. The conversations in the White Paper about specialisation and collaboration mean we are going to have to think about how we raise individual achievement into a more structural advance for the country."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Keeping pace without narrowing research",
+      "takeaway": "Smith says stable support for universities matters, but funding decisions must get faster and research categories must not prevent different fields from working together.",
+      "turns": [
+        {
+          "speaker": "Chair",
+          "text": "You say science will look very different. What changes do you mean?",
+          "evidence": [
+            {
+              "source_turn": 60,
+              "quote": "You said that science is going to look very different in the future. Can you say briefly how science will look different?"
+            },
+            {
+              "source_turn": 62,
+              "quote": "I assumed you had a vision in your head of how it would look different."
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "Automation and AI may change how research teams work and where research happens. Research-focused organisations, set up to tackle specific problems, could become more common. Research England funds universities, so we need to think about how they relate to those changes.",
+          "evidence": [
+            {
+              "source_turn": 61,
+              "quote": "I would like to think about my experience of seeing the impact of automation on science in other countries."
+            },
+            {
+              "source_turn": 63,
+              "quote": "we will be looking really hard at how teams are constructed and at where science takes place."
+            },
+            {
+              "source_turn": 63,
+              "quote": "We are seeing the rise of research-focused organisations, which are quite small, sharply targeted investments to solve particular bottlenecks in the science system. I think that is quite possibly going to be a much larger feature of our future. Interestingly, the relationship between that and Research England, which funds universities, is somewhat distant."
+            }
+          ]
+        },
+        {
+          "speaker": "Martin Wrigley",
+          "text": "If research is changing so quickly, is this stable, careful funding system still fit for purpose?",
+          "evidence": [
+            {
+              "source_turn": 65,
+              "quote": "we see everything changing, including research, at an ever-increasing rate. You are describing a system that sounds very stable, static, fair and, judged from an academic point of view, dispassionate about the science and innovation it is achieving. Is that still fit for purpose?"
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "Yes and no. Stable support lets researchers train people, maintain laboratories and build new work. But public funders also need to decide more quickly when fast-moving opportunities arise. We’re improving, yet I don’t think we’re fast enough; that will be a major challenge over the next decade.",
+          "evidence": [
+            {
+              "source_turn": 66,
+              "quote": "they would require PhDs, they would require staff, they would require integration into existing laboratories and so on. There is some value in ensuring that we have stability through part of the system in order for parts of it to change fast."
+            },
+            {
+              "source_turn": 66,
+              "quote": "how can we move public money—which is therefore subject to all sorts of rules of accountability—quickly into challenge-driven science?"
+            },
+            {
+              "source_turn": 66,
+              "quote": "We can see that the pace of decision in UKRI is moving more quickly"
+            },
+            {
+              "source_turn": 66,
+              "quote": "Do we go fast enough? No. I think we shall find this a really significant challenge over the coming decade."
+            }
+          ]
+        },
+        {
+          "speaker": "Martin Wrigley",
+          "text": "Does dividing funding into set categories help people change direction quickly, or hold them back?",
+          "evidence": [
+            {
+              "source_turn": 67,
+              "quote": "Do you think this bucket-based financing approach is helping us, or is it detracting from what we are doing?"
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "A targeted choice can help. Under the industrial strategy, creative industries have more research funding than before. Through CoSTAR, small companies can use advanced technology at low cost, while other funding supports promising businesses. In my council, the budget for proposals initiated by researchers has remained stable in cash terms.",
+          "evidence": [
+            {
+              "source_turn": 68,
+              "quote": "We have, as a result of the allocation, the largest settlement we have ever had for R&D in creative industries."
+            },
+            {
+              "source_turn": 68,
+              "quote": "We are able to invest pretty quickly in high-potential companies through Innovate funding, but we have also put in place CoSTAR infrastructure that is UK-wide, which is moving companies into access to the highest-end technology at very low cost and low friction."
+            },
+            {
+              "source_turn": 70,
+              "quote": "The AHRC applicant-led mode budget has not changed. It is stable and slightly rising across the comprehensive spending review."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "But funding held flat in cash terms buys less after inflation. Are researchers free to pursue questions of their own choosing losing out when money is directed towards Government priorities?",
+          "evidence": [
+            {
+              "source_turn": 71,
+              "quote": "curiosity-driven research has effectively received flat cash funding, which is a real-terms cut?"
+            },
+            {
+              "source_turn": 75,
+              "quote": "I am trying to bring us back to Martin’s question, which was about the existing framework on curiosity-driven research."
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "We absolutely need to protect research that isn’t directed at a set goal. But I think it’s misleading to divide research neatly into work driven by curiosity and work driven by practical needs. Researchers can ask inventive questions within a priority area too. If we focus only on the size of each category, we may miss whether the work advances knowledge or improves lives.",
+          "evidence": [
+            {
+              "source_turn": 74,
+              "quote": "many scientists are already thinking inventively and curiously within subject areas that are within the industrial strategy."
+            },
+            {
+              "source_turn": 76,
+              "quote": "we are creating an enormous problem for ourselves by characterising research as either curiosity-driven or not."
+            },
+            {
+              "source_turn": 76,
+              "quote": "we will end up having a rather artificial conversation about the size of this budget as opposed to that, rather than a conversation about whether we are doing the kind of science that advances knowledge, improves lives and drives growth."
+            },
+            {
+              "source_turn": 76,
+              "quote": "I absolutely accept that we need to defend and sustain research that is not directed"
+            }
+          ]
+        },
+        {
+          "speaker": "Maya Ellis",
+          "text": "How can universities and funders bring different subjects together instead of keeping them in separate categories?",
+          "evidence": [
+            {
+              "source_turn": 83,
+              "quote": "How do you see that interacting with this bucket approach, which still almost has to protect things by bucketing them, but at the same time—you have touched on it—we have to be braver, frankly, about smashing things together and having different industries talk to each other?"
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "Funding categories can separate work, but we can fund projects across them. I’m exploring projects linking AI and creative industries. We also funded arts and humanities researchers to work with communities on health problems, including ketamine addiction in Blackpool. Universities’ continuing funding should help them build teams from different subjects before they apply for project grants.",
+          "evidence": [
+            {
+              "source_turn": 84,
+              "quote": "Just about every funding solution that one comes up with for a large budget ends up creating distinctions and apparent silos."
+            },
+            {
+              "source_turn": 84,
+              "quote": "ways in which we could co-fund clusters between artificial intelligence and creative industries"
+            },
+            {
+              "source_turn": 84,
+              "quote": "we deliberately funded a very large project in arts and humanities on using cultural assets to tackle health disparities."
+            },
+            {
+              "source_turn": 84,
+              "quote": "some super work in Blackpool, which I think is near your constituency, on ketamine addiction. The work has been adopted locally and we hope it will roll out nationally."
+            },
+            {
+              "source_turn": 84,
+              "quote": "the Research England QR dual funding should be allowing universities to drive interdisciplinarity across their own teams, such that when they apply for grants from UKRI they bring a team of multiple capacity to a problem"
+            }
+          ]
+        },
+        {
+          "speaker": "Maya Ellis",
+          "text": "If UKRI funds research aimed at major public problems, doesn’t Government also need to buy and use the resulting ideas?",
+          "evidence": [
+            {
+              "source_turn": 87,
+              "quote": "Without an overarching vision of something, you can, for sure, do the research and prioritise it, but unless you have the back-up of Departments that are procuring along those lines as well, you are not going to get the growth and the ultimate mission achievement."
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "Yes, that’s a real challenge. UKRI should tell Government departments where its research could help and make the case for them to buy what develops from it. That should remain important even when a particular Government priority or its name changes.",
+          "evidence": [
+            {
+              "source_turn": 88,
+              "quote": "I think the procurement issue is a strong one."
+            },
+            {
+              "source_turn": 88,
+              "quote": "We have to have the courage as an organisation, which is now growing into some maturity, to say, “Look, we are producing the stuff that you should wish to procure.”"
+            },
+            {
+              "source_turn": 90,
+              "quote": "what we are producing in terms of research and innovation should be of Government interest, and a Government pull on procurement should help us move our economy forward."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "International standing and who benefits",
+      "takeaway": "Smith sees international collaboration, public confidence and broader access to research as important, while acknowledging persistent inequality between people and places.",
+      "turns": [
+        {
+          "speaker": "Steve Yemm",
+          "text": "Your proposed job includes global partnerships. What would your international experience add?",
+          "evidence": [
+            {
+              "source_turn": 92,
+              "quote": "The role is described on the UKRI website as “Executive Chair of Research England and Global Partnerships”. How will the role differ from that performed by the current executive chair, Professor Corner? I am particularly interested in how your experience lends itself to strengthening global partnerships."
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "I’ve represented UKRI in international research discussions for about six years, and I worked in Italy for nearly a decade. Universities operate internationally as well as locally and nationally; bringing that work closer to Research England should help us recognise all three roles.",
+          "evidence": [
+            {
+              "source_turn": 93,
+              "quote": "I have been the international champion for all of UKRI science for the last six years, more or less."
+            },
+            {
+              "source_turn": 93,
+              "quote": "universities do well and are saying to us, which is that they are international players as well as regional and national players."
+            },
+            {
+              "source_turn": 93,
+              "quote": "I worked in Italy for nearly a decade and have been in and around international university systems for most of my life"
+            }
+          ]
+        },
+        {
+          "speaker": "Steve Yemm",
+          "text": "How can UK research stay strong internationally while universities face rising costs?",
+          "evidence": [
+            {
+              "source_turn": 96,
+              "quote": "what is your view on how we can improve our competitiveness and standing in the world?"
+            },
+            {
+              "source_turn": 98,
+              "quote": "what degree of confidence do you have that, as a country, we can find funding solutions that address the international standing that the UK enjoys as a scientific research leader, while addressing some of the cost pressures in the sector?"
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "Stable funding, rising where possible, matters. Universities should also look at working together and reducing costs so more money reaches research. We’re doing well compared with much of Europe at turning university ideas into new companies, but could do better. I have some confidence because the sector understands many of its problems, though universities aren’t all facing the same difficulties.",
+          "evidence": [
+            {
+              "source_turn": 97,
+              "quote": "a stable—and, as much as possible, effectively rising—science budget is going to be a component."
+            },
+            {
+              "source_turn": 97,
+              "quote": "we should be looking hard at university collaboration and efficiencies, so that the majority of money that can be spent on science is spent on science."
+            },
+            {
+              "source_turn": 97,
+              "quote": "We are actually outperforming much of Europe in this regard, in terms of the success of university start-ups and spin-outs. Recent analysis shows that we are doing extremely well, but we need to do better."
+            },
+            {
+              "source_turn": 99,
+              "quote": "I do have a degree of confidence, and it stems from my belief that we have a very mature analysis of the challenges."
+            },
+            {
+              "source_turn": 99,
+              "quote": "it is not the case that every part of the university sector is universally in the same kind of crisis or difficulty."
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "There’s another condition for sustained funding: people need to see why research matters. We should explain universities’ achievements more clearly, in ways that connect with people’s lives. Public support could weaken if we don’t.",
+          "evidence": [
+            {
+              "source_turn": 99,
+              "quote": "the ability to fund our science ecosystem depends on a social contract around the value of science. If that weakens, funding will weaken."
+            },
+            {
+              "source_turn": 99,
+              "quote": "bringing that public communication and confidence forward is the place from which we build a funding argument."
+            },
+            {
+              "source_turn": 103,
+              "quote": "explanations of science that are insufficiently comprehensible, so that even if one wishes to be informed and is getting good information, it does not appear pertinent to one’s own life in one’s own place."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "Can you assess security risks when universities collaborate with China?",
+          "evidence": [
+            {
+              "source_turn": 104,
+              "quote": "Do you feel that, in your role, you are in a position to assess the implications and security risks of collaborations with China?"
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "Yes. I’m already involved in assessing such questions regularly, including for other countries that concern the UK Government.",
+          "evidence": [
+            {
+              "source_turn": 105,
+              "quote": "Yes, I do. We do it more or less daily, and it is something I have been involved in throughout. That would go for every single country of interest to the United Kingdom Government."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "What would you do about unequal participation in research, including differences linked to gender, ethnicity, disability and socioeconomic background?",
+          "evidence": [
+            {
+              "source_turn": 106,
+              "quote": "How will your experience at the Arts and Humanities Research Council apply to Research England in addressing diversity and equity challenges, and what are those challenges?"
+            },
+            {
+              "source_turn": 106,
+              "quote": "particularly on gender but also on ethnicity and disability."
+            },
+            {
+              "source_turn": 108,
+              "quote": "I should also have included socioeconomic background."
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "Arts and humanities research funding is relatively balanced by gender, but I’m disappointed we haven’t made enough progress on ethnicity. We also lack good enough data on socioeconomic background. I want the UKRI team working on research culture and inclusion closer to Research England, and I want more attention on disability and barriers to entering research or getting funding.",
+          "evidence": [
+            {
+              "source_turn": 107,
+              "quote": "the humanities community, at least from a research funder’s point of view, is relatively well balanced on gender, but, while I have a litany of things that I have probably not done as well as I would have liked at the AHRC, one is that we have not shifted the dial on ethnicity."
+            },
+            {
+              "source_turn": 109,
+              "quote": "Socioeconomic background is one that I think to a certain extent we have collectively struggled easily to assess, because the data is not as good as we might like."
+            },
+            {
+              "source_turn": 109,
+              "quote": "I wanted to bring the EDI and the research, inclusion, culture and environment group—it is called RICE—in UKRI alongside Research England precisely to drive some of the work that we are thinking of there, which is currently in my remit, into the work that Research England is doing around culture."
+            },
+            {
+              "source_turn": 109,
+              "quote": "One area that I have started to encourage is to have a hard think across the whole of UKRI is disability. It is an area where I should have thought we are in a brilliant position to use science to tackle some of the obstacles to access to science funding and science entry points"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Regional gaps and the test of leadership",
+      "takeaway": "Smith acknowledges that long-established research centres have an advantage and proposes collaboration and support for strong work elsewhere, while making trust his personal measure of success.",
+      "turns": [
+        {
+          "speaker": "Maya Ellis",
+          "text": "Some innovation funding goes through mayoral strategic authorities. What happens to places without a mayor, such as Lancashire? Can Research England help stop them being left behind?",
+          "evidence": [
+            {
+              "source_turn": 110,
+              "quote": "It is a big bugbear of mine in Lancashire, where we do not have a mayor."
+            },
+            {
+              "source_turn": 110,
+              "quote": "most Government innovation funding is going to devolved areas."
+            },
+            {
+              "source_turn": 110,
+              "quote": "Do you think we are taking the right approach by funding through mayoral areas? What does that mean for the rest of England and how are you planning to tackle that?"
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "I recognise the risk. Research England’s university funding is based on assessed research quality, not whether an area has a mayor. As Government tests giving mayors more control, it needs to make sure other places aren’t left behind; Research England’s funding is one way to counter that risk.",
+          "evidence": [
+            {
+              "source_turn": 111,
+              "quote": "Research England is a much more agnostic devolved funder, because it funds universities according to their quality, admittedly without reference to those mayoral strategic authorities. I recognise the challenge that you indicate."
+            },
+            {
+              "source_turn": 111,
+              "quote": "make sure there is a sufficiently robust envelope within which those specific decisions are taken that do not leave other parts of the country behind"
+            },
+            {
+              "source_turn": 111,
+              "quote": "there are some countervailing mechanisms, including Research England."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "Research funding per person is still much higher in the greater south-east than in the north-east or east midlands. Doesn’t the REF reinforce that gap by giving more money to universities already successful at winning research grants?",
+          "evidence": [
+            {
+              "source_turn": 112,
+              "quote": "UKRI per-person investment in the greater south-east is £183 per person. In the north-east, for example—my area—it is £131, and in the east midlands it is £119."
+            },
+            {
+              "source_turn": 114,
+              "quote": "the REF has been described as money being chosen by the same people to go to the same people."
+            },
+            {
+              "source_turn": 114,
+              "quote": "it contributes to this regional disparity, does it not, because those who are successful in attracting grants are then successful in attracting more grants, so it is effectively a barrier to insurgents and new entrants in competition terms."
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "I’m conscious of that advantage, though I think it’s unfair to say the same people simply choose each other. Some universities have had many decades of research investment that newer entrants haven’t, and that’s hard to change quickly. The REF finds excellent work across the system. I want to look at how to support those centres of excellence and how collaboration can spread benefits between regions.",
+          "evidence": [
+            {
+              "source_turn": 115,
+              "quote": "I think “chosen by the same people” is possibly a little unfair on the intensity of care with which the panels are constructed."
+            },
+            {
+              "source_turn": 115,
+              "quote": "we brought in others that had not had that investment in research."
+            },
+            {
+              "source_turn": 115,
+              "quote": "Even with intentionality, it is quite hard to move those historical functions."
+            },
+            {
+              "source_turn": 115,
+              "quote": "REF has always shown that there have been centres of excellence right across the system. I am quite interested in what we do to make sure those centres of excellence are well distributed"
+            },
+            {
+              "source_turn": 113,
+              "quote": "what happens in one part of the country positively benefits and influences what happens in other parts of the country."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "You’ve defended much of the current system. What would you personally change?",
+          "evidence": [
+            {
+              "source_turn": 116,
+              "quote": "You have been very complimentary about the existing system on a number of levels: you have complimented the existing REF function, the existing funding, the existing science communication and the existing culture. What do you see yourself changing in the future?"
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "First, I want Research England’s funding to support the changes universities need to make as they face financial and other problems. Second, I want the different parts of UKRI to work better together, from early research through to practical use. Third, as AI changes work, I want to support people’s skills, training and contribution.",
+          "evidence": [
+            {
+              "source_turn": 117,
+              "quote": "We need to align much more carefully the change process that they are engaging with and the funding that we offer."
+            },
+            {
+              "source_turn": 117,
+              "quote": "continue and accelerate UKRI’s path towards being a genuinely unified, joined-up funder in which the line from curiosity to application to innovation and the circles that happen within that is what we spend our time working around"
+            },
+            {
+              "source_turn": 117,
+              "quote": "as we find our way through an AI-infused world, which is a world of great opportunity, we find a way to enhance and support the role of humans in their skills, their training and their contribution"
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "If you return in two years, what single measure should we judge you by?",
+          "evidence": [
+            {
+              "source_turn": 118,
+              "quote": "Is there one metric that we should measure you on, if you come back to us within two years?"
+            }
+          ]
+        },
+        {
+          "speaker": "Professor Smith",
+          "text": "The one that matters most to me may be hard to measure: whether universities trust me and UKRI, even when we make difficult decisions, because they understand the reasons for them.",
+          "evidence": [
+            {
+              "source_turn": 119,
+              "quote": "The metric that will matter to me most—I am not sure how you would measure it—is that the sector comes to trust me and UKRI so that, even when we are doing difficult things, there is a sense that we are doing them for transparent, clear reasons that are understood by the community."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

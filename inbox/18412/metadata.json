@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18412,
+  "activity_id": 39503,
+  "document_id": 316688,
+  "meeting_date": "2026-12-01",
+  "meeting_date_display": "1 December 2026",
+  "publication_date": "2026-12-02T17:37:29",
+  "title": "Proposals for backbench debates",
+  "committee": "Backbench Business Committee",
+  "committees": [
+    {
+      "id": 202,
+      "name": "Backbench Business Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9813,
+      "title": "Proposals for backbench debates",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [],
+  "speaker_candidates": [
+    "Representations",
+    "II",
+    "Chair",
+    "Anna Dixon",
+    "Sir Iain Duncan Smith",
+    "Martin Vickers",
+    "Mary Glindon",
+    "Jonathan Davies",
+    "Will Stone"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18412/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18412",
+  "source_sha256": "cdc9fb76d7b4dd2e505df0d0e50128a535f3a7dea0f997f0db49ebb12df97b97",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18383,
+  "activity_id": 38683,
+  "document_id": 316291,
+  "meeting_date": "2026-11-25",
+  "meeting_date_display": "25 November 2026",
+  "publication_date": "2026-11-30T10:55:14",
+  "title": "Children’s social care",
+  "committee": "Public Services Committee",
+  "committees": [
+    {
+      "id": 430,
+      "name": "Public Services Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10001,
+      "title": "Children’s social care",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Associate Director of Policy and Public Affairs",
+      "organisation": "Kinship"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "CEO",
+      "organisation": "The Fostering Network"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Executive Chair",
+      "organisation": "Nationwide Association of Fostering Providers (NAFP)"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "Sarah Thomas",
+    "Harvey Gallagher",
+    "Sam Turner",
+    "Baroness Redfern",
+    "Lord Barber of Chittlehampton",
+    "Lord Johnson of Marylebone",
+    "Baroness Watkins of Tavistock",
+    "The averages are off. I heard your question",
+    "Baroness Nichols of Selby",
+    "Lord Mohammed of Tinsley"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18383/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18383",
+  "source_sha256": "346a32d4d517703af56d47d8cb3c586978dcf811e97e221a7d00b8db6ffcfc08",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

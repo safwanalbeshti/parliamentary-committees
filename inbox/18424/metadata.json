@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18424,
+  "activity_id": 39788,
+  "document_id": 316771,
+  "meeting_date": "2026-12-01",
+  "meeting_date_display": "1 December 2026",
+  "publication_date": "2026-12-03T16:19:29",
+  "title": "Work of the Prudential Regulation Authority",
+  "committee": "Treasury Committee",
+  "committees": [
+    {
+      "id": 158,
+      "name": "Treasury Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9082,
+      "title": "Work of the Prudential Regulation Authority",
+      "type": "Regular evidence sessions"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Charlotte Gerken",
+      "role": "Executive Director for UK Deposit Takers Supervision",
+      "organisation": "Prudential Regulation Authority"
+    },
+    {
+      "name": "John Taylor",
+      "role": "External member",
+      "organisation": "Prudential Regulation Committee"
+    },
+    {
+      "name": "Professor Niamh Moloney",
+      "role": "External member",
+      "organisation": "Prudential Regulation Committee"
+    },
+    {
+      "name": "Katharine Braddick CB",
+      "role": "Deputy Governor for Prudential Regulation at the Bank of England and Chief Executive",
+      "organisation": "Prudential Regulation Authority"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "John Glen",
+    "Katharine Braddick",
+    "Seema Malhotra",
+    "Charlotte Gerken",
+    "John Taylor",
+    "Dame Harriett Baldwin",
+    "Professor Moloney",
+    "Andrew Lewin",
+    "Ms Minns"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18424/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18424",
+  "source_sha256": "8960cf0ba6460ee04c25070cc16d311e38dc8d55a90a9ee81edabfc03b707b3c",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

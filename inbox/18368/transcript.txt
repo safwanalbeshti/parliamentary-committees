@@ -1,0 +1,232 @@
+﻿
+
+
+
+
+
+
+Oral evidence - 24 Nov 2026
+
+Science and Technology Committee
+
+Uncorrected oral evidence: Future of UK compute in the age of AI
+
+Tuesday 24 November 2026
+
+11.45 am
+
+Watch the meeting
+
+Members present: Lord Mair (The Chair); Lord Berkeley; Lord Drayson; Baroness Nicholson of Winterbourne; Lord Patel; Lord Ranger of Northwood; Baroness Willis of Summertown; Lord Verjee; Lord Winston.
+
+Evidence Session No. 2 Heard in Public Questions 16 - 27
+
+Witnesses
+
+Professor Maria Savona, Professor of Economics at the Centre for Inclusive Trade Policy, University of Sussex; Emma Fryer, Director of Public Policy, Europe, CyrusOne.
+
+USE OF THE TRANSCRIPT
+
+This is an uncorrected transcript of evidence taken in public and webcast on www.parliamentlive.tv.
+
+Any public use of, or reference to, the contents should make clear that neither Members nor witnesses have had the opportunity to correct the record. If in doubt as to the propriety of using the transcript, please contact the Clerk of the Committee.
+
+Members and witnesses are asked to send corrections to the Clerk of the Committee within 14 days of receipt.
+
+Examination of witness
+
+Professor Maria Savona and Emma Fryer.
+
+The Chair: Welcome to this second session of our inquiry on the future of UK compute in the age of AI. We are very pleased to have as our two witnesses Professor Maria Savona, who is professor of economics at the Centre for Inclusive Trade Policy at the University of Sussex, and Emma Fryer, who is director of public policy Europe for CyrusOne. I would like to open the questions. The first is, I think, primarily for you, Professor Savona. You recently undertook some significant work on the UK’s data centre capacity and its pipeline. Can you give us a sense of what your research has found in terms of how much data capacity there is in the UK, who owns that capacity, where the data centres are and some of the implications for policy?
+
+Professor Maria Savona: Thank you. First of all, I have been working on the economics of technical change for quite a while. Focusing on AI and data science is a new challenging task. Yes, I have been working on commercially acquired data from Baxtel, which provides evidence on location of operators, the agreed pipeline of construction and so on. I have had a sense of where the UK sits within Europe to start with, and also with respect to the proportion between live capacity and pipeline.
+
+The evidence shows that currently the UK has about 2 gigawatts of live capacity vis-à-vis about 12 gigawatts of planned capacity. There is a huge gap between planned capacity—a share that is in construction according to this data—and the live capacity. There are issues relating to location and the delivery of the planned capacity. My data is a snapshot from the end of 2025, and I have checked what is in construction in the current month, and apparently there is a share of 20% delivery on the planned capacity. So there is a bit of a delay in the construction of the data centres as planned by the Government.
+
+The other interesting evidence is that the UK is still the largest data centre market in Europe; it holds 16% of live capacity in Europe and 27% in terms of pipeline in Europe, which is interesting data. However, there is a lot of local concentration, which has consequences and implications for economic and local development policy. Much of this live capacity is concentrated in the south-east: 91% in the south-east, and 82% in the London metropolitan area. We could argue for reflection on whether to steer construction away from the London area to the rest of the UK.
+
+Part of my evidence was interested in the reflection of data centre investment as strategic infrastructure—this is not normal private investment. What are the multiplier effects, for instance, in job creation vis-à-vis the environmental impact? This is a classical trade-off, trading jobs for emissions, and my evidence says that there is little or no job creation when it comes to data centre location.
+
+The Chair: I think we are coming to that a little later. Thank you. Ms Fryer, you now work in public policy for a data centre builder and operator, so we are very interested to hear from you. What is the outlook for investment in data centres in the UK right now? What policy implications do you see in this expansion?
+
+Emma Fryer: Yes, we are a developer-operator, which means that we find land, we build and then we operate. Our asset life is planned to be about 25 years, so we are there for the duration. There are different models in the market but that is what we do. I would say that it is not for the faint-hearted. I should divide it into two: first, we want to look at the business environment in the UK, and, secondly, we want to look at market demand.
+
+First, on the business environment in the UK, we have clear policy direction. Unlike many other jurisdictions, we have broad alignment across different parties, which is very helpful. The recent announcements have been very positive. I really like the slight adjustment in direction; previously we had a slight “growth at any cost” mantra and, now that we need this capacity, let us develop it responsibly. That is a good development and I can see clear indications, in things like the ministerial statement, that the team developing this policy has gone to some lengths to understand the sector. That is all positive.
+
+The biggest challenge, and it is a significant one, is access to contracted power in a timely and reliable manner—getting power to where it is needed. In terms of market demand, that depends very much on what kind of capacity we are developing. As developers, we are seeing pent-up demand for cloud capacity. I am assuming that people know that the cloud is actually digital services delivered via the internet. In order to do that, cloud computing tends to be clustered because you need quite close interconnection between the different facilities involved. I am simplifying hugely, but you need close interconnection. These facilities have strong locational attributes and they have to be where they have to be, so we are seeing huge demand for more data centres close to where we already have data centres. That is not hugely helpful for government policy, which I know wants to create a more distributed model for data centre development.
+
+However, we are not seeing demand signals in the UK for large-scale AI, machine learning, training and model building. Those demand signals are pretty much absent. We know why that is: those are location-agnostic activities and therefore they will be governed by energy price. You can conduct model training at large scale in places where you can access renewable power at 6p per kilowatt hour, so I cannot see any reason why you would come to the UK and pay 30p per kilowatt hour to do the same thing.
+
+There is quite a lot of stuff in between those. We are seeing potential demand—but the signals are not clear yet—for things like neocloud. Neoclouds lease out space on GPUs, very high-performance computing space, for people to build their own models at a much smaller scale, and you can lease space by the hour, so we think there will be some demand for that. We also think there will be demand for inference because you have to deliver these trained models, and we think that the location attributes for inference will be less strong than we see for the clusters for cloud, but we think they will still be demographically driven—the figures that I have heard anecdotally are between 50 and 300 miles. However, we as developers are not getting clear signals on that at the moment. Then obviously there is sovereign AI and high-performance computing—government activities that would want to be in-country but that could be location-agnostic within the country.
+
+Lord Ranger of Northwood: It is very interesting to hear from a person who is actually building data centres, so we can get to the nuts and bolts, if I can use that phrase. We seem to have quite a big pipeline in the UK but it is progressing very slowly. We have a history of being very slow at building things in modern times. You have mentioned some of the barriers, such as power, but where do we line up these barriers to say, “Okay, which ones can we tackle to accelerate and unblock?” If you had a magic wand, which one of the barriers would really help to get things going?
+
+Emma Fryer: I shall start with the pipeline first. Much of this pipeline is not deliverable or investment-ready. We have heard lots of things about the pipeline; last year, people were talking about 125 gigawatts of demand connection in the pipeline, and more recently the figure of 73. I think it is probably closer to between 5 and 8 gigawatts, and the Government are now talking about 6. What I think has happened here—and possibly the AI growth zones strategy has contributed to this, although not everyone agrees with me—is that the strategy has created a sense that you can build data centres anywhere. Obviously the fastest way to increase land value is to have powered land—we are not very creative in the way that we describe land, so we call land with power on it powered land—and then say it is a data centre asset. We have also seen people flipping battery projects on to data centres. Those are not genuine projects because I do not see any demand signals for those. A lot of this demand queue, this pipeline, is actually not deliverable because there is no customer or any use for it.
+
+It is a much more modest pipeline that we have to deliver, although we are going to struggle enough to do that. I think there was a misunderstanding of the balance of supply and demand. Data centres are not a question of “Build it and they will come”; that is not really how it is. A large-scale data centre project costs over £1 billion to deliver here without even starting to spend any money on the hardware—I am just talking about the infrastructure. These are high CapEx projects, and you would not even consider them unless you have very strong signals that you have customer demand for someone to occupy that space.
+
+I would say that the three top barriers are power, power and power. There is also policy, planning and perception, but those are bound up with the power problem. This is not a capacity issue. This is really important. We have plenty of capacity in the UK, and in fact, the consumption of power has decreased year on year since about 2005. We were using 380 terawatt hours or so in 2005; we are now using something like 320 or 323 terawatt hours. There has been a slight uptick in the last year, presumably through electrification, but we are still well below what we have been using in the past. It is about getting that power to where it is needed—so it is the distribution.
+
+It is worth saying that, as large energy users, that we do not just turn up, plug in and hope for the best. We have to contract our power years in advance. It is now a matter of course that we would offer to build substations to support that infrastructure and to speed that up. Where we are struggling is that we have power that was supposed to be delivered in 2024 but now it is not going to be delivered till 2030, and we are not quite sure when it is going to be delivered. It is the uncertainty of that power delivery and then the lack of accountability and contractual certainty. If we are building infrastructure for customers to locate their servers, we have to be ready by a given date, so this asymmetric contractual certainty issue is a huge problem.
+
+Lord Ranger of Northwood: Can I just drill into that a bit? First, on the pipeline, I love your answer because in the commercial world, we always scrub a pipeline to see what is real—so you are saying, “Scrub this pipeline to see what’s real”. In terms of the power conversation, it is not about needing much more power but about that distribution, and then we have that challenge, which was already mentioned, about London having 81% of the planned data centres. How should this policy be established about distribution? The challenge is getting the power to be distributed, but where is the power, and where do we want the data centres to be? How are we linking these things together? We are hearing that it is a blockage of grid connectivity, so if there are already existing data centres somewhere, does that mean it is easier to connect to the grid there or is it just a problem everywhere?
+
+Emma Fryer: I do not think it is a problem everywhere. The difficulty is that there are places where there is plenty of power, but then you would probably want to site data centres that have weaker locational attributes, and then they might not need to be—
+
+Lord Ranger of Northwood: What would weaker locational attributes mean?
+
+Emma Fryer: Locational attributes means why you have to be where you have to be. For instance, I can talk about something like Sheffield in the 1700s, which was the centre of excellence for metalworking for hundreds of years. The metalworking industry started there because it had ores, coal and water, so it had power and the raw materials. You would then say that a foundry or metalworking industry has very strong locational attributes. Cloud data centres do too, because they have to be where they can be interconnected with other data centres. But if you are doing something that does not need the low latency—these very fast return times—all those data centres need is power, land and skills, so they could be anywhere.
+
+Lord Ranger of Northwood: Is there a model for each type of data centre? This sounds like the Rio Tinto model—where you can find the hydropower, you provide your metal factory, your cheaper aluminium, et cetera. Is there a model for each different type of data centre that you are constructing, depending on what its usage might be, and therefore where it is located?
+
+Emma Fryer: Certainly, the location attributes would vary depending on what your workload is. The problem we have is that if you said, “Well, look, we can do all this workload which has lower location attributes somewhere else where there’s power”, people would scratch their head and think, “Yeah, but hang on, it costs four times as much as where we can do it somewhere else”. That is when the price comes in. When you are in these clusters with pent-up demand, high cost of power is weathered in the same way that if you are buying a cup of coffee at an airport, it might cost you more than it does where you live—you need to be where you are. Then price becomes a much bigger factor as the locational attributes weaken. It is a difficult balance.
+
+Lord Patel: I have a short intervention because I was slightly surprised by what you said. I understand from what you said that our power generation capacity is adequate enough to meet our demands. The problem is that that capacity is at the wrong time. Am I right in thinking that our generation capacity now is about 57% of renewables? Therefore, I come to the German word dunkelflaute—dark nights—when in Scotland the wind does not blow, the skies are dark and there is not much solar. So are we then able to deliver the energy requirement of the data centres that you mention, or would we end up importing electricity despite our generation capacity being quite high?
+
+Emma Fryer: I am not a power expert and I can get a better answer to you. But yes, on the dunkelflaute problem, power needs to be dispatchable for data centres. They like what we call high flat loads—a fairly continuous supply of reliable power. You would then have to do something about either storage or you would have to have a sort of reserve grid connection. It is a difficult conundrum. That is my understanding, but I can find out some more information.
+
+Lord Patel: Is there an estimate of how much more terawatt power hours would be required if the UK’s ambition of 6 gigawatts was achieved?
+
+Emma Fryer: I did this on the back of an envelope, and I need to be advised and come back with a proper figure for you, but if we were to build out 6 gigawatts, assuming that we had, say, about 50% utilisation, that is likely to add probably another 20 to 30 terawatt hours. We would still be well below what we were using in 2005. But I am not an expert on this; that is my very rough calculation. I am sure there are more complicated factors than that. But it would not even bring us near to what we were using in 2005, so it would not double our requirement or anything like that. That is how I have worked it out. But I will get a more substantive answer to you, if that would help.
+
+Lord Ranger of Northwood: Professor Savona, forgive me, but I am taking the opportunity of a builder being here to hear a bit more on that. Ms Fryer, some recent high-profile data centre projects such as OpenAI, Stargate UK, and Nscale’s proposed site in Loughton, have been paused or abandoned. This is hugely disappointing in terms of what is going on, but what should we and the Government learn from what has happened with those projects?
+
+Emma Fryer: It is the same lesson. Again, this is anecdotal, but my understanding is that that was due to the power delivery date slipping and lack of confidence in there being a reliable delivery date. I suspect that the kind of compute was needed quickly; therefore those activities will have gone to somewhere where it will be more reliable.
+
+Lord Ranger of Northwood: Who would have not understood that point? There would have been a long run-up to those projects. From your experience, where would the misunderstanding have occurred?
+
+Emma Fryer: We have had a lot more slippage in delivery dates recently than we have had in the past. I think previously we had more confidence in dates, and then there has been subsequent slippage and then slippage on slippage. That is what we have seen. It is very difficult if you have bought expensive land and you are sitting on that debt for five years and you expect to be sitting on it for five more. That is quite problematic for an investor.
+
+Lord Berkeley: This is probably mostly for Professor Savona. Can you set out your views on the economic impact of data centre investment in the UK? Does it create many permanent jobs, and if so, where? Otherwise, what do these data centres deliver for the communities that host them? Sometimes the communities do not seem very happy with what they are like. Can you expand on that?
+
+Professor Maria Savona: Absolutely. First of all, at the moment my evidence pertains to other countries on the economic impact, precisely because in the UK there is not yet the possibility of link-up—the needed data to provide a causal estimate on the economic impact of that. The evidence says that there is not much employment creation related to data centres. There is a lot more evidence on the US commuting zones—on the estates. Basically, in terms of tax abatement, for instance, spent in the US, there is a cost of $1 million per job. The creation of permanent jobs is not that comforting vis-à-vis the environmental impact, for example.
+
+This is also related to what determines the location of data centres. Data centres tend to locate in areas that have urban hubs, higher interconnection and a lot of ICT skills, the presence of which they follow. The positive but tiny impact on employment is concentrated precisely in ICT technicians rather than highly skilled ones. That is what the evidence says. This would probably make a case for intervening in where data centres can provide local development. For example, in the London area, as we have said, there is a lot of pre-constraint vis-à-vis the employment impact.
+
+Lord Berkeley: Can I just take you back to a statement you made a couple of minutes ago about the difference between the US and the UK? Why is that? Is it because we do not measure the same figures, or somebody is fiddling them, or what?
+
+Professor Maria Savona: We will need a census of data centres in the UK. At the moment, my evidence is based on a commercial database that allows me to look at the location of data centres, the pipeline, the ownership and so on. We will need more accurate mapping of data centres’ locations in the UK. My evidence comes from that and from academic literature based on the US. There is a lot more on US economic impact, local development, environmental impact and price effects in the US than in Europe and the UK. One of my pleas would be to make this data available and to be able to spend more on research on that.
+
+Coming back to your second question on the social acceptance, as I said, the centres are a particular strategic infrastructure. I have conducted a very tiny pilot citizen jury on the local communities’ perceptions of data centre hosting. That pilot was, as I said, not conducted in the UK, but the main evidence stands—the public are more concerned about size. They are willing to accept a medium-sized data centre rather than a large one. They are pretty much convinced that each country should have a national data strategy rather than a local municipality one, for example. They are aware that this is very strategic infrastructure and they would obviously like a say on the location in their local communities, but they are willing to accept noisy and polluting investment if they recognise, for example, that there is a multiplier effect on local employment or a link with colleges and universities that could supply skills for this kind of investment. The reality is quite nuanced; it is not only large protest. If we made a case for the regulated locating of data centres, this would probably be a medium.
+
+Lord Berkeley: Ms Fryer, do you have a view?
+
+Emma Fryer: I do, actually. On employment, I agree with much of what Professor Savona said. We have to remember that this is infrastructure. There is a tendency to think that data centres are the replacement of offices, light manufacturing or supermarkets. They are not; they are infrastructure, and the purpose of infrastructure is to increase productivity across the whole economy. We lead connected lives. The internet does not run by magic; it needs industrial infrastructure to support it. That is why we are here. Infrastructure generally costs a lot of money to build. It takes a lot of people to build it and far fewer to run it. We like that because we would not want motorways to always be covered with cones and people working on them—although sometimes it seems as though they are.
+
+I will start with the building, because we have our inside view on this. As I said, it costs £1 billion to deliver a large-scale data centre, and that is without the computing hardware. As an aside, you might have seen the S&P report that came out in the last few days which said that the uptick in manufacturing in the UK is attributable to data centre expansion. We have 300 companies in the UK on our direct supply chains. They are our top-line suppliers, and beneath that, they have their subcontractors.
+
+We have a big site going in south Bucks at the moment. We are just finishing the enabling works, and we have not started construction. To mention just a few of the people involved, there are the site selection teams, who identify the site—which is a non-trivial activity if you want a data centre site within starship range of London. Then we have due diligence, where you have legal, ecological, hydrological and geological due diligence, with lots of teams for that. Then you have the actual purchase, which again is very complicated; you might have been putting parcels of land together. Then you have to actually shape it—what it is going to look like and how it is going to perform. You have planning consultants, architects, landscape designers and technical engineering design teams. The list is endless. It is a cast of hundreds, perhaps thousands.
+
+We do not employ any of these people. None of these people is on our payroll. What we are doing is creating growth in the companies that do employ them, and because this is a buoyant industry these people have permanent jobs. These are not transient jobs. For instance, regarding planning consultants, there was one bloke who used to do data centres part-time, and now they have a full team. These things have grown within the supply chain, but no, we do not employ directly a great number of people. Once you get to the operational side, we employ directly even fewer staff. But again, there is a much bigger cast than you would expect just to run those facilities, in terms of maintenance, mechanical engineering, fire safety, environmental reporting and those sorts of things. That is how we see it. We see a significant amount of underlying support, although the top of the pyramid is quite small.
+
+In terms of public acceptance, we have seen some recent pushback. Some of that is, I think, led by information coming from the States; it does not necessarily represent what goes on in Europe. We did a study two years ago, in 2024, where we interviewed 13,000 people within the seven markets we occupied in Europe. I have to caveat this quite carefully, because things have moved on, and I suspect that public perception has got worse, but at the time 51% of people were perfectly happy about data centres. Only 7% of people disliked data centres, so 93% of people either did not care and were neutral or liked them. We had much higher levels of acceptability than we had anticipated from the kind of media coverage we had seen.
+
+What worried us was that only 38% of people in the UK knew what a data centre was for. Although we have seen a lot of increase in awareness, we have not necessarily seen a parallel increase in understanding what these things do. Most worryingly of all, the age demographic that was least likely to associate their digital services with physical infrastructure were the 16 to 24 year-olds. I thought that was really worrying. There is a problem there. The biggest thing that upsets people about this, and I have been on both sides of development, is the sense of a lack of agency—feeling a lack of agency in projects, particularly if things are called in by Government when there has been a lot of controversy and then they appear to be passed, and you do not have any control over that. That is important.
+
+Design is also critical. If you are outside an industrial estate or a business park and you are encroaching on a different form of public realm, good design, location and appropriate design in conversation with the people who live there, will be affected by it and have to see it every day is absolutely critical.
+
+Baroness Willis of Summertown: This very much builds on what you have both talked about. I have been learning more and more. Understanding what is going on in the building of these data centres is a completely new area for us, I think, as a panel. Could you set out for us what can be done to limit the negative environmental impacts of data centres, given that this is where some of the biggest opposition comes from? To what extent is that actually happening right now, or is it potential?
+
+Emma Fryer: I will list some of the negative environmental impacts, starting with power. It is not the fact that we are using power; it is that we need it in certain places and it is clustered, so it adds strain to certain locations. Secondly, it is very important to set the record straight on water. Data centres do not need to use water. It is not an operational necessity for cooling; it is a technological choice. Most of the data centres we see in Europe use what we call closed-loop cooling. It is like your central heating system in reverse: instead of your water going around your central heating system from a boiler to the radiators, in a data centre the water goes around the servers and to a chiller to cool it down before it goes around the server again.
+
+Baroness Willis of Summertown: So why are they not using that in places like Texas and California, where the really big pushback is coming?
+
+Emma Fryer: I think it is because the use of water has an efficiency trade-off. It makes the operation of the data centre more energy efficient. But I cannot comment; all I can say is what we do here. Here, we would not use water in our designs. You can use water for data centre cooling; there is a range of options. We have an explainer on water that I can send to the committee.
+
+Baroness Willis of Summertown: That would be helpful not least in understanding what the difference is in terms of the energy required by having these two systems, because, of course, the other big pushback is on the grid and whether energy is available.
+
+Emma Fryer: It is a more efficient way of cooling, because if you are using what we call an adiabatic or evaporative system, you are doing a sort of water stream—sort of wet air over the surface. That uses the phase change of water to remove heat from the system, which is very efficient, but you lose that water and it can use a significant amount. There are different things that are more hybrid; there are all kinds of different approaches in that technology.
+
+I am really pleased to see how the ministerial statement has framed water use, because they have clearly thought about and understand it. The important thing about water use for data centres is that it needs to be location-suitable. There are places where it may be a good idea to have what we call a wet system, with plenty of water, especially if it is non potable and energy is constrained. But you perhaps do not really want to see large data centres in big cities where they are going to be using the most water in the middle of summer and where that supply may already be constrained. The Government have a very good grip on that.
+
+Another thing that came back from our survey was ugliness. Of course, these are highly secure buildings, but they do not necessarily have to be ugly. Then there are things like generators. We have to have generators to have continuous supply. They are very tightly regulated and controlled. Everything now has to be fitted with secondary abatement, so it is a tightly controlled activity.
+
+Another increasingly big topic is waste heat and the urban heat island effect. I think the answer is that all data centres should be essentially heat-reuse capable, so that we can collect and reuse that waste heat. Heat network systems are evolving all the time. We are moving from high-heat systems to what we call ambient generation-5 heat networks. You do not want to overinstall a lot of embedded carbon in equipment, but you can very easily make a data centre heat-use capable, particularly if you have a large site—that is not difficult or expensive—and then you have not created hostages to fortune because you cannot then reuse that waste heat.
+
+Then there is the urban heat island effect. If you have a dry-cooled data centre—we model this with CFD, so we know—the warm air does not form a local miasma. The study done on Slough was based on models that were not appropriate for that area. The warm air rises very quickly and disperses very quickly, so it does not form a localised effect. That is important.
+
+Baroness Willis of Summertown: Perhaps we can come to Professor Savona on this one. Do you not think that some of it is very bad public understanding and that the communication side of it has gone very wrong? People are deeply nervous. What can be done in terms of policy? Where should we be looking to bring in policy to support these data centres and make sure that they are delivered to the benefit of local people, rather than just being of detriment to their health and well-being? Have you thought about this, Maria?
+
+The Chair: Can you be as brief as you can? I am sorry; we have many more questions.
+
+Professor Maria Savona: There are interesting examples of how this has been designed. For example, Norway recently announced licensing data centres on the basis of selecting use, prioritising public interest use rather than, for example, cryptocurrency. There is also requiring matching generation or clean power generation vis-à-vis the excess grid capacity that is required. There are several potentially interesting tools that are actually even mentioned in the data centres covenant that the Government designed—except we probably need to be more precise on the implementation of those.
+
+The Chair: We have more questions, because this is such an interesting topic.
+
+Baroness Nicholson of Winterbourne: I apologise for being online. Professor Willis pointed out the potential negative environmental impact. What are your views? The lack of positive democratic input might be the reason for the public pushback. How would you tackle that one? Talking about policy is one thing, but we are talking about democratic accountability, which may not necessarily come quite so neatly inside the policy envelope that would come to a single Minister or a group of Ministers.
+
+The Chair: Could you answer as quickly as you can? We have a couple more questions that need to be asked pretty quickly.
+
+Professor Maria Savona: I believe that public engagement is first, which is why we academics offer experiments called citizen juries. Laying down all the information for the public allows them to get more informed and have a say on a decision about location. Having location scenarios could be very useful for the public. Incorporating their views, for example on the importance of size or of having a national strategy—and predictability of investment vis-à-vis the local community—would be important. This kind of engagement is a first priority for any well-designed government policy.
+
+Lord Drayson: CyrusOne builds and operates data centres. We are seeing a lot of volatility in stock markets and, with the move towards AI at the moment, there is talk of a bubble. What is the picture that you see right now, from CyrusOne’s perspective, in terms of the UK as an attractive investment location, compared to other countries in the world? Secondly, why are more data centres in the UK not owned by UK businesses?
+
+Emma Fryer: I probably cannot answer the second question, but I suspect that a higher proportion used to be. I think the sector has undergone a significant amount of consolidation through acquisition. If you look at the data centre ownership maybe 10 years ago, I suspect you would see a different proportion.
+
+Lord Drayson: It would be useful if you could share some data on that.
+
+Emma Fryer: I have some snapshots.
+
+Lord Drayson: What about our relative attractiveness in the context of the current volatility?
+
+Emma Fryer: On the current volatility, the UK to some extent is slightly insulated because we have no large training or model-building facilities here, which seems to be where most of the volatility might be if you are talking about AI bubbles and that kind of thing. We are a global leader in cloud, and we are still seeing very strong demand for cloud, which has been a sustained pattern for quite a long time. Bear in mind that some of that cloud delivers what is called curated AI anyway—think of Copilot or something like that. However, we will never be insulated from a global correction because obviously financing technology and supply chains—
+
+Lord Drayson: So basically the UK is focused on investing for inference, and you see no mismatch in demand and supply on that?
+
+Emma Fryer: No, although the demand signals are not clear for inference. They have been very clear for cloud, and the pent-up demand means that there is still some supply chain even if things wind down.
+
+Lord Drayson: Professor Savona, you have written that the UK faces a strategic choice: either aligning with Europe or aligning with the United States’s policies. What is the choice, in a nutshell, that you think the UK faces?
+
+Professor Maria Savona: I have written that exactly. One choice is full autonomy—full sovereignty—which would imply compliance costs vis-à-vis Europe. European digital policy, including the CADA—the Cloud and AI Development Act—is going towards “buy European” and building capacity for strategic autonomy. The UK should be aligned to that to avoid being isolated between the EU and the US. This is also very consistent with the recent EU-UK reset. On priorities, data adequacy is one of the UK’s strategic asks vis-à-vis the EU, and this has been incorporated in the CADA, so alignment with the EU would not put at risk the data adequacy side.
+
+Lord Drayson: So there is a choice, and your conclusion is that that choice should lean towards Europe rather than the United States?
+
+Professor Maria Savona: There should be a selective linkage to Europe, yes. We can strategically keep public procurement choices in the UK but also show compliance with the EU’s very articulated digital industrial policy. I think that is in the best interest.
+
+The Chair: My question for Ms Fryer is about the data centre covenant, mentioned by Professor Savona. As you know, this was mentioned in the Budget on 28 October, and it sets out the five tests that strategic data centres must meet. Those tests involve power, local benefit, environmental standards, employment and jobs, and data sovereignty and security. But I think it is acknowledged that details need to be worked out. Do you think the Government have the right priorities? Are those five tests the right five tests?
+
+Emma Fryer: It is a very good start. In particular, what the Government have done is start to own the narrative and create a social contract. That is really important. We do not have problems with any of those, and many are already being delivered through projects, so these are not unusual or outlandish requirements. For local benefit, we need to make sure that it is co-ordinated with existing S106 and SIL. Yes, it can be in addition to that, but we sometimes see duplication between those two. But those are details to be discussed, and generally we are very happy with that broad direction of travel within that covenant. We think the covenant is a good, positive step forward.
+
+The Chair: Are there any additional tests that you think they should have included?
+
+Emma Fryer: There are quite a lot of tests there already, so I would not seek to add to them. Maybe trying to determine an ability-to-deliver track record might be helpful with some of the expanded pipeline that we are seeing. If someone had looked closely at the ability to deliver, that might have narrowed that pipeline more quickly.
+
+Professor Maria Savona: I fully agree that the data covenant is very much going in the right direction. I probably would transform the “encourage” into “mandatory”. It is important to have mandatory reporting on the environmental impact and on the prediction for job creation—that is particularly important.
+
+Lord Winston: I am really unhappy about the remarks made about public engagement on these issues. We are really missing the plot completely. The idea that people will understand data centres and find them acceptable is being taken for granted. I do not think they will. We have to look at what we have learned from other mistakes. For example, there are many examples in science, and this is a much bigger one than most, that affect people’s relationships with and attitudes towards science. Take the argument we had with genetic screening, which is still going on and will continue. It is a minor thing, but really important. In vitro fertilisation took 20 years to get on the statute book. Even Margaret Thatcher could not get any kind of regulation on that from 1984 to 1991, but it is an example of something that completely, hugely changed people’s lives. The same is true of animal research, which of course now we cannot do, though it is vital to human life and health in many ways—as it is for animal health. Look at the results of public relationships to viruses. I could go on giving you a list. The point is that the argument surely needs to be, “This is fundamentally really useful to you”. Unless we get that argument across, are we not going to have great difficulty getting this accepted?
+
+Emma Fryer: Yes, and the biggest myth about data centres is, “Data centres have nothing to do with me”. If you like, it is another form of infrastructure that everybody needs but nobody wants. I agree with that point. From a developer point of view, where we have engaged well in advance and in depth, involved community and adapted our designs and the deliverables to the needs of that community, we have not had pushback. We have a very cordial ongoing relationship with the community at a large site in south Bucks, which you can imagine might have been a bit of a challenge. In fact, the design is a sort of cloaked data centre, partly sunk into the ground. It has been nicknamed the Teletubby data centre, which you can like or not. That has taken four years through planning, and involved continuous liaison with local people who can see the agency they have had in that project. They can see the influence they had on how it looks and is delivered. There are certain things that obviously we cannot change, but they can see their agency in that project. For that little microcosm, while there is a huge debate going on outside, we had what I would call a productive relationship. We are keen to protect that and make sure that we continue to be good corporate citizens through construction. We have only just started. We are certainly not out of the woods yet.
+
+Professor Maria Savona: In my experience with public engagement and the involvement of public voice, there is something consistent across topics. For instance, with the Centre for Inclusive Trade Policy we did another study in UK communities on how the public perceive trade policy. They trust independent assessment of local impact—for example, on the environmental impact of the location of a data centre, or the jobs multiplied. They tend to trust independent assessment and to trust the Government for very complex decision-making. They are wary of vested interests from other actors. This is something that emerges in all the experiments on public engagement in science policy and trade policy, and will be particularly so with the location of data centres. My view is that this is consistent across topics, so is going to be the case here as well.
+
+Lord Winston: Have we not all seen already the huge problems that the use of data in the public environment raises as well? Is that not something we should address much more carefully and have a vigorous look at—with professional people who understand those issues from that point of view, as well as with the public?
+
+Professor Maria Savona: Well, for example, one of the scenarios we did was related to cross-border data flows. We asked about whether they were willing to, for example, have high-science co-operation with countries that would not have the same data protection rules. The public involved said they would value public interest. For example, they were willing to share data when it came to strategic research or disease control and so on. That was the case with NHS data a few years ago. That is something where, if adequately informed, the public are able to understand the strategic choice of a Government.
+
+Going back to data centre location, if the Government are able to select priorities of use for data centres, that would be extremely helpful. Using the Norway example, it decided to deprioritise cryptocurrency use for data centres, which would be reassuring for the public as they would know the prioritisation of use of data centres.
+
+Lord Winston: It is different in Norway. One of the big issues here with data will be NHS rationing.
+
+Professor Maria Savona: Yes.
+
+Lord Winston: That is clearly going to happen because we cannot afford all the treatments we want to offer, and that is the sort of thing we need to be thinking about very carefully. I have offered an opinion; I really wanted your comment, not an opinion. Of course, my opinion is irrelevant but yours is important.
+
+Professor Maria Savona: This very much goes back to the issue of sovereignty—the idea that national strategic purposes are to be considered a sovereignty priority. I agree.
+
+The Chair: I must bring things to a close. Lord Verjee has the last question.
+
+Lord Verjee: Our inquiry will ultimately make recommendations to the Government. Could each of you give us your top three recommendations to the Government for their policy on developing compute capacity in the UK in the age of AI? Emma, would you like to go first?
+
+Emma Fryer: The UK has some very important strengths and we are not converting them into investment as effectively as we could. I would say, first and fundamentally, and this will not be a surprise: power delivery. We need to reverse that trend of underinvestment that has gone on for the last four decades and create accountability for the timely delivery of contracted connections.
+
+Secondly, we build on our strengths. AI growth zones were a good idea, but they were badly executed. We need to focus on our strengths and, rather than dictating the distribution of data centres, create the environment and right conditions for growth, and the market will do the rest.
+
+Own the narrative and take people with you. Build that social contract. Require high standards and tangible outcomes. I think the Government have made an excellent start on that already.
+
+The Chair: Professor Savona, what are your three top recommendations?
+
+Professor Maria Savona: I believe that a good step is the data centre covenant. My top recommendation would be to make it binding and to have verifiable measuring. The direction is set and the policy tools are there to be devised. Some of the issues included in there can be subject to independent assessment.
+
+Another important priority would be to make standardised disclosure for environmental impact and local economic impact mandatory. That would converge towards having a national data centre strategy, which is something I included in my research. This is public interest infrastructure and we should be treating it as such.
+
+The Chair: Thank you both very much for answering so many of our questions. It has been very informative, and we appreciate it very much. This session has now concluded.

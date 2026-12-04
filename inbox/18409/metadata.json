@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18409,
+  "activity_id": 39893,
+  "document_id": 316628,
+  "meeting_date": "2026-12-01",
+  "meeting_date_display": "1 December 2026",
+  "publication_date": "2026-12-02T15:37:03",
+  "title": "UK trade with the EU",
+  "committee": "Business, Innovation, Science and Trade Committee",
+  "committees": [
+    {
+      "id": 365,
+      "name": "Business, Innovation, Science and Trade Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9733,
+      "title": "UK trade with the EU",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Managing Director",
+      "organisation": "Broughton Transport"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Director of Sustainability and Growth",
+      "organisation": "Food and Drink Federation"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Head of Trade and Business Strategy",
+      "organisation": "National Farmers' Union"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Toby Ovens",
+    "Antonia Bance",
+    "Nesil Caliskan",
+    "Balwinder Dhoot",
+    "Gail Soutar",
+    "Sarah Edwards",
+    "Charlie Maynard",
+    "Chris Bloore"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18409/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18409",
+  "source_sha256": "00ad0e7123302079189c95190e2626dbf239f278be7982de12438c9bce74dd36",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18372,
+  "activity_id": 39609,
+  "document_id": 316226,
+  "meeting_date": "2026-11-25",
+  "meeting_date_display": "25 November 2026",
+  "publication_date": "2026-11-27T15:02:29",
+  "title": "Reconciliation",
+  "committee": "Northern Ireland Affairs Committee",
+  "committees": [
+    {
+      "id": 120,
+      "name": "Northern Ireland Affairs Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9754,
+      "title": "Reconciliation",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Independent Researcher and Consultant, and Trustee",
+      "organisation": "Contemporary Christianity"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Director",
+      "organisation": "Pivotal"
+    }
+  ],
+  "speaker_candidates": [
+    "II",
+    "Chair",
+    "Ann Watt",
+    "Dr Bollaert",
+    "Sir Alec Shelbrooke",
+    "Sean Woodcock",
+    "Mr Kohler",
+    "Gavin Robinson",
+    "Robin Swann",
+    "Katrina Murray",
+    "Adam Jogee",
+    "Sorcha Eastwood",
+    "Claire Hanna",
+    "David Smith",
+    "Peter Osborne",
+    "Jill Caskey",
+    "Mike Kane"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18372/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18372",
+  "source_sha256": "d00c503e57f58421ccf2034854f1d9dc16b8b62237863f75cb8847a14d85356f",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

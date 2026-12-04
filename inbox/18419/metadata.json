@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18419,
+  "activity_id": 39798,
+  "document_id": 316744,
+  "meeting_date": "2026-12-01",
+  "meeting_date_display": "1 December 2026",
+  "publication_date": "2026-12-03T17:00:30",
+  "title": "UK touring artists in the EU",
+  "committee": "European Affairs Committee",
+  "committees": [
+    {
+      "id": 516,
+      "name": "European Affairs Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10068,
+      "title": "UK touring artists in the EU",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Daniel Csorgo, Academic Fellow, European Policy Centre",
+      "role": "Academic Fellow",
+      "organisation": "European Policy Centre (EPC)"
+    },
+    {
+      "name": "Dr Joelle Grogan, Co-Academic Director, Rule of Law Clinic, CEU Democracy Institute; Visiting Senior Research Fellow, Sutherland School of Law, UCD",
+      "role": "Co-Academic Director",
+      "organisation": "Rule of Law Clinic, Central European University Democracy Institute"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "Daniel Csorgo",
+    "Dr Joelle Grogan",
+    "Lord Grantchester",
+    "Baroness Gustafsson",
+    "The Duke of Wellington",
+    "Baroness Ashton of Upholland",
+    "If I were in the European Parliament, I would also say to those Members",
+    "To be frank, the 90 days is not the main issue here. The system is logical",
+    "Lord Brennan of Canton"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18419/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18419",
+  "source_sha256": "fcd913dc3948dfe605f7c362e5d4304a40e175fa98de74bd96ffb4bc5243de2e",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

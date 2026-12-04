@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18384,
+  "activity_id": 39143,
+  "document_id": 316294,
+  "meeting_date": "2026-11-24",
+  "meeting_date_display": "24 November 2026",
+  "publication_date": "2026-11-30T11:27:32",
+  "title": "Children's tv and video content",
+  "committee": "Digital, Culture, Media and Sport Committee",
+  "committees": [
+    {
+      "id": 378,
+      "name": "Digital, Culture, Media and Sport Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9234,
+      "title": "Children's tv and video content",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Minister for Creative Industries, Media and Online Safety",
+      "organisation": "Department for Digital, Culture, Media and Sport"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Director, Media and International",
+      "organisation": "Department for Digital, Culture, Media and Sport"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Deputy Director for User Safety Policy",
+      "organisation": "Department for Digital, Culture, Media and Sport"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Ian Murray",
+    "Alison Hume",
+    "Jeff Smith",
+    "Nigel Huddleston",
+    "Dr Huq",
+    "Mr Alaba",
+    "Tom Rutland",
+    "Robert Specterman-Green",
+    "Daniel Okubo",
+    "Liz Jarvis",
+    "Alison Bennett",
+    "Jo Stevens"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18384/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18384",
+  "source_sha256": "5ead50bfdfb83dda6bd42cdb026dc9f6e64d86e282c82a724d83677cb661da57",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

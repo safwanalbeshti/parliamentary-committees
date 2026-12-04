@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18418,
+  "activity_id": 39797,
+  "document_id": 316743,
+  "meeting_date": "2026-12-01",
+  "meeting_date_display": "1 December 2026",
+  "publication_date": "2026-12-03T17:00:13",
+  "title": "UK touring artists in the EU",
+  "committee": "European Affairs Committee",
+  "committees": [
+    {
+      "id": 516,
+      "name": "European Affairs Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10068,
+      "title": "UK touring artists in the EU",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Dave Webster, Co-Chair, Cultural Exchange Coalition; and Head of International, Musicians' Union",
+      "role": "Co-Chair, Cultural Exchange Coalition; and Head of International",
+      "organisation": "Musicians' Union"
+    },
+    {
+      "name": "Anita Debaere, Co-Chair and Co-Convenor, Cultural Exchange Coalition; and Director, PEARLE (Live Performance Europe)",
+      "role": "Co-Chair and Co-Convenor, Cultural Exchange Coalition; and Director",
+      "organisation": "PEARLE (Live Performance Europe)"
+    },
+    {
+      "name": "Olga FitzRoy, Co-Convenor, Cultural Exchange Coalition; and Director of Campaigns and Engagement, UK Music",
+      "role": "Co-Convenor, Cultural Exchange Coalition; and Director of Campaigns and Engagement",
+      "organisation": "UK Music"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "Dave Webster",
+    "Olga FitzRoy",
+    "Anita Debaere",
+    "Lord Brennan of Canton",
+    "Baroness Ashton of Upholland",
+    "Lord Tugendhat",
+    "The Duke of Wellington",
+    "Baroness Smith of Newnham",
+    "Baroness Gustafsson",
+    "Lord Grantchester"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18418/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18418",
+  "source_sha256": "9d78c7fb34d7d7ec92f3e9adbf7d38398097fe765277848743d0d2abf1b1a9bb",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

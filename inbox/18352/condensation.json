@@ -1,0 +1,668 @@
+{
+  "schema_version": 1,
+  "source_id": 18352,
+  "source_sha256": "c2554ee7733223364db8b8fab8c21017440bcf665b63cc5c76c1c02d7441daf3",
+  "title": "Making the e-commerce agreement work",
+  "label": "25 November 2026 · Digital trade rules",
+  "summary": "Officials told the committee that the e-commerce agreement would give participating countries shared basic rules for digital trade, including electronic contracts and signatures. The UK can already use many of these practices, but smaller businesses may need help switching from paper documents. The witnesses defended putting the agreement into effect before it becomes a formal part of the World Trade Organization’s rules, while acknowledging that it leaves out issues such as data, AI and source code.",
+  "speakers": [
+    {
+      "label": "Chair",
+      "name": "Lord Johnson of Lainston",
+      "role": "Chair of the committee",
+      "kind": "chair"
+    },
+    {
+      "label": "Ayesha Ali",
+      "name": "Ayesha Ali",
+      "role": "Deputy Director, Digital Trade and Telecoms, Department for Business, Science, Innovation and Trade",
+      "kind": "witness"
+    },
+    {
+      "label": "Chris Basiurski",
+      "name": "Chris Basiurski",
+      "role": "Deputy Director, Global Trading System Team, Department for Business, Science, Innovation and Trade",
+      "kind": "witness"
+    },
+    {
+      "label": "Baroness Bi",
+      "name": "Baroness Bi",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Lord Hannay of Chiswick",
+      "name": "Lord Hannay of Chiswick",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Baroness Lawlor",
+      "name": "Baroness Lawlor",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Lord Stevenson of Balmacara",
+      "name": "Lord Stevenson of Balmacara",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Baroness Anelay of St Johns",
+      "name": "Baroness Anelay of St Johns",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Baroness Bonham-Carter of Yarnbury",
+      "name": "Baroness Bonham-Carter of Yarnbury",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Lord Anderson of Swansea",
+      "name": "Lord Anderson of Swansea",
+      "role": "Committee member",
+      "kind": "member"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "WTO",
+      "definition": "The World Trade Organization, where governments negotiate and oversee international trade rules."
+    },
+    {
+      "term": "Annex 4",
+      "definition": "The part of the WTO agreement that can contain agreements applying only to the members that sign them."
+    },
+    {
+      "term": "source code",
+      "definition": "The instructions written by programmers that make software work."
+    },
+    {
+      "term": "AI",
+      "definition": "Artificial intelligence: computer systems that perform tasks commonly associated with human intelligence."
+    },
+    {
+      "term": "Electronic Trade Documents Act",
+      "definition": "A UK law that allows certain trade documents to be used electronically instead of on paper."
+    }
+  ],
+  "chapters": [
+    {
+      "title": "What the agreement changes",
+      "takeaway": "The agreement sets shared basic rules for digital trade across many countries, but businesses will benefit only if they use them.",
+      "turns": [
+        {
+          "speaker": "Chair",
+          "text": "What will businesses gain from this agreement, and how will the Government help them use it? We’ve heard that only 15% of customs documents are digital. Does the UK need to do more?",
+          "evidence": [
+            {
+              "source_turn": 1,
+              "quote": "could you give us a summary of what you think those benefits are from your point of view, from the negotiation side and the business side, and can you say what the Government will do to make sure that people take advantage of these new agreements?"
+            },
+            {
+              "source_turn": 1,
+              "quote": "customs documentation being at 15% in the digital format"
+            }
+          ]
+        },
+        {
+          "speaker": "Ayesha Ali",
+          "text": "It’s the first global digital trade agreement before us. Its main advantage is giving businesses more predictable rules across participating countries. It covers things such as electronic contracts and signatures: people can buy a coffee with a phone, yet international trade still relies heavily on paper.",
+          "evidence": [
+            {
+              "source_turn": 2,
+              "quote": "the electronic commerce agreement is the first global digital trade agreement that we have in front of us. It aims to make trade cheaper, faster, fairer and more secure for businesses, consumers and workers. The biggest benefit of the agreement is that it brings certainty and regulatory interoperability."
+            },
+            {
+              "source_turn": 2,
+              "quote": "We heard earlier about things like electronic contracts and e-signatures. If you think about the world that we live in today, you can buy your coffee with a mobile phone yet trade is very much paper-based."
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Basiurski",
+          "text": "The interim arrangement also lets countries that are willing to agree rules make progress now, even though they can’t yet put the agreement formally into the WTO’s rules.",
+          "evidence": [
+            {
+              "source_turn": 3,
+              "quote": "on an interim basis, it helps us clear the obstacles of not being able to officially incorporate it into the WTO agreement."
+            },
+            {
+              "source_turn": 3,
+              "quote": "a very helpful way of making progress among those countries willing to make that progress."
+            }
+          ]
+        },
+        {
+          "speaker": "Baroness Bi",
+          "text": "Small businesses won’t benefit just because the agreement exists. What’s the plan to tell them about it and help them take the necessary steps?",
+          "evidence": [
+            {
+              "source_turn": 6,
+              "quote": "we will see the benefits only if SMEs in particular become aware of the opportunities it offers and are educated to understand that it is worth taking the steps necessary."
+            },
+            {
+              "source_turn": 6,
+              "quote": "can you give us a sense of what the plan is to do that?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ayesha Ali",
+          "text": "We publish information about the agreement and speak regularly with businesses. For the practical switch to digital documents, we’ve updated guidance to put the steps in one place. We’re also running trials with European partners to see how businesses adopt the technology.",
+          "evidence": [
+            {
+              "source_turn": 7,
+              "quote": "when we concluded the agreement, we set out communication on our websites; the WTO also has a website there which sets out the details of what each of those components entails. We have regular engagement with businesses and industry"
+            },
+            {
+              "source_turn": 7,
+              "quote": "having updated guidance—breaking it down and making it easier for businesses."
+            },
+            {
+              "source_turn": 7,
+              "quote": "We have launched a set of pilots with European partners to break it down in practice, where the UK is helping businesses adopt technical processes"
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "I’m not convinced that promoting the agreement in Geneva helps a small UK business. Support spending has fallen, and take-up clearly isn’t high enough. Please send us concrete details of how you’re helping smaller firms.",
+          "evidence": [
+            {
+              "source_turn": 8,
+              "quote": "There has been a steady reduction in spending on supporting businesses in this area"
+            },
+            {
+              "source_turn": 8,
+              "quote": "I do not see promoting this in Geneva helping our small businesses in the political village. If you could send us some concrete information on how we are helping small business to navigate this, that would be very helpful."
+            },
+            {
+              "source_turn": 8,
+              "quote": "There is not enough take-up and that is the fact."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Helping businesses make the switch",
+      "takeaway": "UK rules already permit digital trade documents, but officials are still testing what help smaller businesses need to use them.",
+      "turns": [
+        {
+          "speaker": "Lord Stevenson of Balmacara",
+          "text": "For smaller firms, does this mean changing how they work substantially, or building on what they already do?",
+          "evidence": [
+            {
+              "source_turn": 17,
+              "quote": "Is your assessment that the smaller companies need to change a lot of their practices in order to get the benefit of this, or is it largely about working on what they are already doing and building on top of that?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ayesha Ali",
+          "text": "They would have to change how they handle trade documents, which are still often on paper. UK rules already allow the change, but we need to understand why smaller and medium-sized firms aren’t adopting digital processes. That’s one purpose of the trials.",
+          "evidence": [
+            {
+              "source_turn": 18,
+              "quote": "It requires a change in how they would go about their business. For instance, currently, trade is very paper-based—a normal business may require lots of different documents to trade. We have the existing regulation to support that, but this is around culture change and adoption of that change."
+            },
+            {
+              "source_turn": 18,
+              "quote": "The work that we are doing on the pilots is to learn from that exercise for ourselves to see what the gap is and why SMEs and medium-sized enterprises are not adopting digitalised processes."
+            }
+          ]
+        },
+        {
+          "speaker": "Lord Stevenson of Balmacara",
+          "text": "When will those trials finish?",
+          "evidence": [
+            {
+              "source_turn": 19,
+              "quote": "You are a pilot stage at the moment; could you give us a time estimate?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ayesha Ali",
+          "text": "Trials with Germany, France and the Netherlands are under way and should finish early in the new year. We’re working with HMRC, the UK tax and customs authority, to understand the whole process for businesses. Reports from earlier trials are online.",
+          "evidence": [
+            {
+              "source_turn": 20,
+              "quote": "we currently have a few live with Germany, France and the Netherlands. We are due to conclude those early in the new year"
+            },
+            {
+              "source_turn": 20,
+              "quote": "We previously did a series of pilots last year, for which the reports can be found online"
+            },
+            {
+              "source_turn": 20,
+              "quote": "We are collaborating with HMRC on this new set of pilots to try to understand the end-to-end impact for businesses as well."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "So the UK doesn’t need new legislation for this agreement?",
+          "evidence": [
+            {
+              "source_turn": 22,
+              "quote": "There is no legislation associated with this agreement."
+            }
+          ]
+        },
+        {
+          "speaker": "Ayesha Ali",
+          "text": "That’s right. The rules are already in place.",
+          "evidence": [
+            {
+              "source_turn": 23,
+              "quote": "We currently have the rules in place, yes."
+            }
+          ]
+        },
+        {
+          "speaker": "Ayesha Ali",
+          "text": "We’re also testing more hands-on help. In planned trials, the UK will pay a technology provider to install a digital process in a business’s system and guide the business through using it.",
+          "evidence": [
+            {
+              "source_turn": 59,
+              "quote": "The pilots that I mentioned earlier that we are doing with Europe and will start with Japan in the new year are aimed at providing that active role-modelling of how this works in practice. The UK will sponsor a tech provider to come and implement this within a business’s system, hand-hold it through the process and show it how this works."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What the agreement leaves out",
+      "takeaway": "Its broad membership comes with narrower rules than some other UK trade agreements; data, AI and source code remain outside it.",
+      "turns": [
+        {
+          "speaker": "Baroness Lawlor",
+          "text": "How does this compare with other digital trade agreements, some of which address newer subjects such as AI?",
+          "evidence": [
+            {
+              "source_turn": 12,
+              "quote": "How does the ECA compare with other agreements?"
+            },
+            {
+              "source_turn": 12,
+              "quote": "DEPA and the ASEAN DEFA, which are now regarded as cutting-edge because they include AI"
+            }
+          ]
+        },
+        {
+          "speaker": "Ayesha Ali",
+          "text": "This agreement reaches 67 countries, giving it wider coverage. Agreements among fewer countries can go further on what they cover. This one doesn’t set rules on data or AI, though we know work on those subjects isn’t finished.",
+          "evidence": [
+            {
+              "source_turn": 14,
+              "quote": "The beauty of the Agreement on Electronic Commerce is that it cuts across 67 countries, so you are getting a global baseline. The other agreements you mentioned are between a smaller number of countries."
+            },
+            {
+              "source_turn": 14,
+              "quote": "the ECA does not get into things such as data or AI, but we are very conscious of that and that our work is not done in that regard."
+            }
+          ]
+        },
+        {
+          "speaker": "Baroness Lawlor",
+          "text": "Does that mean the UK isn’t party to any agreement covering AI?",
+          "evidence": [
+            {
+              "source_turn": 15,
+              "quote": "what you are saying is that we are not party to any agreement at the moment that covers AI, but nor does this one and that is what we have to work on. Am I right?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ayesha Ali",
+          "text": "No. Other UK digital agreements cover more ground. Our recent trade agreement with Korea, for example, included AI provisions. This e-commerce agreement doesn’t.",
+          "evidence": [
+            {
+              "source_turn": 16,
+              "quote": "the UK has a very ambitious digital precedent."
+            },
+            {
+              "source_turn": 16,
+              "quote": "The FTA we did with Korea recently had provisions on AI, for instance."
+            },
+            {
+              "source_turn": 16,
+              "quote": "However, the ECA does not."
+            }
+          ]
+        },
+        {
+          "speaker": "Baroness Bonham-Carter of Yarnbury",
+          "text": "We heard earlier that the agreement doesn’t protect source code. Isn’t that particularly worrying for smaller businesses?",
+          "evidence": [
+            {
+              "source_turn": 30,
+              "quote": "there being no protection for source codes. That really disturbed me. It must affect SMEs very highly"
+            }
+          ]
+        },
+        {
+          "speaker": "Ayesha Ali",
+          "text": "It doesn’t cover source code, AI or data. Those subjects matter to businesses, and talks about them have begun informally at the WTO. We hope to negotiate them formally after putting this agreement into effect. It has already taken six years to reach this point.",
+          "evidence": [
+            {
+              "source_turn": 31,
+              "quote": "it does not get into things like source code, AI or data, all of which are very important for businesses."
+            },
+            {
+              "source_turn": 31,
+              "quote": "informal dialogue has already begun in that space. We hope that, once we implement the ECA in its current form, we can get into formal negotiations on that. It has taken six years to get the ECA to where it is"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why WTO approval has stalled",
+      "takeaway": "The witnesses distinguished objections to formally adding the agreement to WTO rules from decisions not to join it.",
+      "turns": [
+        {
+          "speaker": "Lord Hannay of Chiswick",
+          "text": "Given the US position, aren’t we effectively choosing an agreement that can operate without formal WTO approval because the route to approval is blocked?",
+          "evidence": [
+            {
+              "source_turn": 9,
+              "quote": "it is a choice between the two things we have to choose from: a WTO-anchored e-agreement and the agreement we have here, which is not WTO-anchored."
+            },
+            {
+              "source_turn": 9,
+              "quote": "So, basically, this is making the best of a bad job, is it not?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ayesha Ali",
+          "text": "The US took part in the early negotiations but didn’t sign this interim agreement. There’s an important distinction, though: five countries formally objected to adding it to the WTO rules, and the US wasn’t one of them. I hope it will engage with the agreement again.",
+          "evidence": [
+            {
+              "source_turn": 10,
+              "quote": "the US engaged initially in the ECA negotiations, and it is unfortunate that they decided not to sign up to the ECA in its interim form."
+            },
+            {
+              "source_turn": 10,
+              "quote": "five countries objected to ECA incorporation into Annexe 4; there may be other countries that have concerns, but they did not formally object. The US did not formally object to Annexe 4 incorporation."
+            },
+            {
+              "source_turn": 10,
+              "quote": "I hope that the US will engage again on the ECA in due course."
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Basiurski",
+          "text": "The US has strong views, but it is taking part in wider WTO reform discussions. Countries disagree on different issues; we hope those discussions will produce proposals for ministers to consider at the next conference.",
+          "evidence": [
+            {
+              "source_turn": 11,
+              "quote": "The US has particularly strong interests and strong views at the moment"
+            },
+            {
+              "source_turn": 11,
+              "quote": "it was actively engaged in the reform process in Geneva"
+            },
+            {
+              "source_turn": 11,
+              "quote": "we are hoping that the current negotiations, which are operating at rapid pace, or at least much faster than we perhaps projected they would, will come with concrete proposals for Ministers to consider at the next ministerial conference in about 18 months’ time."
+            }
+          ]
+        },
+        {
+          "speaker": "Lord Hannay of Chiswick",
+          "text": "Why have countries opposed formally adding this agreement to the WTO rules? Are their objections about the agreement itself, or are they trying to gain concessions elsewhere?",
+          "evidence": [
+            {
+              "source_turn": 33,
+              "quote": "Can you characterise the main reasons that countries have given for not allowing this to be a multilateral instrument and to be anchored in the WTO?"
+            },
+            {
+              "source_turn": 33,
+              "quote": "To what extent are those reasons simply classical uses of the unanimity requirement at the WTO, which people use to create leverage for trade concessions—possibly in a completely different field—that they are seeking?"
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Basiurski",
+          "text": "There are three broad reasons. Some countries object in principle to a WTO agreement made by only some members. Others, especially countries outside it, worry about effects they can’t yet judge. And broader diplomatic tensions or bargaining over other trade issues may also play a part.",
+          "evidence": [
+            {
+              "source_turn": 34,
+              "quote": "The first is that we often hear a disagreement on the role of plurilateralism itself."
+            },
+            {
+              "source_turn": 34,
+              "quote": "Those who are not members of it and not part of the negotiations on it will have to assess whether they are harmed by it or whether they have legitimate interests or concerns that would be impacted by it."
+            },
+            {
+              "source_turn": 34,
+              "quote": "The third reason I would bracket among the diplomatic and geopolitical considerations as well as perhaps being a negotiating tactic."
+            }
+          ]
+        },
+        {
+          "speaker": "Lord Hannay of Chiswick",
+          "text": "Will the UK actively address those concerns and encourage countries to join, rather than just wait for them to change their minds?",
+          "evidence": [
+            {
+              "source_turn": 35,
+              "quote": "we as a country are going to be fairly active in trying to persuade non-signatories of this plurilateral agreement to join it, and thus to increase the chances of that by addressing the problems that they say they have up to now over joining it. Is that the sort of policy that we will pursue over the next few years"
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Basiurski",
+          "text": "Persuading a country to join and persuading it not to block formal WTO recognition are different tasks. Some countries won’t join. We’re trying to hear their concerns, address possible harm and give them a way to raise problems later. The UK has published a paper on how WTO discussions could handle such concerns about agreements among some members.",
+          "evidence": [
+            {
+              "source_turn": 36,
+              "quote": "There is trying to persuade them of the merits of joining the agreement, and there is trying to persuade them not to try to block the incorporation of the agreement. Those are two different things."
+            },
+            {
+              "source_turn": 36,
+              "quote": "recognise that they may have legitimate concerns and try to mitigate those, providing opportunities for dialogue for people to raise their concerns, and to demonstrate to them that they are not disadvantaged as a result of it and provide opportunities for them to come back to us in future if they feel that in practice it has gone against them."
+            },
+            {
+              "source_turn": 36,
+              "quote": "we released a paper a few weeks ago on the topic of plurilaterals."
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Basiurski",
+          "text": "That paper concerns agreements among some WTO members generally—not the future contents of this particular agreement.",
+          "evidence": [
+            {
+              "source_turn": 40,
+              "quote": "We should make a clear distinction again: I speak about the topic of plurilaterals in general."
+            }
+          ]
+        },
+        {
+          "speaker": "Ayesha Ali",
+          "text": "On this agreement specifically, we regularly speak with countries that haven’t signed, both to explain its benefits and to understand their concerns. Digital trade is changing quickly; this agreement is only a start.",
+          "evidence": [
+            {
+              "source_turn": 41,
+              "quote": "we regularly engage with those who have not signed up to the e-commerce agreement, both to communicate the benefits and to understand their concerns."
+            },
+            {
+              "source_turn": 41,
+              "quote": "it is a fast-evolving area, and what we are doing at the moment is just the start."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Putting it into effect—and widening access",
+      "takeaway": "The UK wants formal WTO recognition eventually, while offering practical support to countries and businesses that may struggle to adopt digital trade.",
+      "turns": [
+        {
+          "speaker": "Baroness Lawlor",
+          "text": "Is this meant to be temporary while you seek wider WTO backing?",
+          "evidence": [
+            {
+              "source_turn": 42,
+              "quote": "What will the status be, and will it be regarded as interim pending wider support?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ayesha Ali",
+          "text": "Yes. Negotiations took place at the WTO, with its staff supporting them. We still intend to add the agreement formally to Annex 4 of the WTO framework. We’ve tried twice and will try again when the time is right; that requires support from the wider WTO.",
+          "evidence": [
+            {
+              "source_turn": 43,
+              "quote": "We see it very much as a WTO initiative. It has been negotiated on WTO premises with the blessings of WTO Ministers. It has had secretariat support and continues to do so."
+            },
+            {
+              "source_turn": 43,
+              "quote": "the intention is to incorporate it as part of Annex 4 in the WTO framework"
+            },
+            {
+              "source_turn": 43,
+              "quote": "We have had two attempts at incorporating it into Annex 4, and we will find the right point in the future to try again."
+            },
+            {
+              "source_turn": 45,
+              "quote": "Yes, that will need the support of the wider WTO."
+            }
+          ]
+        },
+        {
+          "speaker": "Baroness Bonham-Carter of Yarnbury",
+          "text": "Does going ahead before that happens pose a risk to the UK’s commitment to trade based on shared rules?",
+          "evidence": [
+            {
+              "source_turn": 46,
+              "quote": "are you concerned about risks in the decision to move ahead with the agreement outside the WTO framework, given our commitment to rules-based trade?"
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Basiurski",
+          "text": "It has prompted questions about the agreement’s standing and the WTO’s support for it. But we regard it as a WTO process that hasn’t yet been formally added to its rules. Waiting indefinitely would also mean missing the agreement’s potential benefits. We think it was right to proceed and still want formal recognition later.",
+          "evidence": [
+            {
+              "source_turn": 47,
+              "quote": "going ahead with this interim measure has opened up some debates in Geneva about legitimacy and—as in the previous question from Baroness Lawlor—about the use of the secretariat, the use of the director-general and so on."
+            },
+            {
+              "source_turn": 47,
+              "quote": "we would not say it is outside the framework: we would say that it is within the framework, but has not yet been incorporated."
+            },
+            {
+              "source_turn": 47,
+              "quote": "We did not see that as imminent or realistic in the short timeframe."
+            },
+            {
+              "source_turn": 47,
+              "quote": "We stand behind this agreement and think it was right to go ahead. We want it to be interim, and to find our way into annex 4 in future"
+            }
+          ]
+        },
+        {
+          "speaker": "Baroness Anelay of St Johns",
+          "text": "What about smaller businesses overseas that lack the technology or skills to use this agreement? Is the UK working with its development colleagues to help them?",
+          "evidence": [
+            {
+              "source_turn": 24,
+              "quote": "those who have the least access to the IT itself or the ability to operate it that are going to suffer as a result of the way in which we are proceeding with the e-commerce agreement."
+            },
+            {
+              "source_turn": 24,
+              "quote": "do you work with the Foreign Office—including through official development assistance—to find ways to support SMEs overseas, so that they can benefit from the e-commerce agreement as well?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ayesha Ali",
+          "text": "We work with Foreign Office colleagues. The agreement allows countries more time to put its rules in place if they need it, and we provide technical help and training. Just over a third of the participating countries are developing or least-developed countries.",
+          "evidence": [
+            {
+              "source_turn": 25,
+              "quote": "We work with colleagues at the FCDO, and we also have a strong development angle within the ECA."
+            },
+            {
+              "source_turn": 25,
+              "quote": "we have an implementation period factored into the adoption of the ECA, recognising that some countries will not find it as easy as we do to take on the ECA. We also provide technical assistance and capability building in that regard as well."
+            },
+            {
+              "source_turn": 53,
+              "quote": "just over a third of ECA participants are developing or least-developed countries."
+            }
+          ]
+        },
+        {
+          "speaker": "Baroness Anelay of St Johns",
+          "text": "Are you also discussing internet access? Without it, smaller businesses can’t trade much beyond their local area.",
+          "evidence": [
+            {
+              "source_turn": 28,
+              "quote": "unless people have access to that, the SMEs cannot operate except on a very localised basis."
+            },
+            {
+              "source_turn": 26,
+              "quote": "Is there any conversation, do you believe, with Governments to ensure that there is at least access to the internet?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ayesha Ali",
+          "text": "The agreement includes a provision about access to and use of the internet. I’d have to check what the Foreign Office is doing on internet access in practice.",
+          "evidence": [
+            {
+              "source_turn": 29,
+              "quote": "There is a provision on access to and use of the internet. But in terms of what is actually happening on the ground for the FCDO, I would need to look into that, and I am happy to do so."
+            }
+          ]
+        },
+        {
+          "speaker": "Lord Anderson of Swansea",
+          "text": "How much help is the UK providing at home and abroad to make sure businesses and less-equipped countries can use these rules?",
+          "evidence": [
+            {
+              "source_turn": 52,
+              "quote": "What can you tell us about the Government’s role in capacity building, both at home and abroad?"
+            },
+            {
+              "source_turn": 52,
+              "quote": "Is that done mainly through the WTO or are other bodies concerned with the capacity building of those countries, mainly smaller ones, which are less well equipped in this field?"
+            }
+          ]
+        },
+        {
+          "speaker": "Ayesha Ali",
+          "text": "Japan, Singapore and Australia led the talks at the outset, and the UK helped shape the agreement. Countries needing more time can have up to five years, or longer if required, to put it into effect. I can send the committee details of the UK’s assistance.",
+          "evidence": [
+            {
+              "source_turn": 53,
+              "quote": "Japan, Singapore and Australia were the original co-convenors of the electronic commerce agreement. The UK has been a strong ally and supporter of that agreement"
+            },
+            {
+              "source_turn": 53,
+              "quote": "we influenced and shaped what we have in front of us today in the ECA."
+            },
+            {
+              "source_turn": 53,
+              "quote": "an implementation period, which can be up to five years or more if required, to help developing countries with efforts to implement within their own legal frameworks."
+            },
+            {
+              "source_turn": 56,
+              "quote": "We can take that away."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

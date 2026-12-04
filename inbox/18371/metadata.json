@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18371,
+  "activity_id": 39594,
+  "document_id": 316224,
+  "meeting_date": "2026-11-24",
+  "meeting_date_display": "24 November 2026",
+  "publication_date": "2026-11-27T14:22:43",
+  "title": "Fiscal devolution in England",
+  "committee": "Economic Affairs Committee",
+  "committees": [
+    {
+      "id": 175,
+      "name": "Economic Affairs Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9761,
+      "title": "Fiscal devolution in England",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Rt Hon James Murray MP",
+      "role": "Financial Secretary to the Treasury",
+      "organisation": "HM Treasury"
+    },
+    {
+      "name": "Henry Elks",
+      "role": "Deputy Director of Local Government and Reform",
+      "organisation": "HM Treasury"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "James Murray",
+    "Lord Young of Cookham",
+    "Henry Elks",
+    "Baroness Penn",
+    "Lord Petitgas",
+    "Lord Reid of Cardowan",
+    "Lord Carrington of Fulham",
+    "Baroness Alexander of Cleveden",
+    "Lord Butler of Brockwell",
+    "Lord Razzall",
+    "Lord Newby",
+    "Lord Prentis of Leeds"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18371/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18371",
+  "source_sha256": "da98e69ad1724395dbc87282fc6b7f985dc0a2a3fb9bcee671b84bb3673f0826",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18400,
+  "activity_id": 39455,
+  "document_id": 316445,
+  "meeting_date": "2026-11-25",
+  "meeting_date_display": "25 November 2026",
+  "publication_date": "2026-12-01T12:01:56",
+  "title": "HM Treasury and the economics of climate and nature",
+  "committee": "Environmental Audit Committee",
+  "committees": [
+    {
+      "id": 62,
+      "name": "Environmental Audit Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9753,
+      "title": "HM Treasury and the economics of climate and nature",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Darren Jones",
+      "role": "Former Chief Secretary",
+      "organisation": "HM Treasury"
+    }
+  ],
+  "speaker_candidates": [
+    "Witness",
+    "Chair",
+    "Darren Jones",
+    "Dr Roz Savage",
+    "Adrian Ramsay",
+    "Manuela Perteghella",
+    "Barry Gardiner",
+    "Chris Hinchliff"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18400/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18400",
+  "source_sha256": "9ca387a91e4b02bf27cdd6d9786c79705f20765b8eae6014c28359ad12489bb6",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

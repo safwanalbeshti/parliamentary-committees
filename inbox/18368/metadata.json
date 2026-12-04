@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18368,
+  "activity_id": 39751,
+  "document_id": 316214,
+  "meeting_date": "2026-11-24",
+  "meeting_date_display": "24 November 2026",
+  "publication_date": "2026-12-01T12:08:35",
+  "title": "Future of UK compute in the age of AI",
+  "committee": "Science and Technology Committee",
+  "committees": [
+    {
+      "id": 193,
+      "name": "Science and Technology Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10109,
+      "title": "Future of UK compute in the age of AI",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Professor Maria Savona",
+      "role": "Professor of Economics",
+      "organisation": "Centre for Inclusive Trade Policy, University of Sussex"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Director of Public policy, Europe",
+      "organisation": "CyrusOne"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "Professor Maria Savona",
+    "Emma Fryer",
+    "Lord Ranger of Northwood",
+    "Lord Patel",
+    "Lord Berkeley",
+    "Baroness Willis of Summertown",
+    "Baroness Nicholson of Winterbourne",
+    "Lord Drayson",
+    "Lord Winston",
+    "Lord Verjee"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18368/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18368",
+  "source_sha256": "504d9756f9b0f64a3bb8a3880a46735877b96e4b2cdd21ce494215c54d295d17",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

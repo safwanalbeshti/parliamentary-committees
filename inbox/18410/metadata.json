@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18410,
+  "activity_id": 39911,
+  "document_id": 316635,
+  "meeting_date": "2026-12-01",
+  "meeting_date_display": "1 December 2026",
+  "publication_date": "2026-12-02T15:44:46",
+  "title": "UK trade with the EU",
+  "committee": "Business, Innovation, Science and Trade Committee",
+  "committees": [
+    {
+      "id": 365,
+      "name": "Business, Innovation, Science and Trade Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9733,
+      "title": "UK trade with the EU",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Director of Policy",
+      "organisation": "Society of Motor Manufacturers and Traders"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Director General",
+      "organisation": "UK Steel"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Matt Ogg",
+    "Peter Brennan",
+    "Nesil Caliskan",
+    "Sarah Edwards",
+    "Antonia Bance",
+    "That is what the Business Secretary said as well",
+    "Charlie Maynard"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18410/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18410",
+  "source_sha256": "c1624494b8f943ccb2ba5be80d7344bfd708704b52a9e7855cc0151d8b1899f5",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18375,
+  "activity_id": 39688,
+  "document_id": 316240,
+  "meeting_date": "2026-11-25",
+  "meeting_date_display": "25 November 2026",
+  "publication_date": "2026-11-27T17:11:22",
+  "title": "Pensions adequacy – auto-enrolment contributions for low earners and their employers",
+  "committee": "Work and Pensions Committee",
+  "committees": [
+    {
+      "id": 164,
+      "name": "Work and Pensions Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10005,
+      "title": "Pensions adequacy – auto-enrolment contributions for low earners and their employers",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "David Hale",
+      "role": "Government Affairs Director",
+      "organisation": "Federation of Small Businesses"
+    },
+    {
+      "name": "Laurence Raeburn-Smith",
+      "role": "Policy Manager",
+      "organisation": "Confederation of British Industry"
+    },
+    {
+      "name": "Joshua Toovey",
+      "role": "Head of Policy and Research",
+      "organisation": "IPSE (The Self-Employed Association)"
+    },
+    {
+      "name": "David Sheen",
+      "role": "Public Affairs Director",
+      "organisation": "UK Hospitality"
+    }
+  ],
+  "speaker_candidates": [
+    "II",
+    "Chair",
+    "Laurence Raeburn-Smith",
+    "David Hale",
+    "David Sheen",
+    "Joshua Toovey",
+    "Steve Darling",
+    "Mr Bedford",
+    "John Milne",
+    "Damien Egan",
+    "Liz Twist",
+    "Baroness Drake",
+    "Professor Pearce",
+    "Sir Ian Cheshire",
+    "Neil Duncan-Jordan"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18375/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18375",
+  "source_sha256": "5bd6ae00e378d85fe70c71f53da37fcd03e52c876d7d3300842c1386ee283314",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

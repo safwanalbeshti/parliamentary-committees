@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18382,
+  "activity_id": 39690,
+  "document_id": 316289,
+  "meeting_date": "",
+  "meeting_date_display": "",
+  "publication_date": "2026-11-30T10:50:37",
+  "title": "Regulatory sandboxes in financial services",
+  "committee": "Financial Services Regulation Committee",
+  "committees": [
+    {
+      "id": 697,
+      "name": "Financial Services Regulation Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10006,
+      "title": "Regulatory sandboxes in financial services",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Janine Hirt",
+      "role": "CEO",
+      "organisation": "Innovate Finance"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "Janine Hirt",
+    "Lord Sharkey",
+    "Lord Hill of Oareford",
+    "Baroness Donaghy",
+    "Lord Vaux of Harrowden",
+    "Lord Davies of Brixton",
+    "Lord Griffiths of Fforestfach",
+    "Lord Lilley",
+    "Lord Turnbull",
+    "Lord Hollick"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18382/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18382",
+  "source_sha256": "15ba9c5fa771e6f042386e6035a35c8ed3acbf36432d0fd1820429bc4f4e2746",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

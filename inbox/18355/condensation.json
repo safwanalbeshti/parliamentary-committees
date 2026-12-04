@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "source_id": 18355,
+  "source_sha256": "5dcf590aace6fa30b4c0de5d362c08f6e8557c4eb540a2abd57b7889bd2b1b82",
+  "title": "Requests for debates on shared housing and dementia",
+  "label": "24 November 2026 · Backbench debate requests",
+  "summary": "MPs asked the committee for time in the main House of Commons Chamber to debate two issues: the effects of converting family homes into shared housing, and the future of dementia prevention, diagnosis, treatment and care. Both applicants wanted a Chamber debate despite a long waiting list. The committee heard their cases but did not announce a decision in public.",
+  "speakers": [
+    {
+      "label": "Chair",
+      "name": "Bob Blackman",
+      "role": "Chair of the Backbench Business Committee",
+      "kind": "chair"
+    },
+    {
+      "label": "Sir Oliver Dowden",
+      "name": "Sir Oliver Dowden",
+      "role": "MP applying for a debate on shared housing",
+      "kind": "witness"
+    },
+    {
+      "label": "Will Stone",
+      "name": "Will Stone",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Chris Bloore",
+      "name": "Chris Bloore",
+      "role": "MP applying for a debate on dementia",
+      "kind": "witness"
+    },
+    {
+      "label": "Linsey Farnsworth",
+      "name": "Linsey Farnsworth",
+      "role": "MP supporting the dementia debate application",
+      "kind": "witness"
+    },
+    {
+      "label": "Martin Vickers",
+      "name": "Martin Vickers",
+      "role": "Committee member",
+      "kind": "member"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Westminster Hall",
+      "definition": "A place where MPs can hold debates outside the main House of Commons Chamber."
+    },
+    {
+      "term": "frontotemporal dementia",
+      "definition": "A form of dementia that can first change a person's behaviour or personality rather than their memory."
+    },
+    {
+      "term": "NICE",
+      "definition": "The body that advises England's health service on which treatments it should offer."
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Family homes converted into shared housing",
+      "takeaway": "Sir Oliver Dowden wanted MPs to examine what more councils could do about problems linked to converted family homes.",
+      "turns": [
+        {
+          "speaker": "Chair",
+          "text": "You're asking for a debate in the main Chamber about small houses converted for multiple occupants. What's the case for it?",
+          "evidence": [
+            {
+              "source_turn": 1,
+              "quote": "The first application is from Sir Oliver Dowden, a request for a debate in the Chamber on the proliferation of unregulated small houses in multiple occupation. Please present your case, Oliver."
+            }
+          ]
+        },
+        {
+          "speaker": "Sir Oliver Dowden",
+          "text": "Colleagues tell me they're seeing family homes bought and converted for large numbers of often single occupants. They report antisocial behaviour and frustration about the effect on their neighbourhoods. MPs from different parties and parts of the country have raised this with me.",
+          "evidence": [
+            {
+              "source_turn": 2,
+              "quote": "people are purchasing family homes in their constituency, gaining planning permission to convert them and then having very large numbers of often single occupants, who are not suitable for family areas, causing antisocial behaviour."
+            },
+            {
+              "source_turn": 2,
+              "quote": "There is a lot of frustration from colleagues across party about the impact that that is having on their local areas"
+            },
+            {
+              "source_turn": 2,
+              "quote": "this is something that cuts across all areas of the country and cuts across party lines"
+            }
+          ]
+        },
+        {
+          "speaker": "Sir Oliver Dowden",
+          "text": "I'd like a debate focused on specific changes: for example, whether councils should have stronger powers through licensing or through the planning rules that govern these conversions. There have been broader debates before, but this would let MPs examine possible measures in more detail.",
+          "evidence": [
+            {
+              "source_turn": 2,
+              "quote": "a lot of ideas for how we could strengthen powers for local councils to address that, whether through tightening the licensing or the way that article 4 directions operate."
+            },
+            {
+              "source_turn": 2,
+              "quote": "There have been previous general debates on this issue, including in Westminster Hall, but I think colleagues would benefit from the opportunity to debate in more detail specific measures that could be taken to tighten up the regulation of houses in multiple occupation."
+            }
+          ]
+        },
+        {
+          "speaker": "Will Stone",
+          "text": "There's a long queue for debates in the main Chamber. Would you take another debate in Westminster Hall, or would you rather wait?",
+          "evidence": [
+            {
+              "source_turn": 3,
+              "quote": "We have a monumental list of debates waiting for the Chamber. Would you be content with another Westminster Hall debate, or would you rather wait? It could take a while."
+            }
+          ]
+        },
+        {
+          "speaker": "Sir Oliver Dowden",
+          "text": "I'd rather wait. We've already debated this in Westminster Hall, and I've drafted a proposal that would let MPs discuss the issues in more detail in the main Chamber.",
+          "evidence": [
+            {
+              "source_turn": 4,
+              "quote": "I think I would rather wait, because we have had debates in Westminster Hall, and I have sought to draft a motion that enables us to debate these issues in some more detail. Particularly given that it has been debated in Westminster Hall, I am content to wait, to enable colleagues to have time in the main Chamber."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "The Chamber waiting list is long, while the Westminster Hall list is short. The committee staff will contact you.",
+          "evidence": [
+            {
+              "source_turn": 5,
+              "quote": "there is a long waiting list for the Chamber, and a very short waiting list for Westminster Hall, but the Clerks will be in touch with you in due course."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A wider debate on dementia",
+      "takeaway": "Chris Bloore and Linsey Farnsworth argued that the timing of decisions on dementia services and treatment justified a broad Chamber debate.",
+      "turns": [
+        {
+          "speaker": "Chair",
+          "text": "Chris, you're asking for a Chamber debate on preventing dementia and on research, diagnosis and care. Why now?",
+          "evidence": [
+            {
+              "source_turn": 6,
+              "quote": "It is an application for a debate in the Chamber on dementia prevention, research, diagnosis and care. Over to you, Chris."
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Bloore",
+          "text": "Two brothers in my constituency, Jordan and Cian Adams, lost their mother, Geraldine, to frontotemporal dementia at 52. That condition can begin with changes in behaviour rather than memory, so it may be missed. Both brothers carry the same gene and expect symptoms in their 40s.",
+          "evidence": [
+            {
+              "source_turn": 7,
+              "quote": "two brothers in my constituency, Jordan and Cian Adams, ran the London Marathon—one of them with a fridge on his back—because their mum, Geraldine, died of frontotemporal dementia at just 52."
+            },
+            {
+              "source_turn": 7,
+              "quote": "FTD does not begin with forgetting; it begins with changes in character and behaviour, so it is often missed and it strikes people in their prime—their 40s, 50s and 60s. Jordan and Cian carry the same gene and expect symptoms in their 40s."
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Bloore",
+          "text": "They ran 33 marathons in 33 days across Ireland and raised nearly £2 million for research. Their story is one reason I want Parliament to discuss what happens next for families affected by dementia.",
+          "evidence": [
+            {
+              "source_turn": 7,
+              "quote": "They then ran 33 marathons in 33 days, one in every county of Ireland, raising nearly £2 million for research."
+            },
+            {
+              "source_turn": 7,
+              "quote": "For Jordan and Cian, for Redditch and the rest of my constituency, and for every family affected across Britain, I think it is time now for Parliament to have its say on the future of dementia care."
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Bloore",
+          "text": "The scale is enormous: around 1 million people live with dementia. A new national plan for dementia and frailty services is due by the end of the year, but it has no funding specifically set aside, and a national dementia lead hasn't yet been appointed.",
+          "evidence": [
+            {
+              "source_turn": 7,
+              "quote": "1 million people live with dementia, more than half a million of them diagnosed in England. Every three minutes somebody else develops it, as one in three of us born today will."
+            },
+            {
+              "source_turn": 7,
+              "quote": "the first modern service framework for dementia and frailty is due by the end of this year, with no ringfenced funding and a national dementia tsar yet to be appointed."
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Bloore",
+          "text": "NICE hasn't recommended the first drug that can slow Alzheimer's, while blood tests that could help diagnose it earlier are still waiting to be used. I worry that people who can pay privately may get more time than people who must wait for care.",
+          "evidence": [
+            {
+              "source_turn": 7,
+              "quote": "NICE has already declined the first drug that can slow Alzheimer’s, while blood tests that could transform early diagnosis wait in the wings. Without proper scrutiny, we risk seeing two tiers forming: those who can pay privately for precious time, and those who wait and watch."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "Linsey, would you like to add anything?",
+          "evidence": [
+            {
+              "source_turn": 8,
+              "quote": "Do you wish to add anything, Linsey?"
+            }
+          ]
+        },
+        {
+          "speaker": "Linsey Farnsworth",
+          "text": "My father has frontotemporal dementia and was misdiagnosed twice; my father-in-law has Alzheimer's. They were diagnosed within months of each other in 2016, so I've lived with this for years. But it affects families across the country.",
+          "evidence": [
+            {
+              "source_turn": 9,
+              "quote": "my father has frontotemporal dementia, which was originally misdiagnosed twice, and my father-in-law has Alzheimer’s disease. They were diagnosed within a few months of each other, back in 2016, so I have been living with this for some time."
+            },
+            {
+              "source_turn": 9,
+              "quote": "this is something that affects families across the country."
+            }
+          ]
+        },
+        {
+          "speaker": "Linsey Farnsworth",
+          "text": "Dementia is the UK's biggest killer. In a survey of patients using GP services, only 47.8% of respondents with dementia or Alzheimer's felt confident managing problems caused by their condition, compared with 82% of respondents receiving cancer care. That shows a stark difference in patients' experiences.",
+          "evidence": [
+            {
+              "source_turn": 9,
+              "quote": "It is the biggest killer in the UK."
+            },
+            {
+              "source_turn": 9,
+              "quote": "just 47.8% of respondents to the GP patient survey who had dementia or Alzheimer’s felt confident in managing issues caused by their condition. When we compare that with the respondents on cancer care, 82% of those patients were confident. There is already a huge disparity in the care that is provided."
+            }
+          ]
+        },
+        {
+          "speaker": "Linsey Farnsworth",
+          "text": "The last Chamber debate on dementia that I know of was over a year ago and focused on care. This one would cover the whole course of a person's illness: prevention, diagnosis, treatment and care. That's why we're asking for Chamber time.",
+          "evidence": [
+            {
+              "source_turn": 9,
+              "quote": "The last dementia-related debate that I am aware of in the Chamber was more than a year ago now"
+            },
+            {
+              "source_turn": 9,
+              "quote": "That debate was specifically on dementia care. The debate we are proposing is on prevention, diagnosis, treatment, care and the whole pathway for a dementia patient’s life."
+            },
+            {
+              "source_turn": 9,
+              "quote": "I would ask you for time in the Chamber to be set aside for this important topic."
+            }
+          ]
+        },
+        {
+          "speaker": "Linsey Farnsworth",
+          "text": "Forty-two MPs have signed up to speak, and others expressed interest but couldn't commit because of their party positions. There's support from across the House.",
+          "evidence": [
+            {
+              "source_turn": 9,
+              "quote": "My hon. Friend has 42 Members signed up to speak in the debate; there were many others who expressed an interest, but could not commit for reasons of their positions within their party, but it is fair to say that there is a lot of cross-Bench support for this topic."
+            }
+          ]
+        },
+        {
+          "speaker": "Martin Vickers",
+          "text": "The 42 MPs signed up not just to support the debate but to speak. In some recent debates, few of those who signed up actually came. Are you confident they'll turn out?",
+          "evidence": [
+            {
+              "source_turn": 10,
+              "quote": "They are of course, as it says at the top of the form, signing not just in support of the debate, but to speak. We have had a number of recent debates where very few of the people who signed up have actually attended. Are you reasonably confident that you can get a good turnout from those 42?"
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Bloore",
+          "text": "Yes. For my previous Royal Mail debate, about 80 MPs signed and well over 100 spoke. We'd try to get twice as many people as have signed this application to contribute, either by speaking or by asking questions during the debate.",
+          "evidence": [
+            {
+              "source_turn": 11,
+              "quote": "Yes. I think the last application that I submitted to this Committee was my Royal Mail debate, where I had 80 or so signatures and I think well over 100 people actually spoke."
+            },
+            {
+              "source_turn": 11,
+              "quote": "we would be looking to try to double the number of people who have put their names to this application to come and contribute, whether through speeches or interventions."
+            }
+          ]
+        },
+        {
+          "speaker": "Chris Bloore",
+          "text": "This is an important point for decisions about dementia and Alzheimer's care. We want enough MPs in the Chamber to make the case to the Government that it needs to make the right choices for the future.",
+          "evidence": [
+            {
+              "source_turn": 11,
+              "quote": "This is an incredibly important crossroads in terms of what happens with dementia care and Alzheimer’s"
+            },
+            {
+              "source_turn": 11,
+              "quote": "We are saying to the Government, “This is the time to make the right decisions for the future.” It is incumbent on us to ensure that there are enough people in that Chamber to make that point strongly."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "There's a long wait for a Chamber debate and a short one for Westminster Hall. Taking a Westminster Hall debate wouldn't rule out a Chamber debate later if too many MPs wanted to take part.",
+          "evidence": [
+            {
+              "source_turn": 12,
+              "quote": "we have a long waiting list for the main Chamber and a very short waiting list for Westminster Hall. If you were minded to take a Westminster Hall debate, it would not prevent you from having a Chamber debate later in the Session, if the debate was oversubscribed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

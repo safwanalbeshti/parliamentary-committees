@@ -2565,5 +2565,462 @@ window.COMMITTEE_ROOMS = {
    "Gordon Lyons": "front_5",
    "Simita Kumar": "front_6"
   }
+ },
+ "oral-evidence-18348": {
+  "image": "rooms/oral-evidence-18348.webp?v=8af1771a",
+  "width": 1689,
+  "height": 931,
+  "seats": {
+   "seat_k": {
+    "x": 87.7,
+    "y": 41.8
+   },
+   "seat_n": {
+    "x": 86.1,
+    "y": 58.8
+   },
+   "seat_h": {
+    "x": 66.4,
+    "y": 30.7
+   },
+   "seat_g": {
+    "x": 57.6,
+    "y": 29.8
+   },
+   "seat_d": {
+    "x": 36.5,
+    "y": 33.5
+   },
+   "seat_a": {
+    "x": 16.5,
+    "y": 43.7
+   },
+   "front_5": {
+    "x": 54.5,
+    "y": 67.3
+   },
+   "front_4": {
+    "x": 43.2,
+    "y": 64.6
+   },
+   "front_3": {
+    "x": 32.1,
+    "y": 61.5
+   },
+   "front_2": {
+    "x": 21.5,
+    "y": 58.5
+   }
+  },
+  "cast": {
+   "Chair": "seat_h",
+   "Mr Betts": "seat_a",
+   "Rupert Lowe": "seat_d",
+   "Matt Turmaine": "seat_g",
+   "Sarah Green": "seat_k",
+   "Al Carns": "seat_n",
+   "Dame Sarah Healey": "front_2",
+   "Sinead O’Sullivan": "front_3",
+   "Alexandra Fitzpatrick": "front_4",
+   "Sarah Maclean": "front_5"
+  }
+ },
+ "oral-evidence-18349": {
+  "image": "rooms/oral-evidence-18349.webp?v=cf7f7e4e",
+  "width": 1689,
+  "height": 931,
+  "seats": {
+   "seat_k": {
+    "x": 88.3,
+    "y": 41.9
+   },
+   "seat_l": {
+    "x": 87.5,
+    "y": 47.1
+   },
+   "seat_n": {
+    "x": 85.6,
+    "y": 58.7
+   },
+   "seat_i": {
+    "x": 77.7,
+    "y": 33.9
+   },
+   "seat_h": {
+    "x": 66.6,
+    "y": 30.5
+   },
+   "seat_f": {
+    "x": 49.3,
+    "y": 30.1
+   },
+   "seat_d": {
+    "x": 36.2,
+    "y": 34.0
+   },
+   "seat_c": {
+    "x": 30.6,
+    "y": 36.1
+   },
+   "seat_a": {
+    "x": 16.6,
+    "y": 43.9
+   },
+   "front_5": {
+    "x": 54.5,
+    "y": 67.3
+   },
+   "front_4": {
+    "x": 43.2,
+    "y": 64.6
+   },
+   "front_3": {
+    "x": 32.1,
+    "y": 61.5
+   },
+   "front_2": {
+    "x": 21.5,
+    "y": 58.5
+   }
+  },
+  "cast": {
+   "Chair": "seat_h",
+   "Jessica Toale": "seat_a",
+   "Aphra Brandreth": "seat_c",
+   "Dr Ahmed": "seat_d",
+   "Alex Ballinger": "seat_f",
+   "Fleur Anderson": "seat_i",
+   "Abtisam Mohamed": "seat_k",
+   "Edward Morello": "seat_l",
+   "Sir John Whittingdale": "seat_n",
+   "Mr Falconer": "front_2",
+   "Ed Miliband": "front_3",
+   "Nick Dyer": "front_4",
+   "Lindy Cameron": "front_5"
+  }
+ },
+ "oral-evidence-18350": {
+  "image": "rooms/oral-evidence-18350.webp?v=512551c6",
+  "width": 1689,
+  "height": 931,
+  "seats": {
+   "seat_k": {
+    "x": 88.3,
+    "y": 41.9
+   },
+   "seat_l": {
+    "x": 87.5,
+    "y": 47.1
+   },
+   "seat_n": {
+    "x": 85.6,
+    "y": 58.7
+   },
+   "seat_i": {
+    "x": 77.7,
+    "y": 33.9
+   },
+   "seat_h": {
+    "x": 66.6,
+    "y": 30.5
+   },
+   "seat_f": {
+    "x": 49.3,
+    "y": 30.1
+   },
+   "seat_d": {
+    "x": 36.2,
+    "y": 34.0
+   },
+   "seat_c": {
+    "x": 30.6,
+    "y": 36.1
+   },
+   "seat_a": {
+    "x": 16.6,
+    "y": 43.9
+   },
+   "front_5": {
+    "x": 54.5,
+    "y": 67.3
+   },
+   "front_4": {
+    "x": 43.2,
+    "y": 64.6
+   },
+   "front_3": {
+    "x": 32.1,
+    "y": 61.5
+   },
+   "front_2": {
+    "x": 21.5,
+    "y": 58.5
+   }
+  },
+  "cast": {
+   "Chair": "seat_h",
+   "Jessica Toale": "seat_a",
+   "Aphra Brandreth": "seat_c",
+   "Dr Ahmed": "seat_d",
+   "Alex Ballinger": "seat_f",
+   "Fleur Anderson": "seat_i",
+   "Abtisam Mohamed": "seat_k",
+   "Edward Morello": "seat_l",
+   "Sir John Whittingdale": "seat_n",
+   "Mr Falconer": "front_2",
+   "Ed Miliband": "front_3",
+   "Nick Dyer": "front_4",
+   "Lindy Cameron": "front_5"
+  }
+ },
+ "oral-evidence-18351": {
+  "image": "rooms/oral-evidence-18351.webp?v=0b5eee73",
+  "width": 1689,
+  "height": 931,
+  "seats": {
+   "seat_k": {
+    "x": 87.4,
+    "y": 41.5
+   },
+   "seat_l": {
+    "x": 87.7,
+    "y": 47.4
+   },
+   "seat_n": {
+    "x": 86.0,
+    "y": 60.2
+   },
+   "seat_i": {
+    "x": 77.7,
+    "y": 33.6
+   },
+   "seat_h": {
+    "x": 66.5,
+    "y": 30.9
+   },
+   "seat_f": {
+    "x": 49.2,
+    "y": 31.0
+   },
+   "seat_d": {
+    "x": 36.4,
+    "y": 33.6
+   },
+   "seat_c": {
+    "x": 30.2,
+    "y": 36.5
+   },
+   "seat_a": {
+    "x": 16.8,
+    "y": 43.7
+   },
+   "front_5": {
+    "x": 54.5,
+    "y": 67.3
+   },
+   "front_4": {
+    "x": 43.2,
+    "y": 64.6
+   },
+   "front_3": {
+    "x": 32.1,
+    "y": 61.5
+   }
+  },
+  "cast": {
+   "Chair": "seat_h",
+   "Baroness Bi": "seat_a",
+   "Lord Hannay of Chiswick": "seat_c",
+   "Lord McDonald of Salford": "seat_d",
+   "Lord Anderson of Swansea": "seat_f",
+   "Lord German": "seat_i",
+   "Baroness Anelay of St Johns": "seat_k",
+   "Lord Stevenson of Balmacara": "seat_l",
+   "Baroness Bonham-Carter of Yarnbury": "seat_n",
+   "Neil Ross": "front_3",
+   "Chris Southworth": "front_4",
+   "Ana Peres": "front_5"
+  }
+ },
+ "oral-evidence-18352": {
+  "image": "rooms/oral-evidence-18352.webp?v=62ec9439",
+  "width": 1689,
+  "height": 931,
+  "seats": {
+   "seat_j": {
+    "x": 85.3,
+    "y": 37.6
+   },
+   "seat_l": {
+    "x": 87.9,
+    "y": 48.5
+   },
+   "seat_n": {
+    "x": 85.4,
+    "y": 59.0
+   },
+   "seat_h": {
+    "x": 66.5,
+    "y": 30.9
+   },
+   "seat_g": {
+    "x": 57.7,
+    "y": 30.6
+   },
+   "seat_e": {
+    "x": 41.3,
+    "y": 29.9
+   },
+   "seat_c": {
+    "x": 30.2,
+    "y": 36.5
+   },
+   "seat_a": {
+    "x": 16.8,
+    "y": 43.7
+   },
+   "front_4": {
+    "x": 43.2,
+    "y": 64.6
+   },
+   "front_3": {
+    "x": 32.1,
+    "y": 61.5
+   }
+  },
+  "cast": {
+   "Chair": "seat_h",
+   "Baroness Bi": "seat_a",
+   "Lord Hannay of Chiswick": "seat_c",
+   "Baroness Lawlor": "seat_e",
+   "Lord Stevenson of Balmacara": "seat_g",
+   "Baroness Anelay of St Johns": "seat_j",
+   "Baroness Bonham-Carter of Yarnbury": "seat_l",
+   "Lord Anderson of Swansea": "seat_n",
+   "Ayesha Ali": "front_3",
+   "Chris Basiurski": "front_4"
+  }
+ },
+ "oral-evidence-18353": {
+  "image": "rooms/oral-evidence-18353.webp?v=5af05a04",
+  "width": 1689,
+  "height": 931,
+  "seats": {
+   "seat_k": {
+    "x": 88.1,
+    "y": 41.9
+   },
+   "seat_n": {
+    "x": 86.6,
+    "y": 56.3
+   },
+   "seat_h": {
+    "x": 66.3,
+    "y": 30.9
+   },
+   "seat_g": {
+    "x": 57.5,
+    "y": 30.3
+   },
+   "seat_d": {
+    "x": 36.0,
+    "y": 33.7
+   },
+   "seat_a": {
+    "x": 15.9,
+    "y": 44.1
+   },
+   "front_4": {
+    "x": 43.2,
+    "y": 64.6
+   }
+  },
+  "cast": {
+   "Chair": "seat_h",
+   "Charlotte Cane": "seat_a",
+   "Richard Baker": "seat_d",
+   "Peter Lamb": "seat_g",
+   "Luke Taylor": "seat_k",
+   "Markus Campbell-Savours": "seat_n",
+   "Richard Las": "front_4"
+  }
+ },
+ "oral-evidence-18354": {
+  "image": "rooms/oral-evidence-18354.webp?v=57bc9050",
+  "width": 1689,
+  "height": 931,
+  "seats": {
+   "seat_j": {
+    "x": 85.3,
+    "y": 37.9
+   },
+   "seat_n": {
+    "x": 85.9,
+    "y": 59.0
+   },
+   "seat_h": {
+    "x": 66.2,
+    "y": 30.5
+   },
+   "seat_e": {
+    "x": 41.9,
+    "y": 31.9
+   },
+   "seat_a": {
+    "x": 16.4,
+    "y": 44.3
+   },
+   "front_4": {
+    "x": 43.2,
+    "y": 64.6
+   }
+  },
+  "cast": {
+   "Chair": "seat_h",
+   "Kit Malthouse": "seat_a",
+   "Maya Ellis": "seat_e",
+   "Martin Wrigley": "seat_j",
+   "Steve Yemm": "seat_n",
+   "Professor Smith": "front_4"
+  }
+ },
+ "oral-evidence-18355": {
+  "image": "rooms/oral-evidence-18355.webp?v=1a9387d5",
+  "width": 1689,
+  "height": 931,
+  "seats": {
+   "seat_n": {
+    "x": 86.1,
+    "y": 58.5
+   },
+   "seat_h": {
+    "x": 66.5,
+    "y": 30.5
+   },
+   "seat_a": {
+    "x": 16.8,
+    "y": 43.9
+   },
+   "front_5": {
+    "x": 54.5,
+    "y": 67.3
+   },
+   "front_4": {
+    "x": 43.2,
+    "y": 64.6
+   },
+   "front_3": {
+    "x": 32.1,
+    "y": 61.5
+   }
+  },
+  "cast": {
+   "Chair": "seat_h",
+   "Will Stone": "seat_a",
+   "Martin Vickers": "seat_n",
+   "Sir Oliver Dowden": "front_3",
+   "Chris Bloore": "front_4",
+   "Linsey Farnsworth": "front_5"
+  }
  }
 };

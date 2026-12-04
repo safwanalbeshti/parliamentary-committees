@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18389,
+  "activity_id": 39731,
+  "document_id": 316332,
+  "meeting_date": "2026-11-24",
+  "meeting_date_display": "24 November 2026",
+  "publication_date": "2026-11-30T13:16:52",
+  "title": "Entrepreneurship and business",
+  "committee": "Business, Innovation, Science and Trade Committee",
+  "committees": [
+    {
+      "id": 365,
+      "name": "Business, Innovation, Science and Trade Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10031,
+      "title": "Entrepreneurship and business",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Minister for Small Business and Enterprise",
+      "organisation": "Department for Business, Innovation, Science and Trade"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Minister for Science, Innovation and Investment",
+      "organisation": "Department for Business, Innovation, Science and Trade"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Director, Small Business Growth",
+      "organisation": "Department for Business, Innovation, Science and Trade"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Deputy Director, Innovation Ecosystem",
+      "organisation": "Department for Business, Innovation, Science and Trade"
+    }
+  ],
+  "speaker_candidates": [
+    "Science and Technology Committee member also present",
+    "Chair",
+    "Chris McDonald",
+    "Lord Leong",
+    "Maya Ellis",
+    "Nesil Caliskan",
+    "Dan Aldridge",
+    "Leigh Ingham",
+    "Sarah Edwards"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18389/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18389",
+  "source_sha256": "e8fc236305fe5a694dd6fbc097012b1028ed03ebc3b7160b98ddee187d5b0f9f",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

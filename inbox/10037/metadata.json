@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 10037,
+  "activity_id": 16917,
+  "document_id": 305909,
+  "meeting_date": "2022-03-30",
+  "meeting_date_display": "30 March 2022",
+  "publication_date": "2026-11-30T15:35:29",
+  "title": "The work of the Prime Minister (Rt Hon Boris Johnson MP)",
+  "committee": "Liaison Committee (Commons)",
+  "committees": [
+    {
+      "id": 103,
+      "name": "Liaison Committee (Commons)",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 500,
+      "title": "The work of the Prime Minister (Rt Hon Boris Johnson MP)",
+      "type": "Regular evidence sessions"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Rt Hon Boris Johnson MP, Prime Minister",
+      "role": "",
+      "organisation": ""
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "The Prime Minister",
+    "Pete Wishart",
+    "Catherine McKinnell",
+    "Tom Tugendhat",
+    "Sarah Champion",
+    "Julian Knight",
+    "Dame Diana Johnson",
+    "Sir Bill Wiggin",
+    "Neil Parish",
+    "On the fertiliser, I make the same point",
+    "Philip Dunne",
+    "Mel Stride",
+    "Stephen Timms"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/10037/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/10037",
+  "source_sha256": "49cae17c399e02b8b22c982cd9adf47023865427c3ad16648a20915f6b80e4e2",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

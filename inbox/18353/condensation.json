@@ -1,0 +1,1028 @@
+{
+  "schema_version": 1,
+  "source_id": 18353,
+  "source_sha256": "1840afb4a5ddfaa28b0b7eff499aca57bc88029c65e4222a3c45fb873be7a335",
+  "title": "How should the public sector’s fraud watchdog work?",
+  "label": "24 November 2026 · Fraud reviewer appointment",
+  "summary": "The committee questioned Richard Las, the Government’s preferred candidate for a new independent reviewer role. He said the reviewer should check that fraud investigators use their powers lawfully, but also ask whether their work prevents losses and fixes weaknesses in public services. Members pressed him on his independence, how he would judge success, and what he would do if Ministers resisted an uncomfortable report. He described practical ways to review investigations, while acknowledging that he had not settled every question about reporting to Parliament.",
+  "speakers": [
+    {
+      "label": "Chair",
+      "name": "Simon Hoare",
+      "role": "Chair of the committee",
+      "kind": "chair"
+    },
+    {
+      "label": "Richard Las",
+      "name": "Richard Las",
+      "role": "Government’s preferred candidate for Independent Reviewer of the Public Sector Fraud Authority",
+      "kind": "witness"
+    },
+    {
+      "label": "Charlotte Cane",
+      "name": "Charlotte Cane",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Richard Baker",
+      "name": "Richard Baker",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Peter Lamb",
+      "name": "Peter Lamb",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Luke Taylor",
+      "name": "Luke Taylor",
+      "role": "Committee member",
+      "kind": "member"
+    },
+    {
+      "label": "Markus Campbell-Savours",
+      "name": "Markus Campbell-Savours",
+      "role": "Committee member",
+      "kind": "member"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Public Sector Fraud Authority",
+      "definition": "The government body set up to help tackle fraud against public services."
+    },
+    {
+      "term": "HMRC",
+      "definition": "His Majesty’s Revenue and Customs, the UK government department responsible for collecting taxes."
+    },
+    {
+      "term": "DWP",
+      "definition": "The Department for Work and Pensions, which administers benefits and pensions."
+    },
+    {
+      "term": "National Audit Office",
+      "definition": "The independent body that examines how the UK government spends public money."
+    }
+  ],
+  "chapters": [
+    {
+      "title": "What the job is for",
+      "takeaway": "Las said the reviewer should examine both whether fraud powers are used properly and whether using them makes a difference.",
+      "turns": [
+        {
+          "speaker": "Chair",
+          "text": "Let’s start with the basics. What counts as fraud to you?",
+          "evidence": [
+            {
+              "source_turn": 1,
+              "quote": "How do you define fraud?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "Here, it’s mainly about deliberately gaining money improperly or illegally. It might be someone taking an opportunity, organised criminals stealing tax or benefits, or corruption involving contracts or positions. Weak systems can make fraud easier, particularly when public bodies don’t share information well.",
+          "evidence": [
+            {
+              "source_turn": 2,
+              "quote": "fraud is mainly about illegal and inappropriate financial gain. I think it takes many forms."
+            },
+            {
+              "source_turn": 2,
+              "quote": "We see a lot of organised fraud, particularly in sectors where people are getting contracts or are stealing tax or other forms of Government reliefs or benefits in an organised way."
+            },
+            {
+              "source_turn": 2,
+              "quote": "That often happens where you see crossovers between different agencies and Government Departments that do not talk to each other as well as they could, or where the system is not built as well as it could be."
+            },
+            {
+              "source_turn": 2,
+              "quote": "It might be about positions and the ability to get contracts—those sorts of things."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "Does someone have to plan it in advance? And what about people who cover for them?",
+          "evidence": [
+            {
+              "source_turn": 3,
+              "quote": "Do you think there is an element of planning and premeditation that sits behind all of it, or is some of it spontaneous and then mined?"
+            },
+            {
+              "source_turn": 5,
+              "quote": "And those who cover up for people who are taking: would they also be covered by your definition?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "Even a spur-of-the-moment act involves knowing it’s wrong and choosing to do it. It isn’t just a mistake. I’d include people who cover for the person committing the fraud.",
+          "evidence": [
+            {
+              "source_turn": 4,
+              "quote": "Even the opportunistic has to have an element of intent. It is not an error or a mistake; it is a deliberate action. Even if it is spontaneous, it is seeing an opportunity and taking that opportunity, but knowing that it is wrong."
+            },
+            {
+              "source_turn": 6,
+              "quote": "They would be. That would start to get into conspiracy. Absolutely, yes."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "What would you actually do as independent reviewer?",
+          "evidence": [
+            {
+              "source_turn": 9,
+              "quote": "If I asked you, as the reviewer, “What’s your role and what do you do?”, how would you answer that question?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "I’d check that the investigation service follows the law and uses its powers properly. But following every step correctly isn’t enough: I’d also ask whether its investigations and efforts to recover money actually reduce fraud, then recommend improvements.",
+          "evidence": [
+            {
+              "source_turn": 10,
+              "quote": "It is about ensuring that the enforcement service exercises its functions, principally, in keeping with the legislation."
+            },
+            {
+              "source_turn": 10,
+              "quote": "you can conduct an investigation that might be perfect in how it has followed the processes—but has it made any difference in the end? Has it had an impact on fraud?"
+            },
+            {
+              "source_turn": 10,
+              "quote": "to advise and make recommendations on how we can ensure that investigations, recoveries and enforcement activity are conducted appropriately and effectively"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "The job appeals to me because it covers more than the fraud work I did at HMRC. It’s also a new role, overseeing a new service. I’ve built investigation services before, and I’d like to use that experience to help reduce fraud.",
+          "evidence": [
+            {
+              "source_turn": 8,
+              "quote": "I have worked for a number of years in HMRC, which is a very complex organisation, looking at all sorts of fraud."
+            },
+            {
+              "source_turn": 8,
+              "quote": "we are talking about a new role—if successful, I would be the first in this role—and a new service that is just starting up"
+            },
+            {
+              "source_turn": 8,
+              "quote": "I have built investigation services in the past"
+            },
+            {
+              "source_turn": 8,
+              "quote": "I have spent all my career in public service and am very passionate about trying to make a difference and trying to reduce fraud in particular."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Experience, independence and the scale of fraud",
+      "takeaway": "Las argued that his investigation experience would help him review the new service, while insisting that his long civil-service career would not stop him challenging it.",
+      "turns": [
+        {
+          "speaker": "Charlotte Cane",
+          "text": "You’ve said you have no interests or commitments that could cast doubt on your independence or political impartiality. Is that still your answer, and is there anything in your past conduct that might raise concerns?",
+          "evidence": [
+            {
+              "source_turn": 11,
+              "quote": "you do not have any financial or other interests, roles or commitments that could give rise even to the perception of a conflict of interest or bring into question your political impartiality. Can you confirm that?"
+            },
+            {
+              "source_turn": 13,
+              "quote": "Are there any other things about your previous conduct—past incidents or episodes—that, if they did come to light, would give grounds to suggest that your appointment may not have been appropriate?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "Yes, I can confirm the first point, and I’m not aware of anything in my past conduct that would raise that concern.",
+          "evidence": [
+            {
+              "source_turn": 12,
+              "quote": "I can, yes."
+            },
+            {
+              "source_turn": 14,
+              "quote": "I am not aware of any, no."
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Baker",
+          "text": "Why does your experience leading HMRC’s fraud investigation service make you suitable to review this one?",
+          "evidence": [
+            {
+              "source_turn": 17,
+              "quote": "Until recently, you were the director and chief investigation officer of the HMRC fraud investigation service."
+            },
+            {
+              "source_turn": 17,
+              "quote": "Could you expand on why you think that experience would be particularly helpful?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "I ran a service of about 5,000 people doing different kinds of investigations, including criminal and non-criminal cases, penalties and recovering money. I oversaw fraud training too. That taught me what tends to work and what doesn’t, though I wouldn’t assume the new service must copy HMRC.",
+          "evidence": [
+            {
+              "source_turn": 18,
+              "quote": "There are some 5,000 people in the organisation, in lots of different professions; many of them are criminal investigators"
+            },
+            {
+              "source_turn": 18,
+              "quote": "As well as criminal investigations, there will be civil investigations. There are penalties involved in financial recovery work."
+            },
+            {
+              "source_turn": 18,
+              "quote": "I oversaw that training activity and its development"
+            },
+            {
+              "source_turn": 18,
+              "quote": "I have a sense of what works well. Probably just as importantly, I have a sense of what does not work well"
+            },
+            {
+              "source_turn": 18,
+              "quote": "It does not mean I am wedded to doing it one way"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Baker",
+          "text": "But you’ve spent your whole career in the civil service. Can you really review a government service independently?",
+          "evidence": [
+            {
+              "source_turn": 19,
+              "quote": "Having spent your career entirely within the civil service, do you think you have a sufficiently independent perspective to carry out the role of independent reviewer?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "I think so. At HMRC, I was used to making operational decisions without Ministers directing them. I’ve also given Ministers professional advice that set out the pros and cons. Agreeing with your boss all the time isn’t how you add value; you have to give your own well-founded judgment.",
+          "evidence": [
+            {
+              "source_turn": 20,
+              "quote": "I am used to and expect to have a fair degree—in fact, a full degree—of operational independence without recourse to having to be directed by Ministers."
+            },
+            {
+              "source_turn": 20,
+              "quote": "I provided policy advice to Ministers in the past and would give my professional opinion in that sense, including the pros and cons of a course of action."
+            },
+            {
+              "source_turn": 20,
+              "quote": "you do not add value by agreeing with your boss constantly; you add value by giving your professional judgment and opinion and coming up with recommendations that are well founded."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "How big is fraud against the public sector, and do the authorities have enough powers to deal with it?",
+          "evidence": [
+            {
+              "source_turn": 23,
+              "quote": "Could you give us your perception of the scale of fraud in the public sector, and then align that with the resource and teeth that the position has?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "The National Audit Office’s estimate for fraud across the public sector was £55 billion to £81 billion, mostly involving tax and social security. For the other areas relevant here, it gave a very wide range: £3 billion to £28 billion. My judgment is that the true figure may be higher, but I don’t know by how much. I don’t think the main problem is a lack of powers; it’s using and coordinating the powers we have.",
+          "evidence": [
+            {
+              "source_turn": 24,
+              "quote": "it was somewhere between £55 billion and £81 billion. The vast bulk of that, according to its estimates, is tax and social security."
+            },
+            {
+              "source_turn": 24,
+              "quote": "The estimates for the rest of the public sector, which essentially would be within the scope of this area, were between £3 billion and £28 billion."
+            },
+            {
+              "source_turn": 24,
+              "quote": "My personal view—which is just a judgment based on the fact that some of those estimates are based on detected fraud, as opposed to understanding the whole system—would be that it is probably a bit higher than that. I do not know how much"
+            },
+            {
+              "source_turn": 24,
+              "quote": "Generally speaking, I do not think we are lacking in teeth. It is about how we use them, how we co-ordinate them and how we make sure we get the best impact from them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Choosing where to act",
+      "takeaway": "Las said investigators cannot tackle every case, so the authority must choose where it can have the greatest effect and help stop fraud before it happens.",
+      "turns": [
+        {
+          "speaker": "Chair",
+          "text": "Should fixing the weakness that allowed a fraud matter as much as pursuing the fraud itself?",
+          "evidence": [
+            {
+              "source_turn": 27,
+              "quote": "Is there merit in taking the approach that it is useful to provide equal weight and attention not only to addressing the result, i.e. the fraud, but to identifying and driving through speedily—to urge the speedy driving through of—the closing of loopholes"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "Absolutely. You can’t deal with fraud through investigations alone. Depending on the problem, you might recover money, close a loophole, change a rule or investigate. You also need ways to spot trouble early and tell the people who design public services what needs fixing.",
+          "evidence": [
+            {
+              "source_turn": 26,
+              "quote": "The vulnerability might be financial, and you can chase the finances and get those quickly, but it might be that your regulatory action could quickly tighten a loophole; we could say that we need to change the legislation or the framework; or we conduct some investigations."
+            },
+            {
+              "source_turn": 28,
+              "quote": "You are not leading me; that is absolutely what I believe."
+            },
+            {
+              "source_turn": 28,
+              "quote": "you cannot investigate yourself out of fraud. Eventually, you have to think about what the causes are and you have to look at what you can do to prevent the fraud from happening in the first place, having early detection systems"
+            },
+            {
+              "source_turn": 28,
+              "quote": "you need to speak to the policy makers and other people."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "Would you tell Parliament when you find weaknesses that public bodies are slow to fix?",
+          "evidence": [
+            {
+              "source_turn": 29,
+              "quote": "would you see yourself providing Parliament or this Committee with a report of where you have identified loopholes in processes, in systems and so on, and where you are concerned about any tardiness in closing them?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "I haven’t worked out whether I’d report that to Parliament. The role is formally focused on how certain powers are used, but I think recommendations should consider the wider system. If the authority isn’t looking at how its work fits together, I could raise that.",
+          "evidence": [
+            {
+              "source_turn": 30,
+              "quote": "I have not got that far in my thinking, if I am honest. If we look at the detail of the role, it is quite focused on the exercise of some of those functions."
+            },
+            {
+              "source_turn": 30,
+              "quote": "I feel it is important, though, to have recommendations about the whole system."
+            },
+            {
+              "source_turn": 30,
+              "quote": "if I made the judgment that there was not that approach, or it was lacking in some way, this would be a place where I could say, “Actually, it needs to join up more”"
+            }
+          ]
+        },
+        {
+          "speaker": "Peter Lamb",
+          "text": "The Public Sector Fraud Authority covers many public bodies. What will be hardest about choosing its work?",
+          "evidence": [
+            {
+              "source_turn": 31,
+              "quote": "The PSFA is intended to look at fraud across a wide range of areas. What challenges might there be in trying to pursue that across the entirety of the public sector?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "It has to work out where a fairly small team can make the biggest difference, rather than get absorbed by less important cases. It will need skilled staff and help from other organisations. It isn’t meant to investigate every fraud across the public sector.",
+          "evidence": [
+            {
+              "source_turn": 32,
+              "quote": "how do you decide where you would have the biggest impact and where you put your resources?"
+            },
+            {
+              "source_turn": 32,
+              "quote": "you could easily be distracted into lower-value or less-impactful areas when a raging fire lies somewhere else"
+            },
+            {
+              "source_turn": 32,
+              "quote": "You are also building a service—a relatively small one, in terms of personnel—and there is a whole piece in there about training people, retaining people and the relationships with other organisations."
+            },
+            {
+              "source_turn": 32,
+              "quote": "I do not think that we can expect the enforcement arm of the PSFA to conduct all investigations of all fraud across the public sector"
+            }
+          ]
+        },
+        {
+          "speaker": "Peter Lamb",
+          "text": "Can you say now what it should prioritise, and how you’d judge whether it’s succeeding?",
+          "evidence": [
+            {
+              "source_turn": 33,
+              "quote": "What would you prioritise in that situation?"
+            },
+            {
+              "source_turn": 37,
+              "quote": "How would you manage performance in that system? Would you use KPIs or other measures?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "I’d need to see the detail before naming priorities. Generally, I’d look at each major fraud problem and combine investigations, recovery and changes to rules where they’d help. Counting cases and money recovered is useful, but I’d also ask whether resources are going to the worst problems and, over time, whether losses are falling.",
+          "evidence": [
+            {
+              "source_turn": 34,
+              "quote": "I think you have to look at the detail."
+            },
+            {
+              "source_turn": 36,
+              "quote": "Some of that could be about investigations, enforcement action and recovery work, while some of it could be about tweaks to legislation and joining up the dots."
+            },
+            {
+              "source_turn": 38,
+              "quote": "you can look at numbers of things happening—the numbers of times that you use particular powers or the value of particular investigations."
+            },
+            {
+              "source_turn": 38,
+              "quote": "are you making sure that you are putting your resources to the ones that are potentially the worst and those where you have a chance of having the biggest impact?"
+            },
+            {
+              "source_turn": 38,
+              "quote": "over time, you want to see some kind of trajectory where the levels of fraud are being pushed down and reduced."
+            }
+          ]
+        },
+        {
+          "speaker": "Peter Lamb",
+          "text": "The authority is moving to DWP. Could that pull it towards benefits fraud and away from fraud elsewhere?",
+          "evidence": [
+            {
+              "source_turn": 39,
+              "quote": "The PSFA is moving from the Cabinet Office to DWP. Is there a risk that you end up becoming more focused on the home issues of the DWP than on the wider sets of fraud risk in the public sector?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "I don’t think the law points that way: DWP’s own work is excluded from this service’s remit, as is HMRC’s. But we shouldn’t be complacent. The relationship needs to be clear as the move happens.",
+          "evidence": [
+            {
+              "source_turn": 40,
+              "quote": "My understanding from legislation is that there probably is not. The work of the DWP is specifically excluded from the work of the Public Sector Fraud Authority and the enforcement service."
+            },
+            {
+              "source_turn": 40,
+              "quote": "You do not want to be complacent. You want to make sure that, as that transfer happens and we move forward, the relationship is clear and understood."
+            },
+            {
+              "source_turn": 40,
+              "quote": "The role is very much about fraud that is not within the purview of DWP and HMRC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Building and reviewing the new service",
+      "takeaway": "With a small team and few cases at first, Las expected the reviewer to pay close attention to recruitment, skills and the quality of decisions.",
+      "turns": [
+        {
+          "speaker": "Peter Lamb",
+          "text": "How can a small authority keep the specialist people it needs?",
+          "evidence": [
+            {
+              "source_turn": 41,
+              "quote": "How would you ensure that you retain sufficient specialist staff within the authority to undertake its varied work?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "Give staff clear career options and shared training standards, so people can move between government fraud teams. For rare skills or technology, it may make more sense to arrange help from another organisation than build everything in-house.",
+          "evidence": [
+            {
+              "source_turn": 42,
+              "quote": "Important to that is a clear career path, so that people understand where they might go and what is in front of them. Common standards are really important."
+            },
+            {
+              "source_turn": 42,
+              "quote": "you want people to be able to move around who have a similar level of training and understanding"
+            },
+            {
+              "source_turn": 42,
+              "quote": "it would not make sense to develop a niche specialism, but somebody might else have it and you could come to an arrangement to deal with that. The same would apply for technological solutions"
+            }
+          ]
+        },
+        {
+          "speaker": "Luke Taylor",
+          "text": "Why did you say the service would have relatively few investigations at first?",
+          "evidence": [
+            {
+              "source_turn": 47,
+              "quote": "you suggested that the initial investigation workload would be relatively low. Why is that?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "It’s a new service with limited staff, and building up cases takes time. Recruitment should increase its capacity. In the first year, I expect much of my attention would be on how it recruits people, sets up its processes and builds the organisation, rather than on a large number of investigations.",
+          "evidence": [
+            {
+              "source_turn": 48,
+              "quote": "It is purely a function of the level of staff working on this at the moment. When you start up a service, it takes time to build a portfolio of cases."
+            },
+            {
+              "source_turn": 48,
+              "quote": "I know that more people are being recruited this year, and that will obviously increase capacity."
+            },
+            {
+              "source_turn": 48,
+              "quote": "a lot of the focus in the first year will be on how the organisation is built, how the process is built and how the recruitment is going"
+            }
+          ]
+        },
+        {
+          "speaker": "Luke Taylor",
+          "text": "Is there a lot of fraud out there that public bodies haven’t yet found?",
+          "evidence": [
+            {
+              "source_turn": 49,
+              "quote": "Do you suspect that a large amount of latent or unobserved fraud exists in the public sector, and is just waiting to be discovered when your team expands"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "Yes and no. Some fraud isn’t fully understood or counted, so I think the estimates are too low. But organisations generally have some sense of the kinds of fraud they face. The opportunity is to work together better on tackling it.",
+          "evidence": [
+            {
+              "source_turn": 50,
+              "quote": "Yes and no—sorry to be a bit on the fence. There are probably large amounts of fraud that are not fully understood or estimated"
+            },
+            {
+              "source_turn": 50,
+              "quote": "I guess most organisations will have a good sense of the kind of fraud they face. I think there is a real opportunity to better co-ordinate and work on it."
+            },
+            {
+              "source_turn": 50,
+              "quote": "It is undoubtedly larger than the existing estimates, just because of the way they have been done."
+            }
+          ]
+        },
+        {
+          "speaker": "Luke Taylor",
+          "text": "As staffing grows, should the service take on more cases? And would you argue for more resources?",
+          "evidence": [
+            {
+              "source_turn": 51,
+              "quote": "When, if ever, do you expect the workload of the Public Authorities Fraud Investigation and Enforcement Service to increase?"
+            },
+            {
+              "source_turn": 53,
+              "quote": "Would you be confident making and building that case for additional resource to suit the demand that becomes apparent?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "The workload should grow with staffing, but more cases won’t necessarily mean better work. The service may choose a smaller number of difficult cases crossing several public bodies, rather than many simpler ones. I could provide evidence of a staffing gap, but deciding where extra resources go probably wouldn’t be my job.",
+          "evidence": [
+            {
+              "source_turn": 52,
+              "quote": "As it brings people in, it will undoubtedly increase."
+            },
+            {
+              "source_turn": 52,
+              "quote": "whether we want that service to focus on the more complex, cross-cutting and difficult frauds—which will take more people to deal with, so the service will probably do fewer investigations because the work is more complex—or to work at a more mass-market level."
+            },
+            {
+              "source_turn": 54,
+              "quote": "I am sure that part of my role would be to help evidence if there is a case"
+            },
+            {
+              "source_turn": 54,
+              "quote": "It is probably somebody else’s decision as to where that resource would go and how it should be deployed."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "You’ve run investigations. Reviewing someone else’s work is different. What prepares you for that change?",
+          "evidence": [
+            {
+              "source_turn": 59,
+              "quote": "Reviewing other people’s work in this area is entirely different. How are you equipping yourself to make that important strategic switch?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "As chief investigator, I became more concerned with whether the whole service was working well than with running individual cases. I also set up a team that reported directly to me and reviewed other teams’ work, giving me a view outside their usual management chain.",
+          "evidence": [
+            {
+              "source_turn": 60,
+              "quote": "I am more involved in the health of the system and ensuring it works very well."
+            },
+            {
+              "source_turn": 60,
+              "quote": "One of the things I did was set up a team that specifically reports to me to review other teams’ work. I wanted that assurance from an independent set of eyes, rather than up the management chain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Independence under pressure",
+      "takeaway": "Las described how he would raise serious problems, but the committee pressed him on what would happen if a Minister held back a critical report.",
+      "turns": [
+        {
+          "speaker": "Markus Campbell-Savours",
+          "text": "If you found the service using its powers wrongly or ineffectively, what would you do?",
+          "evidence": [
+            {
+              "source_turn": 63,
+              "quote": "If you found evidence that relevant functions were not being exercised properly or effectively, how would you address that? What would be the appropriate hierarchy of steps to be taken?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "I’d distinguish work that isn’t effective from work that’s unlawful. Unlawful activity needs immediate attention. I’d first raise the problem with the service’s leaders, then take it higher within the authority if necessary. My recommendations would be based on evidence, explain any disagreement, and wouldn’t have to wait for the annual report if the issue was serious.",
+          "evidence": [
+            {
+              "source_turn": 64,
+              "quote": "Is something ineffective or unlawful? That is an important distinction to make. They are both important things to address, but if activity is unlawful, it is a burning platform and needs to be dealt with immediately."
+            },
+            {
+              "source_turn": 64,
+              "quote": "initially to raise those issues with the operational leadership in the enforcement service. If they are not being addressed, there is an opportunity to escalate that further across the Public Sector Fraud Authority."
+            },
+            {
+              "source_turn": 64,
+              "quote": "It has to be evidence-based. It has to be clear what led me to reach a particular conclusion. If there is a difference of opinion, I think it is important that I reflect that as well."
+            },
+            {
+              "source_turn": 64,
+              "quote": "I do not have to wait for an annual cycle in order to address these things if they are serious."
+            }
+          ]
+        },
+        {
+          "speaker": "Markus Campbell-Savours",
+          "text": "Where could you take it after that, and how would people know your office was independent?",
+          "evidence": [
+            {
+              "source_turn": 65,
+              "quote": "In terms of escalation, where else could you go?"
+            },
+            {
+              "source_turn": 67,
+              "quote": "How would you ensure independence, and the perception of independence, of yourself and your office in carrying out the role?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "Ultimately, I could report to the Minister. My supporting team must be seen as separate from the authority’s other work. And people should judge my independence by what my reports actually say, not just by my assertion that I’m independent.",
+          "evidence": [
+            {
+              "source_turn": 66,
+              "quote": "Ultimately, it will go to the Minister."
+            },
+            {
+              "source_turn": 68,
+              "quote": "It is important that the team supporting me are seen to be independent of other functions within the enforcement service and the PSFA."
+            },
+            {
+              "source_turn": 68,
+              "quote": "you can be judged on your reports and what they carry. Otherwise, it is sometimes an assertion: “Well, I’m independent.” Yes, of course, but what is the evidence that you are providing that independent advice?"
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "What would your relationship with Parliament be? Suppose your report embarrassed the Government and a Minister didn’t want to publish it. What then?",
+          "evidence": [
+            {
+              "source_turn": 69,
+              "quote": "What do you see your relationship with Parliament being?"
+            },
+            {
+              "source_turn": 73,
+              "quote": "You find yourself hitting your head against a ministerial brick wall as they corral themselves to avoid embarrassment. How do you deal with that?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "I’d like to hear early from MPs who have views on how the service should work. I imagine there could also be a chance to discuss my annual report with a committee, though I haven’t settled that. The report would ultimately be published by the Minister.",
+          "evidence": [
+            {
+              "source_turn": 70,
+              "quote": "I think it is important to engage with people who have an interest in the Bill and have a view on it. I want to do that quite early, to get views."
+            },
+            {
+              "source_turn": 72,
+              "quote": "I imagine that there will be an opportunity at some point to talk to that and to give a report to a parliamentary Committee something like this one. I have not got as far as that"
+            },
+            {
+              "source_turn": 74,
+              "quote": "that report will ultimately be published by the Minister."
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "There’s no set deadline for the Minister to publish, is there? I’m asking what you’d do if your expectation of publication wasn’t met.",
+          "evidence": [
+            {
+              "source_turn": 75,
+              "quote": "There isn’t a timeframe, is there, for the Minister to publish?"
+            },
+            {
+              "source_turn": 79,
+              "quote": "My question is about what happens if your expectation is not met."
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "As far as I know, there’s an expectation of an annual report but no specific publication deadline. I’d expect an accurate report with workable recommendations to be published, even if it was uncomfortable. If it wasn’t, I wouldn’t want that situation to continue for long. I can’t give a definite answer to the hypothetical; ultimately I might have to say I couldn’t do the job, but that would be a long way down the line.",
+          "evidence": [
+            {
+              "source_turn": 76,
+              "quote": "there is an expectation of an annual report, but there is not a specific timeframe, as far as I am aware."
+            },
+            {
+              "source_turn": 78,
+              "quote": "if I have a report that is accurate and the recommendations are practicable and implementable, we will be in a position, even if it is uncomfortable for some organisations, that it should be published"
+            },
+            {
+              "source_turn": 80,
+              "quote": "I would not want to be at loggerheads with people for too long"
+            },
+            {
+              "source_turn": 82,
+              "quote": "I don’t know. That is a very hypothetical question. It would probably depend on what the issue was. The ultimate sanction is that I say, “I can’t fulfil this job because I’m not being allowed to,” but that feels like it would be a very long way down the line."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What a useful review would show",
+      "takeaway": "Las said reports must distinguish proven problems from suspicions and judge investigations by their choices and results, not just completed procedures.",
+      "turns": [
+        {
+          "speaker": "Charlotte Cane",
+          "text": "What makes a useful recommendation? Fraud can be hard to prove, so what would you do if you saw warning signs but didn’t yet have firm evidence?",
+          "evidence": [
+            {
+              "source_turn": 83,
+              "quote": "What do you think will make for a good report or recommendation from the independent reviewer?"
+            },
+            {
+              "source_turn": 85,
+              "quote": "With fraud, however, it can be that it is quite difficult to establish the facts, but there is a bit of a sniff that is not quite right. How do you see yourself building that into your reports?"
+            },
+            {
+              "source_turn": 87,
+              "quote": "How would you tackle that in a report?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "Reports must get the known facts right and show where people disagree. I’d favour a few recommendations that make a real difference and can ideally be carried out within 12 to 18 months. If there were warning signs but not enough evidence, I could recommend looking further rather than claiming I’d established fraud.",
+          "evidence": [
+            {
+              "source_turn": 84,
+              "quote": "whatever I put in the report is factually accurate, and that if there are disagreements, they are laid out and not hidden"
+            },
+            {
+              "source_turn": 84,
+              "quote": "ideally, recommendations should be implemented in a short period of time—say, 12 to 18 months."
+            },
+            {
+              "source_turn": 84,
+              "quote": "Having 50 recommendations on low-level processes may not be as helpful as having a small number of recommendations that are a little more strategic and impactful."
+            },
+            {
+              "source_turn": 88,
+              "quote": "highlighting that as an area that needs further investigation because we do not understand it."
+            },
+            {
+              "source_turn": 88,
+              "quote": "it might not be as firm a recommendation as I would probably have where there is a bit more empirical evidence."
+            }
+          ]
+        },
+        {
+          "speaker": "Charlotte Cane",
+          "text": "How would you tell whether investigators were doing good work, rather than just following a checklist and missing something important?",
+          "evidence": [
+            {
+              "source_turn": 93,
+              "quote": "How will you assess whether the teams are doing a full job rather than just working through the tick-list?"
+            },
+            {
+              "source_turn": 95,
+              "quote": "how do we know that there is not something—as you say, the raging fire over there—that was not one of the objectives but is a clue that they ought to have gone hunting?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "I’d check that powers were used properly, but also ask what other choices investigators had and why they didn’t take them. A team might pursue an easy-to-prove, small offence while missing a much larger loss. Reviews should ask whether the action matched the scale of the problem. I’d also ask why any available powers weren’t being used.",
+          "evidence": [
+            {
+              "source_turn": 90,
+              "quote": "quality can be about if a process has been followed and the powers have been used appropriately"
+            },
+            {
+              "source_turn": 94,
+              "quote": "looking at the other opportunities that were available. Why were they not selected?"
+            },
+            {
+              "source_turn": 96,
+              "quote": "they have chosen a very low level of fraud or something with a low offence level, because it is easy to get evidence"
+            },
+            {
+              "source_turn": 96,
+              "quote": "But that misses the fact that maybe £10 million has walked out of the door the other way."
+            },
+            {
+              "source_turn": 96,
+              "quote": "Are all of them being used? If some of them are not being used, why not?"
+            }
+          ]
+        },
+        {
+          "speaker": "Charlotte Cane",
+          "text": "How would you judge whether public bodies were working together better? And could having formal checks make staff less likely to question something suspicious?",
+          "evidence": [
+            {
+              "source_turn": 97,
+              "quote": "How will you judge and measure whether efforts to tackle public sector fraud are better co-ordinated and effort is prioritised more effectively?"
+            },
+            {
+              "source_turn": 99,
+              "quote": "Do you feel that, sometimes, the level of controls put in place in our processes almost militates against that, because the controls are there and therefore, people think, “It’s all right—I don’t have to think about it”?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "I’d look for real examples of public bodies deciding clearly who does what, alongside signs that losses or behaviour are changing. And yes, people can assume a formal check will catch everything. Staff need to know what warning signs to look for and feel able to report something odd, because fraudsters find ways around checks.",
+          "evidence": [
+            {
+              "source_turn": 92,
+              "quote": "you start to see success, changed behaviour and losses going down. All those kinds of factors come in. It will not be just one measure, but a basket of measures."
+            },
+            {
+              "source_turn": 98,
+              "quote": "Have you got strong mechanisms for making decisions on who does what and why? In the end, if you have not got those, you have very little assurance that it is co-ordinated"
+            },
+            {
+              "source_turn": 100,
+              "quote": "People need to be aware of it, and to refer it and say, “This felt a bit funny to me. Can you have a look at it? What do you think?”"
+            },
+            {
+              "source_turn": 100,
+              "quote": "if there are controls there, people might sometimes switch off and say, “It’s not my job. There’s a control there already.”"
+            },
+            {
+              "source_turn": 100,
+              "quote": "the fraudsters go around those controls"
+            },
+            {
+              "source_turn": 100,
+              "quote": "The awareness and the advice often have to be quite specific to a particular area, to say, “These are the features to look out for.”"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Baker",
+          "text": "You’d set your own work plan, without the Minister managing you. Who judges whether you’re doing a good job?",
+          "evidence": [
+            {
+              "source_turn": 101,
+              "quote": "the Minister will not have a line management relationship with the independent reviewer, who will be free to determine their own work plan, so who will review the reviewer?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "I’d choose the work after listening to people who know the problems. Others would judge its value: are my reports useful, and are people acting on the advice? Ministers, the authority, other public bodies and potentially Parliament would all have views. Disagreement is possible, but I’d want to understand it.",
+          "evidence": [
+            {
+              "source_turn": 102,
+              "quote": "I will decide on the work programme, which will be informed by my judgment and by talking to stakeholders and lots of other people about what the issues are and where my priorities should be."
+            },
+            {
+              "source_turn": 102,
+              "quote": "it will be about the value of my reports and recommendations"
+            },
+            {
+              "source_turn": 102,
+              "quote": "I do not mind a disagreement particularly"
+            },
+            {
+              "source_turn": 102,
+              "quote": "it is about whether people are listening to what you are advising and acting on it."
+            },
+            {
+              "source_turn": 104,
+              "quote": "whether they feel that it is moving in the right direction and the recommendations are effective."
+            },
+            {
+              "source_turn": 104,
+              "quote": "there is not only ministerial engagement, clearly, and engagement with the senior leadership at the Public Sector Fraud Authority, but engagement with Parliament, if the reports are taken"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "People who speak up, and the test of success",
+      "takeaway": "Las wanted to examine how whistleblowers are treated and said his own success would depend on useful recommendations being heard and acted on.",
+      "turns": [
+        {
+          "speaker": "Chair",
+          "text": "How important are whistleblowers—people who report wrongdoing from inside an organisation—and what experience do you have of their reports?",
+          "evidence": [
+            {
+              "source_turn": 105,
+              "quote": "my assessment of the importance of whistleblowers in the processes and whether you have any hinterland of experience in that area."
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "They’re vital. At HMRC, I oversaw a team that received and investigated some internal reports. Speaking up can cost someone their job or even their place in an industry. We considered greater rewards and ways to protect anonymity, though in some cases we might need the person to be a witness. I understand there was a commitment to look at these procedures, and I’d like to examine them in the first year.",
+          "evidence": [
+            {
+              "source_turn": 106,
+              "quote": "In HMRC, I was responsible for internal governance and professional standards—the part of the organisation that would take in some of the whistleblowing and investigate it."
+            },
+            {
+              "source_turn": 106,
+              "quote": "it is vital to have that open channel."
+            },
+            {
+              "source_turn": 106,
+              "quote": "if you whistleblow on that organisation, the chances are that you will not be able to work for the organisation—the chances of that are very high—and that you might not be able to work in the sector again."
+            },
+            {
+              "source_turn": 106,
+              "quote": "We looked at increasing rewards"
+            },
+            {
+              "source_turn": 106,
+              "quote": "Depending on the circumstances, we can look at protections for people around their anonymity."
+            },
+            {
+              "source_turn": 106,
+              "quote": "we might think about that a little harder and say to someone, “Actually, we’d like you to be a witness, because you are making these accusations, so anonymity does not form part of it.”"
+            },
+            {
+              "source_turn": 106,
+              "quote": "My understanding of the process and how the Act went through Parliament was that a commitment was made to look at whistleblowing procedures and procedures more generally across that landscape. I guess that is what I picked up, to try to look in the first year"
+            }
+          ]
+        },
+        {
+          "speaker": "Chair",
+          "text": "Looking a year or three ahead, what would success—and failure—look like?",
+          "evidence": [
+            {
+              "source_turn": 107,
+              "quote": "thinking about the end of year one and the end of year three. Optimistically, what does success look like, or, less optimistically, what does failure look like?"
+            }
+          ]
+        },
+        {
+          "speaker": "Richard Las",
+          "text": "Success would mean reports and recommendations that make a difference. I’d also like to use my wider experience to help the organisation grow. Failure would be finding I couldn’t get people to engage, or that resistance meant useful recommendations weren’t heard.",
+          "evidence": [
+            {
+              "source_turn": 108,
+              "quote": "Success for me would be from a report perspective—that I have been able to have an impact and make recommendations that have added value."
+            },
+            {
+              "source_turn": 108,
+              "quote": "I would like to be able to add more value, to help the organisation to grow, and to draw from my experience more broadly about tackling fraud"
+            },
+            {
+              "source_turn": 110,
+              "quote": "failure would probably be frustration—if I had an inability to engage or get engagement, that recommendations had not been well received or that the system has provided too much resistance"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
