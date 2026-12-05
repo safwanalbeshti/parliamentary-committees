@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18434,
+  "activity_id": 39863,
+  "document_id": 316868,
+  "meeting_date": "2026-12-02",
+  "meeting_date_display": "2 December 2026",
+  "publication_date": "2026-12-04T16:06:37",
+  "title": "Reform of the regulatory landscape",
+  "committee": "Energy Security and Net Zero Committee",
+  "committees": [
+    {
+      "id": 664,
+      "name": "Energy Security and Net Zero Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10140,
+      "title": "Reform of the regulatory landscape",
+      "type": "Non-inquiry session"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Adam Bell",
+      "role": "Partner (Energy)",
+      "organisation": "PF Global"
+    },
+    {
+      "name": "Merlin Hyman",
+      "role": "Chief Executive",
+      "organisation": "Regen"
+    },
+    {
+      "name": "Sarah Keay-Bright",
+      "role": "",
+      "organisation": ""
+    },
+    {
+      "name": "Charles Wood",
+      "role": "Deputy Director for Policy (Systems)",
+      "organisation": "Energy UK"
+    },
+    {
+      "name": "Professor Rebecca Willis",
+      "role": "Professor in Energy and Climate Governance",
+      "organisation": "University of Manchester"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Adam Bell",
+    "Merlin Hyman",
+    "Sarah Keay-Bright",
+    "Professor Willis",
+    "Charles Wood",
+    "Mike Reader",
+    "Lizzi Collinge",
+    "Claire Young",
+    "Torcuil Crichton",
+    "Catherine Fookes",
+    "Wera Hobhouse"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18434/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18434",
+  "source_sha256": "13c30e9228571349f1fcbfd08751125d68dcfcd8e032ffedd5d6f7e46ec4bd12",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

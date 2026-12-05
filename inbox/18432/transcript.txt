@@ -1,0 +1,298 @@
+﻿
+
+
+
+
+
+
+Oral evidence - 01 Dec 2026
+
+Science and Technology Committee
+
+Uncorrected oral evidence: Future of UK compute in the age of AI
+
+Tuesday 1 December 2026
+
+11.40 am
+
+Watch the meeting
+
+Members present: Lord Mair (The Chair); Lord Berkeley; Lord Booth; Lord Drayson; Lord Duncan of Springbank; Baroness Jones of Whitchurch; Lord Patel; Lord Ranger of Northwood; Lord Stern of Brentford; Lord Verjee; Baroness Willis of Summertown; Lord Winston.
+
+Evidence Session No. 4 Heard in Public Questions 41 - 52
+
+Witnesses
+
+Tom Westgarth, Head of Growth, Fractile; Professor Robert Trager, Co-Director, Oxford Martin AI Governance Initiative, University of Oxford.
+
+USE OF THE TRANSCRIPT
+
+This is an uncorrected transcript of evidence taken in public and webcast on www.parliamentlive.tv.
+
+Any public use of, or reference to, the contents should make clear that neither Members nor witnesses have had the opportunity to correct the record. If in doubt as to the propriety of using the transcript, please contact the Clerk of the Committee.
+
+Members and witnesses are asked to send corrections to the Clerk of the Committee within 14 days of receipt.
+
+Examination of witnesses
+
+Tom Westgarth and Professor Robert Trager.
+
+The Chair: Welcome to the second part of this morning’s session on the future of UK compute in the age of AI. Our witnesses for this session are Tom Westgarth, head of growth at Fractile, and Professor Robert Trager, co‑director of the Oxford Martin AI Governance Initiative at the University of Oxford. You are both very welcome.
+
+We have heard many definitions of sovereign AI. You have been sitting in on the first session and you will have heard us ask our previous witnesses about this. What do you both think sovereign AI should mean for the UK?
+
+Professor Robert Trager: I am so glad to be with you, and I am glad you are addressing these issues because they are the issues of the moment. There are lots of definitions of sovereignty. These days I lead this AI governance initiative, but I am also a professor of international relations, so sovereignty is my bailiwick. Do not worry; I will not regale you with the many definitions.
+
+It is useful to have many because each one reveals something different and shows a different angle. One has been on my mind because a number of countries have been using it recently. In fact, there was a very good report from Canada recently that used it, and that was thinking about freedom from coercion. Sovereignty is freedom from coercion. It does not mean that you have some kind of autarky and every part of the value chain captured in one place, but at a very high level it means that you have certain freedoms, expectations, leverage and, in many cases, access to the resources that are fundamental to preserving that form of sovereignty.
+
+The Chair: If I just follow up on that question, which sovereign capabilities do you think matter the most?
+
+Professor Robert Trager: If we open the aperture, we would be thinking about defence capabilities and all sorts of cyber capabilities, but, if we are thinking about AI in particular, it is not that controversial to say that we are talking about access to compute, number one, and then it is more of a question of thinking about access to the frontier of cognitive resources and to systems that embody the frontier of cognitive resources today. That is a question of whether sovereignty requires being right at the frontier or being near the frontier. We do not yet know exactly the answer to this question, but it is fair to say that there are risks involved in not being right at the frontier.
+
+On the computing side, there are lots of compute resources here in the UK, but something that often goes unrecognised is that because those are cloud computing resources—people are aware of that—that compute has a control plane, which means it is calling home. That means not only that it can be controlled from abroad, but that it can be shut down from abroad, not just temporarily but largely permanently. That is a situation that currently exists but does not need to exist, or at least it is not clear that it has to exist. There could be a deep custody relationship such that local compute were locally managed even if foreign-owned or even if, in some sense, part of a cloud provider’s footprint.
+
+Those are changes that could be made that would be sovereignty-relevant, but the key is that they would need to be taken in advance of a moment when those capabilities were needed.
+
+The Chair: In that context, do you believe that building data centres in the UK is a priority for the UK?
+
+Professor Robert Trager: It is about building data centres in the UK, but it is not enough to build data centres in the UK. They also have to be locally managed. That in itself is a very significant challenge.
+
+Right now, the cloud providers have what they call sovereign cloud offerings, but nobody fully knows what those sovereign cloud offerings really imply in terms of sovereignty. We could find out. We can do more research on that. It is not an impossible challenge to find that out, but that is work that would need to be done.
+
+The Chair: Mr Westgarth, what are your views? What do you think sovereign AI should mean? What do you believe should be the policy about building data centres in the UK?
+
+Tom Westgarth: Thank you so much for having me. It is an honour to be speaking alongside people who are really at the cutting edge of thinking about these sorts of questions. Fractile is a frontier AI chip company. We are designing new kinds of chips focused on AI inference, so, rather than training these models, it is about how you deploy them in real-world contexts.
+
+I have been thinking about these AI sovereignty questions for a while, because I spent time in government. I helped set up the sovereign AI unit. I remember my first day being in government, when there was a big debate on what we were going to call this sovereign AI unit: “Should we call it a sovereign AI unit? Is that a good idea?” It somehow stuck, so it is funny how these things come to have some stickiness. A lot of my views today will be my reflections on my time in government there.
+
+The way that I have thought about this is that we are undergoing this rapid acceleration in AI capability. Depending on the studies that you look at, you are probably seeing a 1.5x to 2x increase in the growth of AI capability in the last 12 months compared to the 12 months before. The companies that are developing, at the very frontier, the most powerful AI models believe that that acceleration is going to take off further. That was echoed in some of the writings of the AI Security Institute to the Prime Minister yesterday. As a result, every additional megawatt that they can find down the back of a sofa becomes increasingly valuable to them.
+
+At the same time, you have a few key dynamics playing out alongside this acceleration of AI R&D. First, you have a supply chain crunch. You have this deeply complex supply chain, with many countries around the world having some control of different parts of the AI stack, but a lot of this is creating excess demand for different parts of the AI value chain. For example, in AI hardware, we believe that there is an opportunity for new chip designers and other parts of the AI supply chain to emerge to serve that frontier.
+
+As a result of that, there are these growing calls for a more robust national conversation around what kind of national AI capability we build and what forms of AI governance look like.
+
+What does this all mean for how the UK should think about AI sovereignty? It demands three core strategic objectives, the first of which is a relentless focus on creating the conditions for category-defining companies to emerge in the UK. In the age of superintelligence, if we do not have frontier companies, we are not in control of our destiny.
+
+The second, and linked to this, is trying to scale domestic compute capacity to build strategic capabilities in those parts of the AI value chain. The story of the last few years has been that more compute is, basically, what leads to greater intelligence, and that it will make Britain a more attractive place to build some of these win-win partnerships with these big frontier companies. They really want to build, and they will find reasonable win-win deals for places where they can find the power.
+
+Finally, Britain should seek ways to combine what should be this imperative to build frontier capability at the chip and model layer with our world-class understanding of the science of AI safety. You can imagine a world of frontier AI governance that involves very fast inference, allowing oversight of models, with fast inference at the front of the very largest models to have some models overseeing other models, and combining that with world-class evaluation and auditing techniques. That is an area where Britain is in an exceptionally strong place to lead in this new AI safety regime that is emerging.
+
+Baroness Willis of Summertown: First of all, Professor Trager, I really like your definition of sovereignty as being freedom from coercion, but how do you deliver that? Is the UK’s current approach to sovereign AI right? Is it leaning towards what you said, or what do we need to do to change it?
+
+Professor Robert Trager: I like thinking about it on these two sides, because we are in a moment when we do not know what the future holds. If current trends continue, and if you want to argue that the near future is going to look pretty much like the past, you really need to make the case that current trends that have been very reliable over the last couple of years are going to have to look totally different. Somehow, this logarithmic trend that goes like this in AI capabilities is going to have to stop.
+
+If you are not willing to take that leap of faith, we are talking about the possibility, for instance, of the industrialisation of cognitive labour. We have seen the things that are already happening in maths. Over just the last few weeks, two of the seven Millennium Prize problems were solved by internal models, which are very different from the models that you and I have access to.
+
+Baroness Willis of Summertown: What would we need to do within legislation? We have the UK’s current approach. If we want to protect ourselves from coercion, what are the practical steps that we need to take?
+
+Professor Robert Trager: I appreciate that, and I apologise for the preamble.
+
+Baroness Willis of Summertown: No, I get that.
+
+Professor Robert Trager: I wanted to get exactly to that. I just wanted to set the stage. Then the question becomes one of how risky it is to be away from the cognitive frontier. The specific strategies that we would choose are different if we said, “We need to be exactly at the frontier and have assured access to the cognitive frontier”, or if we said, “Being near it is okay, at least from a sovereignty perspective”. I do not think that anybody fully knows the answer to that question.
+
+In the direction of both of those, having assured access to computing resources is first and foremost. There need to be deep custody relationships, as well as locally owned and, more importantly, locally managed compute. Currently, updates come from elsewhere, and they are pushed into data centres here. One of those updates could shut down data centres here, such that they would not be turned on again.
+
+That is a vulnerability to coercion that currently exists. It is not one that has to exist. We could have a deep custody relationship where the local compute was locally managed. The first thing that we could do is to not only build more compute, but to locally manage the compute that is here.
+
+The second question gets to how we have access to somewhere close to or at the frontier of AI development. There are two ways to go. One is that you could say, “Let us think about the open-source ecosystem and how we can use and build on top of it to get very close to the frontier”.
+
+There is excellent research that is going at places such as Imperial, Oxford and Cambridge. That is an expense in the tens of millions of pounds, basically. It is not going to get all the way to the frontier, but it is the sort of thing that, for instance, the companies Mistral and Cohere were doing recently, where they used open-source models, in essence, as a teacher. They did other things. They did lots of post-training on the systems to make them what they wanted, but they were leveraging systems that relied on compute that was elsewhere. That is one thing that can be done.
+
+The other option to get towards the frontier, when you look at the magnitude of the expense, is some form of collaboration internationally. It is probably hard to think that the UK would, on its own, marshal the resources to get right to the frontier, but I would just say that the very large estimates that we hear from people, such as €900 billion to get to the frontier, are not particularly well founded.
+
+If you look at the Anthropic investor prospectus, it talks about spending something in the order of £150 billion over the next three years just on development, not on provisioning the model to millions of users. Something on that scale is a tiny fraction of the defence expenditure, if you thought it was really important for sovereignty, of, say, Europe, the UK, Canada, Japan and Korea. Those are the kinds of options when it comes to sovereign access to a model.
+
+Baroness Willis of Summertown: Mr Westgarth, you gave an equally full answer to that question about sovereign AI. We can build each one of those things that you listed, but then they are brought overseas, particularly to the US, and you suddenly find that all these capabilities have moved to a different owner and a different international perspective and set of laws.
+
+In helping set up the sovereign AI unit, how has its focus on start-ups for the sovereign AI programme developed? Is it still the right one, or do the UK Government need to be doing more to encourage companies to stay in the UK and build our own sovereign AI of the sort that we have just heard that we need?
+
+Tom Westgarth: It is great that government have recognised the need to build category-defining companies here. The start here, scale here, win here message is heard by the ecosystem, and many of the start-ups that I speak to in the sovereign AI portfolio have been very positive about the support that the fund has provided so far, particularly on access to visas, which they fast track and can reimburse in many cases.
+
+Sovereign AI cannot be the be-all and end-all of it. Its budget over the course of the spending review is the same size as our annual pothole budget. Potholes are very important critical infrastructure that we need to support, but that goes to show where we can go further. There are many bodies as part of the British state that are starting to think about how they can support AI development at that larger scale. Bodies such as the National Wealth Fund and UK Export Finance could be really decisive actors in funding the development of things, such as data centres, that run critical national infrastructure.
+
+Baroness Willis of Summertown: What do we need to do to make them decisive actors in this space? We looked at the wealth fund through a previous report, and it is not clear to me how that links up.
+
+Tom Westgarth: If you look at the equivalent body of the National Wealth Fund in Korea, Korea has the equivalent of £15 billion earmarked for AI infrastructure funding. That covers a few things. It covers equity investments, but a lot of it is credit facilities to invest in new kinds of infrastructure, including the purchase of Korean hardware. Korea has an exceptionally promising AI hardware scene. Other middle powers, such as Japan, have a similar scale of ambition. Japan has a chip fab, so a company that does chip manufacturing, called Rapidus. The Japanese Government have put £12 billion equivalent behind it.
+
+Baroness Willis of Summertown: Do they have to procure from there? Is that how it works?
+
+Tom Westgarth: There will be other folks who are closer to the detail on that than I am, but it is worth looking into. That is the scale of ambition that is being shown. I am quite optimistic in the sense that, compared to a few years ago, there are lots of founders in Britain and in Europe who now recognise the importance of building strategically important companies in Europe. There is a real will, and that is a real asset. That is not going to be the be-all and end-all, and people are going to need to be shown that the Government are there to help support them along the way by creating the conditions for them to grow. One thing that has emerged in the last few years is the emergent patriotism of lots of these founders.
+
+The Chair: We have many more questions, so please both be as brief as possible in answering.
+
+Lord Duncan of Springbank: Mr Trager, you were talking about how the trend in capabilities is almost inexorable now. We are seeing, almost week by week, extraordinary achievements. The challenge, therefore, is not that this will continue in that direction, but how Governments grapple with the reality and at which point they cannot go any further, because their governance rules do not allow them to embrace the pace, the capability, the reach or the breadth. Those will be constrained by the governance reality of a particular country and the political reality of getting elected or dealing with what will be pushback from the population. Is that something that you are concerned about? It is a question of the fastest camel setting the pace, but leaving behind a great number of camels in the dust.
+
+Professor Robert Trager: If I understand the question and the camel metaphor correctly, it is about what the Government can do, given the pace of change, and how they can get a handle on it. There are many things that the Government could be doing. I was inspired to hear the Prime Minister’s speech recently, because it was very clear that they understood that they had a great challenge and that they were trying to do that.
+
+The UK has an essential role here. The AI Security Institute is world leading. I can say, as somebody who engages a lot with other Civil Services around the world on these issues, that none is upskilled to the extent that the UK’s already is, because of those decisions that Rishi Sunak took around Bletchley.
+
+Just to provide the start of the answer very quickly to your question, one thing that you could do is to have transparency into what is happening in the labs. You could ask for what are called safety cases, so asking the developers to make the case that the thing that they are doing satisfies a set of governance properties. You would want to do that not just prior to deployment, but throughout the development process, so before scaling up and before internal and external deployment. The Hugging Face incident that we saw over the summer was a purely internally deployed model, so a lot of the risk is there before we even start to think about commercialisation and productisation.
+
+The trend in the developers now is away from that. It is towards having risk reports on, say, a quarterly basis as opposed to having safety cases made that are tied to particular decisions where the Government could intervene. That is a place where Governments could dig in to have impact and say, “We’d like these systems to have this set of properties, not that. We’d like you to make the case that that’s so”.
+
+Lord Ranger of Northwood: Mr Westgarth, you spoke about patriotism in British AI. I must make some relevant declarations. I am a non-executive director of VE3 and Automated Analytics, which are both SMEs, an investor in and adviser to Great Wave AI, and a co-founder of the Business AI Alliance, which is a community of business AI SMEs.
+
+You said that you were working in government, which must have been a really fascinating time, setting up sovereign AI, but also on the AI opportunity action plan that was launched in January last year. I believe that about 50 actions were proposed and nearly all were accepted by government. What was the Government’s strategy at that point? What were you trying to achieve? You were there, and your insight would be really interesting.
+
+Tom Westgarth: I would say that there were four main things. Building AI infrastructure was the first plank of the action plan. There was a real recognition of that. On the sovereign AI side, I was almost jealous of the amount of time that officials and senior advisers spent on AI growth zones, because that was where the bulk of time was. There were some challenges along the way with that, which I am happy to get into.
+
+There was a recognition of the fact that the public needed to be taken on a journey about the positive impact that AI could have on society. There was a striving for a couple of what we would call quick wins on AI in the public sector. You may have seen this with Extract, which was developed by the incubator for AI. This is an AI tool that automates and digitises different parts of the planning process in a more effective way. We are looking for some of these things to say to the public, “This is going to transform the way that you interact with the state”.
+
+There were a couple of big swings on AI sovereignty. I should be clear that there was more of a focus on AI innovation, so the development of these companies, rather than on AI adoption. The theory of change was, “We have these big companies that grow and create the wealth”, rather than an approach that might say that you have broader productivity gains through AI adoption. There was this debate going on there.
+
+Finally, there was this meta-level objective, which was trying to get the rest of government to take this a lot more seriously. It was no accident that it was Prime Minister Starmer who led the launch. It was really important to communicate to the rest of government, “This is the strategic technology of our time, and we want to see other departments wrap their heads around it as well”.
+
+Lord Ranger of Northwood: That is fascinating, because you were right there when those decisions were being made. Since you have left government, Matt Clifford, who was leading on the opportunities action plan, has also left and joined Anthropic. There has been a change in government since you have left, and a change in progress. Particularly, as you highlighted, there was not that focus on, say, compute. How have you seen that change evolve, and even the prioritisation of an AI strategy?
+
+Tom Westgarth: It is a tough question. I am not in government anymore, so there are only so many things that you see, but I would say that the UK has started to take more opinionated bets on where it can succeed. There are two ways in particular that you have seen that. One is in AI for science. When I was in government, I helped to work on the Government’s AI for science strategy, and that was an area of focus where many Ministers thought that the UK could perform exceedingly well. There was just a bit of a finer punctuation on where we think we can build some of those capabilities.
+
+The other is in AI hardware. The Government published the AI hardware plan over the summer. There is a recognition that we have an exceptionally exciting sector across different parts of the AI hardware value chain. There were levers at—at the time—DSIT’s disposal to try to deliver those capabilities.
+
+My personal view is that, when I was in government, there was an interest in training frontier models in the UK that was twofold. When we thought about our AI infrastructure strategy, there was a sense that that was something that we should strive to do. That has probably silently faded, partly because of our position on copyright and the challenge in finding power. There is also this question of whether you want a UK frontier lab as well, which is an ongoing debate that people talk about.
+
+As a final point on what else has changed, more parts of government are now increasingly vocal on AI. It is no longer being driven just by what was DSIT at the time. The Treasury has recognised, particularly under the new Chancellor, the fact that it has a real stake in seeing AI do well. The data centre covenant is an example of trying to reframe a political argument that could have run away from us if nothing had been done. You see this with the Cabinet Office and DCMS as well. There are some other departments that are yet to stake out a position, and I suspect many of them will be very compute hungry in the future, so I hope that that changes.
+
+Lord Ranger of Northwood: That is really interesting. If I play back some of what you have said there, we have seen, over the last 20 months or so, quite a shift in terms of whether we look to develop a frontier model or focus on adoption, how we deliver, scrapping DSIT as the leading department, splitting responsibilities across government, changing the machinery of government, as the Government have said they have done, and the acknowledgement that an AI Cabinet Minister, Kanishka Narayan, has now being appointed there, but responsibilities are split across government departments that, as you said, are still trying to work out what they might want and do.
+
+There are all these priorities and changes. You also mentioned growth zones not quite hitting where they were going. What is that strategic view for AI? We cannot ignore the fact that the Prime Minister made quite a statement yesterday about safety. In your view, from outside in, where would you say the UK AI strategy sits in government?
+
+Tom Westgarth: One of the observations that I had from my time working in government on AI was that the Government performed quite well when the levers sat within one department. Whenever there was an objective that you were running towards that required multiple departments’ buy-in, often when they have competing incentives, things progressed less, so that helped to shape the strategy that emerged. Some of these things are almost artefacts of the ways in which government does or does not work well.
+
+It is great that the Prime Minister is recognising the scale of the impact of AI. It is great that he is now working hand in glove with Minister Narayan to make these political arguments. To that effect, the Cabinet Office is, in some ways, better placed than DSIT to set some of those strategic functions. At the time, I criticised or at least thought that closing a department was a bit of a distraction, given what was coming towards us.
+
+The Cabinet Office task force is quite small. It is about 35 people, whereas the DSIT directorate had around 200 working on AI, and so it has not yet developed that delivery muscle, I would say. If you want to drive that from the Cabinet Office, if that is the wish of this Government, how can we have authority delegated to Ministers to treat AI with the urgency that it needs? One observation of my time in government is that lots of issues end up getting blocked by arm’s-length bodies, sometimes against the wishes of Ministers.
+
+There is a question. Now that we have the strategy function that is starting to build a muscle, what is the equivalent delivery machine that can punch through some of these more wicked problems that you see when you need multiple departments and ALBs to help with delivery?
+
+Lord Ranger of Northwood: Thank you. That is very interesting. Professor Trager, what do you see, in relation to some of those answers, as the major risks to the UK being able to achieve its compute objectives?
+
+Professor Robert Trager: I have talked a little bit about the need for local management. I do not see enough being done there. In Europe, an experiment was conducted recently, I believe by Amazon, in co-ordination with the Governments there, to try to understand, if we were to cut off local compute from the cloud, how long it would run for. Under the sovereign cloud arrangement that the companies have been interested in selling, there is some demand signal, and so companies are willing to think about how they can fulfil this demand signal. It is not even something that totally needs to be created by government sui generis.
+
+I do not see that happening very much. I do not see people figuring out, “How could we have local management?” We had a meeting recently where we got together all the folks from engineering departments in the UK working on hardware governance things. We had 50 or 60 people there in Oxford. We were explaining to them these governance issues that relate to their work, and almost all of them were surprised at this. It was like, “Really? The things that we are studying relate to these governance questions”. Nobody has gone to them to say, “Could you figure these key things out?” That could be done.
+
+Lord Ranger of Northwood: Is that having an impact on some of the projects and initiatives that get started and stopped, which means investment goes away, such as OpenAI’s Stargate proposal? Is the lack of that understanding a risk? How should we mitigate that? Is the data centre covenant, where we are now looking to exchange connections, going to work to help solve some of those challenges? Can that help to be a mitigator?
+
+Professor Robert Trager: These things are steps in the right direction, but, in general, given the pace of things, my view is that all these steps are a bit incremental. We are at a moment where we have just seen the industrialisation of mathematics. Do we really think that it is not going to happen to other parts of the economy that touch all of us much more than these few mathematicians? I would suggest that it is interesting to look at the cri de coeur that is happening among the mathematics community today, including my colleagues. For me, yes, these steps are good and have been carefully thought through, and I am glad that they are happening, but I do think that there are some other things to be considered.
+
+Lord Drayson: Professor Trager, you have been really helpful and clear in setting out the challenge that the UK faces in this international dimension, and I want to dig into this a bit further.
+
+In terms of the actions that the UK could take now to gain local control before it becomes an issue where someone else has switched something off, we have seen, over the last few days, the DWP pension system going down following, we understand, a cyberattack. The Minister said this morning that this is now the new normal and that we need to expect this. Whether this was an AI-generated attack or not, it really brings home this fundamental need for a nation state to have the capability to protect its own systems.
+
+In terms of achieving this control over the control plane of our compute and protecting our data systems, it sounds to me, from what you are describing, that you are arguing that this is now a level of strategic threat to the UK equivalent to the threats and, therefore, the capabilities that we have had to have in defence. Would you say that, in the way that the UK long decided that it needed to maintain its own capability in designing and building submarines to deliver a nuclear deterrent, it needs to develop and retain its own capability in the management, control and ownership of compute?
+
+Professor Robert Trager: That is a great question. It is easy to make arguments that tend in the direction of autarky when autarky just does not work. It is easy to say, “To have full sovereignty, we would need to embody all parts of a supply chain”. That is not possible. There is no country that does that. China is the only country that is trying to do that. No country has that sort of sovereignty.
+
+On the other hand, there is a question about access to the frontier at the moment, and it is a question of international relations. If we had co-operation among a set of what are sometimes called middle powers, that sort of thing can do some important things. ZEISS in Germany is a fascinating example because it is, I would say, maybe the most significant bottleneck in the compute supply chain. It makes the optical systems that go into the ASML machine.
+
+Lord Drayson: Are you arguing that the UK cannot do this alone but could do it in partnership with other middle powers?
+
+Professor Robert Trager: There are some things that the UK cannot do alone. Supply chain leverage with other middle powers is the kind of strategy that requires the FCDO and that can be effective at some things. When it comes to building at the frontier, it was mentioned that Korea’s sovereign AI fund is equivalent to about €2 billion. The UK had half a billion pounds in its budget for frontier AI. Other countries have similar things. How much more would they be able to do if they were pooling and maybe just increasing by a factor of two or so? There are certain things that could be done in terms of getting to the frontier and thinking about how we allow our companies to scale up to the frontier.
+
+Lord Drayson: You and your Oxford colleagues have set out the possibility of an Airbus for AI structure, and have mentioned £180 billion as a figure. How urgent is it for such an entity to be created and that £180 billion to be identified in the context of what is happening now?
+
+Professor Robert Trager: Not doing something like that is a risk. It does not mean that it will lead to some disaster, but it is a sovereignty risk not to advance to, or very close to, the frontier. We do not know how much of a risk it is. You mentioned cyber. When Mythos Preview came out, if you had access, you had enormous cyber capabilities, both offensive and defensive, that no one else had. We do not know whether there will be decreasing marginal returns in some sense. It is not looking very likely, because, on the benchmarks, these rates of growth, from a statistical point of view, are very hard to measure.
+
+Lord Drayson: Does the UK have any chips on the table, to use a terrible analogy, that it can deploy to get it through this stage in the development of the technology and avoid external coercion from a third party while this potential consortium is put in place? We are trying to put our finger on what the UK has that other people want.
+
+Professor Robert Trager: That is an interesting way to put it. At the moment, people who are trained and can do things matter a lot. The UK has a bunch of those people who are highly skilled. If the UK wanted a short-term strategy while it was co-operating on a consortium that was going to release its systems something like a year and a half out, it could go down the other path that I mentioned before. It could, for instance, as Mistral and Cohere did, use open-source models as teachers. It could do that all on its own and develop some sovereign capabilities. I do not think that that is a guarantee into the future, for a couple of reasons, but it is something that would move the needle today.
+
+The Chair: We do need to move along, I am afraid. I do not want to rush you. We have questions from Baroness Jones.
+
+Baroness Jones of Whitchurch: I want to follow up on that. On one hand, there is what we do well. We have some very talented people coming through the research labs and so on. Given where we are now, what do we have that gives us some leverage in the bigger global debate here? Are we just being left behind and are we just going to do a couple of things well, or do we have some other tools in our toolbox that will give us some real leverage to play with the big players, if you like?
+
+Professor Robert Trager: It depends on leverage to do what. I do not think that there are universal levers that say, “Because I can pull this, I can get anything that I am concerned about”. As I mentioned, the fact that the UK Civil Service is more knowledgeable than any other in the world, and has this security institute that is a centre of development of governance of this technology, bar none anywhere else, is a leverage over how the technology should be governed and developed.
+
+There is a memorandum of understanding between the UK institute and the similar institute in the US. Why is that? This is where the expertise exists to scrutinise these models and to understand what they are doing. That is a form of leverage that the UK can exercise. It has the leadership of the G20. We have heard quite a bit about that. That is an opportunity for significant leadership.
+
+If you wanted to think about more conflictual levers, Arm is here. Of course, it is US-owned now—or not just US, but SoftBank-owned. If you really want to get into the details of options here, international law is complicated. The fact that it is UK intellectually produced means that, from the UK’s point of view, it could put a restriction on the export of Arm technology. Should it ever do anything like that? Under what circumstances would it do something like that? What sorts of leverage would it get?
+
+The Chair: Can I ask specifically about leverage, following up on Baroness Jones’s question? Do you think that specifically building compute capacity would be an important leverage?
+
+Professor Robert Trager: Yes. I disagree with the way that it is often framed, but it is important from the point of view of preventing opportunities for coercion. It is more important for that than it is for leverage, because, on the leverage side, what people say is, “We could have lots of compute here and then threaten to turn it off”. I am a bit wary of that argument, because, if the compute is here, it is likely to be serving people here. It is a bit like saying, “We will shoot ourselves in the head, and you will not like that”. While that might be true in some cases, I do not think that it provides a huge amount of leverage, but it does mean a certain amount of freedom from coercion, because compute that is locally managed cannot be turned off from abroad.
+
+The Chair: Baroness Jones, you have a question about comparable countries.
+
+Baroness Jones of Whitchurch: You have both mentioned examples of some of the good work that other countries are doing. Just give us two or three comparable countries that are doing sovereign AI better than we are and that we could look at and learn from.
+
+Tom Westgarth: What is interesting is that, if you look at the top 20 companies by market capitalisation globally, and at the ones that are not American-owned, apart from Saudi Aramco, all of them are in the AI infrastructure supply chain. You have SK hynix in Korea, ASML in the Netherlands, and TSMC in Taiwan. I am forgetting a couple, but you will understand where I am going with this.
+
+TSMC did not happen because a bunch of middle powers got together and thought, “Let us build a strategic asset”. It is something that has come over multiple decades of industrial policy, and, unfortunately, we do not have that time on our hands in the same way. That is a long-winded way of saying that the Japanese and Koreans have been more robust in their approach. It depends on your strategic objective, though. They are thinking about building these specific capabilities and companies as a result of it.
+
+Another example is Australia, which is very energy rich and has taken, in some ways, quite a similar approach to what the Chancellor set out with the data centre covenant in saying that it will accelerate grid connections for companies and developers that can build infrastructure in the way that meets the national interest for that country. There are different approaches that you can take, but I would certainly say that those countries jump out to me.
+
+Professor Robert Trager: I do not think that there is any country that is doing it perfectly, unfortunately. There are some places that are thinking more about these issues. Saudi Arabia, the UAE and Europe are thinking about some of the issues around compute. Saudi Arabia has what I think it calls the sovereign key store, which is an attempt to have local management for part of the cloud that is based locally and make it a little harder to be shut off from abroad. The UAE does something similar, again for just part of the cloud that is based there, and it negotiated that in advance when the cloud was being set up. Europe is doing some experiments and thinking about these issues.
+
+Lord Stern of Brentford: I would like to ask for some very specific answers. I appreciate that you will want to give lots of qualifications, so please count the qualifications as having been said and give us some specific answers. It is about the UK globally. You spoke about freedom from coercion, if you like, and Isaiah Berlin’s negative liberty. There is a positive liberty, which is the freedom to act, to make things happen, and to take opportunities. Focusing on the latter for the moment, where should the UK fit into the global picture in terms of areas of the supply chain taking those opportunities? If you could be specific and not use general words such as “frontiers” and “leverage”, where should we act to take opportunities in the context of the way that all this is moving globally? Please keep it brief.
+
+Professor Robert Trager: As it relates to governance, there is a real opportunity. There is a centre of excellence here already, inside but also outside the Government. It is in the Government because it started outside of the Government. There are a lot of things that are going to be needed to manage the development of this technology, many of which are going to be market-driven. We can have auditors going in. Much of that auditing is going to have to be automated. In the Hugging Face incident, in just a couple of weeks, those 1,200 agents produced data that is about equivalent to all words written by humanity, so it is a hard thing for people to go in and investigate that on their own.
+
+Developing those governance systems is one real opportunity. Many other things, as I said, relate to co-operating with others, but the talent base here is extraordinary and can be leveraged to be at or near the frontier in collaboration with others.
+
+Tom Westgarth: The reason that I joined Fractile, which is a UK-based chip design company focused on inference, was that that was precisely where I thought that we had real advantage and real strengths. What has become clearer over the last six months is just how much fast inference guides and shapes so much of the economic activity, both the positives and dealing with many of the challenges.
+
+As for where the UK can find its place, Professor Trager has made the point many times, and I totally agree, that we have this world-class capability in understanding the science of AI safety here. The AI Security Institute is this real strategic asset, but the question is how you can combine that with capability to help do this AI governance in the future.
+
+The combination of incredible evaluation, red teaming and auditing work is now increasingly shaped by how quickly you can run these evaluations and use these AI models and the wall-clock time, as computer scientists call it, to do these evaluations. If we can have very fast hardware that can run these evaluations much more quickly and cost-efficiently, and bring that with our world-class evaluation techniques, that is a real place where we can excel.
+
+Lord Verjee: Our inquiry is focused on UK compute. It is going to take huge investment and resource to build data centres in the UK. Is it really necessary today to build data centres in the UK? Should we be focusing more on partnerships? If it does not matter where models are trained or where inference comes from, should we be focusing our investment on a different area where we can have more leverage? Do we really need to be building data centres in the UK? It seems to me that that is quite a fundamental decision and one that has huge implications.
+
+Professor Robert Trager: It is a key question. It is certainly a question of degree. Some data centres certainly should be built in the UK, and we probably would all agree that there should be more than there are now. It also relates to the nature of partnerships internationally, but these things are fraught. If you were thinking just about energy, you would say, “Norway is a great place. Northern Norway has about the cheapest energy around. Let us build there”.
+
+I was in Oslo a couple of weeks ago and, on that day, they were scheduled to have a vote in the Parliament on whether they were going to ban data centre construction in Norway. They postponed the vote, and I need to check back in and see what they have decided to do, but it just shows that collaboration can do some things. It is very important even when we think about compute, and there could be some sovereign arrangements in terms of data centres that are based elsewhere, but solving some of the sovereignty issues. Having some local capacity, as that delayed parliamentary vote shows, is also needed.
+
+Tom Westgarth: On the data centre piece, building data centres in the UK, not just as a way of building AI sovereignty, will lead to a renaissance in skilled trades work in this country. Data sovereignty will be a key enabler of productivity in the age of AI. There are many workloads now done in the tech sector that fall under export controls. That means that the processing of that data for some specific tasks has to happen inside the UK.
+
+That means that, if you were now to ask Fable 5.2 a question on your laptops, the query might not run to a data centre in the UK. I am just using Fable as an example. I am not sure on that specific model, but they often might run to a data centre somewhere such as Sweden or Ireland. Having more of this capacity so that, when hyperscalers and companies decide what regions they are going to run the new model that comes out in, it is really important to make sure that people can get access to the frontier models for some of these very specific, very important workloads.
+
+The Chair: What you are saying is that they do not have to be in the UK.
+
+Tom Westgarth: Not every task that we work on needs the model to run a query to a UK data centre. It is not critical at all times, but the argument that I am trying to make is that there are many of these increasingly important parts of the tech sector, as well as many dual use cases, in which these export controls that govern where inference can be run. As a result, having them in the UK is not just about public-sector workloads, which is one thing that people talk about, but there are a lot of these private-sector workloads that are increasingly important for parts of our economy.
+
+Lord Winston: Tom Westgarth, you are now in the chip business. Tell me a little bit about how the hardware sector is evolving. Could you also remark on the hardware plan that was announced last June?
+
+Tom Westgarth: I will say three quick things. Inference is now the main event. Previously, when people thought about compute, it was all about training these very large models. The models are still getting larger, but an increasing share of the compute workloads of these companies is away from training and towards inference and different inference-related tasks.
+
+Another dimension that is evolving is that the largest players are diversifying their compute demand. Lots of the largest companies now use multiple chips in their data centres. That creates opportunities for new companies to emerge as a result.
+
+Finally, in the AI space, people talk about bottlenecks all the time. It is always evolving, and there is always a new bottleneck. The main constraints now, if you speak with people in the chip game or in the data centre industry, are land and power. Can you find that extra gigawatt down the back of the sofa? Those are the things that shape the AI hardware landscape.
+
+We at Fractile were very pleased with the AI hardware plan. It is definitely the first important step in recognising that the UK is pretty well placed to build globally significant AI hardware companies.
+
+Just to call out a few of the particular initiatives that I was glad to see and that I would like to see more of in this space, there were agreements that UK Export Finance would explore supporting UK AI hardware firms with export development guarantees. These are credit facilities whereby banks loan large amounts of capital to companies to help pay their supply chain on time. Navigating this very complex supply chain is a real art.
+
+It gave commitments on public procurement of novel silicon for an advanced market commitment, and support for UK AI hardware companies to scale internationally by navigating export licences. As companies get larger, more people go away on holiday to different places. Can you bring your laptop to those places?
+
+The Chair: Be brief, please. We are really pushed for time.
+
+Tom Westgarth: Basically, these are very valuable measures, and we would like to see a bit more detail on the delivery of those.
+
+Lord Winston: Do you think that we have the capacity to develop the use of these chips?
+
+Tom Westgarth: Yes, absolutely. The key thing is whether we can provide the right sort of funding environment and find the land and power to help build this infrastructure. Those are things in the gift of government.
+
+Lord Winston: I have just been sitting with a computer individual in academe who was telling me that his chips cost more and more. In fact, the price of inflation is massive. It is like the German inflation in the 1920s. It is that serious. Is that true? We were told in this committee that the chips would get cheaper and cheaper.
+
+Tom Westgarth: It is fascinating that the rental price of an H100 is above where it was several years ago, when it was state of the art, so renting them ends up being more expensive. That shows the value. It is really tough to know what the value of this compute is going to look like in the longer run. Providing that AI continues to be valuable and there are more returns to intelligence, you are going to see these chips having a more useful lifespan than perhaps we thought when we were financing them a few years ago.
+
+Lord Duncan of Springbank: You spoke about middle country collaboration. Would you, therefore, see as a useful thing greater regulatory alignment with the EU if that were the next step in the Prime Minister’s ambition?
+
+Professor Robert Trager: In many ways, there is quite a bit of alignment already. There is almost a division of labour, because you have the European AI Office, which has regulatory teeth, but it does not really have the ability to develop best practices. That is really based here in the AI Security Institute. Right now, the techniques that are developed here are applied there. There is an attempt all over to harmonise many different efforts. That is ongoing. I would guess that many efforts will converge almost naturally on what appear to be best options.
+
+Lord Duncan of Springbank: This is a report that will end up on the desk of Ministers. What would be the first line that you would want that Minister to read? What is your recommendation that they need to take from our report?
+
+Professor Robert Trager: What is the title of the report?
+
+Lord Duncan of Springbank: You tell us the title.
+
+Professor Robert Trager: Is it on compute sovereignty?
+
+Lord Duncan of Springbank: Yes, broadly.
+
+Tom Westgarth: I do not know about the first line. I might come back to you on that particular one. Resolving our issue on time to power is of fundamental importance. I mentioned the role that some of these larger financing bodies can play in helping drive new forms of novel AI infrastructure to be built.
+
+To echo Professor Trager’s point, recruiting exceptional people into government to work on this is, basically, a recommendation that I make in every inquiry like this. We should be internalising the lessons from the AI Security Institute and how it built a centre of excellence. That requires many radical reforms to the way that you are paying people and doing recruitment. That is a model to be followed.
+
+Professor Robert Trager: Sovereignty means local management of computing resources, and probably also means increased computing resources for the economy of the future.
+
+The Chair: Gentlemen, thank you both very much. You have had many questions put to you and given us a lot of very interesting answers, so we are very grateful. Thank you.

@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18433,
+  "activity_id": 38685,
+  "document_id": 316872,
+  "meeting_date": "2026-12-02",
+  "meeting_date_display": "2 December 2026",
+  "publication_date": "2026-12-04T16:00:12",
+  "title": "Children’s social care",
+  "committee": "Public Services Committee",
+  "committees": [
+    {
+      "id": 430,
+      "name": "Public Services Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10001,
+      "title": "Children’s social care",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "National Director for Social Care and Regulation",
+      "organisation": "Ofsted"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Deputy Director for Social Care Policy and Reform",
+      "organisation": "Ofsted"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Senior HMI and Social Care Programme Director",
+      "organisation": "Ofsted"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "Yvette Stanley",
+    "Sally Robinson",
+    "Matthew Brazier",
+    "Baroness Redfern",
+    "Lord Johnson of Marylebone",
+    "Baroness Nichols of Selby",
+    "Baroness Watkins of Tavistock",
+    "Lord Mohammed of Tinsley",
+    "Lord Barber of Chittlehampton",
+    "Baroness Pidgeon",
+    "Lord Faulkner of Worcester",
+    "Baroness Hollins"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18433/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18433",
+  "source_sha256": "f05e9b7c476e12611ec99d2c7405c41448e8091d6d0964ddf965c04190dde888",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

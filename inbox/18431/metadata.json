@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18431,
+  "activity_id": 39776,
+  "document_id": 316858,
+  "meeting_date": "2026-12-01",
+  "meeting_date_display": "1 December 2026",
+  "publication_date": "2026-12-04T15:19:22",
+  "title": "Future of UK compute in the age of AI",
+  "committee": "Science and Technology Committee",
+  "committees": [
+    {
+      "id": 193,
+      "name": "Science and Technology Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10109,
+      "title": "Future of UK compute in the age of AI",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Professor Sir Nigel Shadbolt",
+      "role": "Professor of Computing Science",
+      "organisation": "University of Oxford"
+    },
+    {
+      "name": "Professor Zoubin Ghahramani FRS",
+      "role": "",
+      "organisation": ""
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "We are looking at two themes in this session today",
+    "Professor Sir Nigel Shadbolt",
+    "Professor Zoubin Ghahramani",
+    "Lord Drayson",
+    "Lord Duncan of Springbank",
+    "Lord Ranger of Northwood",
+    "Baroness Willis of Summertown",
+    "Lord Stern of Brentford",
+    "Baroness Jones of Whitchurch",
+    "Lord Winston",
+    "Lord Booth",
+    "Lord Berkeley"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18431/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18431",
+  "source_sha256": "ec5c3cc398f7f4e839f6c126d73c28f040a35e849d9e14875a487099e0b14b67",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

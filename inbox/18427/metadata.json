@@ -30,6 +30,7 @@
     }
   ],
   "speaker_candidates": [
+    "The Chair",
     "I will start with this question",
     "Dan Neidle",
     "Baroness Alexander of Cleveden",
@@ -37,17 +38,18 @@
     "Lord Carrington of Fulham",
     "Baroness Wolf of Dulwich",
     "Lord Butler of Brockwell",
+    "Lord Reid of Cardowan",
     "Lord Burns",
-    "The Chair",
     "Lord Newby",
     "Lord Razzall",
-    "Lord Prentis of Leeds"
+    "Lord Prentis of Leeds",
+    "Lord Young of Cookham"
   ],
   "transcript_status": "uncorrected",
   "source_url": "https://committees.parliament.uk/oralevidence/18427/html/",
   "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18427",
-  "source_sha256": "6b690aa95b33ffa3922b6ca02c0373ca8dd3a1ab0ae418216a5d2f28f9ba928e",
+  "source_sha256": "c84988fc56966bfc0e1f07a097a406911dd5576002a14a93862b7137ffaa357f",
   "licence": "Open Parliament Licence v3.0",
-  "packet_status": "awaiting-condensation",
-  "source_document_format": "OriginalFormat"
+  "packet_status": "source-updated",
+  "source_document_format": "Html"
 }

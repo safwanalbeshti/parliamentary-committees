@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18430,
+  "activity_id": 39821,
+  "document_id": 316845,
+  "meeting_date": "2026-12-02",
+  "meeting_date_display": "2 December 2026",
+  "publication_date": "2026-12-04T14:06:44",
+  "title": "Regulatory sandboxes in financial services",
+  "committee": "Financial Services Regulation Committee",
+  "committees": [
+    {
+      "id": 697,
+      "name": "Financial Services Regulation Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10006,
+      "title": "Regulatory sandboxes in financial services",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Chris Woolard",
+      "role": "Wholesale Digital Markets Champion and Partner",
+      "organisation": "EY UK"
+    },
+    {
+      "name": "John O'Neill",
+      "role": "Managing Director for Digital Assets and Currencies",
+      "organisation": "HSBC"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "Chris Woolard",
+    "John O'Neill",
+    "Lord Smith of Kelvin",
+    "Baroness Donaghy",
+    "Lord Hill of Oareford",
+    "Lord Vaux of Harrowden",
+    "Lord Davies of Brixton",
+    "Lord Lilley",
+    "Lord Turnbull",
+    "Lord Eatwell",
+    "Lord Hollick",
+    "Lord Sharkey"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18430/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18430",
+  "source_sha256": "9423414dddf78ed203142bdd30045883a7001342d3dd74b9dcc80dc8420ea13c",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

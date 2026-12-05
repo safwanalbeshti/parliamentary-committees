@@ -1,0 +1,388 @@
+﻿
+
+
+
+
+
+
+Oral evidence - 01 Dec 2026
+
+Science and Technology Committee
+
+Uncorrected oral evidence: Future of UK compute in the age of AI
+
+Tuesday 1 December 2026
+
+10.15 am
+
+Watch the meeting
+
+Members present: Lord Mair (The Chair); Lord Berkeley; Lord Booth; Lord Drayson; Lord Duncan of Springbank; Baroness Jones of Whitchurch; Lord Patel; Lord Ranger of Northwood; Lord Stern of Brentford; Lord Verjee; Baroness Willis of Summertown; Lord Winston.
+
+Evidence Session No. 3 Heard in Public Questions 28 - 40
+
+Witnesses
+
+Professor Zoubin Ghahramani FRS, Vice-President of Research, Google DeepMind; Professor Sir Nigel Shadbolt, Professor of Computing Science, University of Oxford.
+
+USE OF THE TRANSCRIPT
+
+This is an uncorrected transcript of evidence taken in public and webcast on www.parliamentlive.tv.
+
+Any public use of, or reference to, the contents should make clear that neither Members nor witnesses have had the opportunity to correct the record. If in doubt as to the propriety of using the transcript, please contact the Clerk of the Committee.
+
+Members and witnesses are asked to send corrections to the Clerk of the Committee within 14 days of receipt.
+
+Examination of witnesses
+
+Professor Zoubin Ghahramani and Professor Sir Nigel Shadbolt.
+
+The Chair: Welcome to this morning’s meeting of the Science and Technology Select Committee. We are undertaking a new inquiry on the future of UK compute in the age of AI. For this first session, we are very pleased to have as our two witnesses Professor Zoubin Ghahramani, who is vice-president of research at Google DeepMind, and Professor Sir Nigel Shadbolt, who is professor of computing science at the University of Oxford.
+
+We are looking at two themes in this session today: what the Government’s strategy is for compute or what it should be, and where the UK fits into the global AI picture.
+
+Sir Nigel, there are many definitions of sovereign AI. The Council for Science and Technology advice, which you played a leading part in, talks about having sufficient agency across the AI value chain to deliver the UK’s chosen outcomes. Can you perhaps start by saying what you think sovereign AI should mean for the UK?
+
+Professor Sir Nigel Shadbolt: It is very much about agency across the supply chain, as we said in our report and the evidence we assembled, so that we can capture economic and public value but also maintain resilience under duress. That is a key part of what we mean.
+
+We understand sovereignty not to be exclusively the possession of one part of what we call the stack. From chips to governance and from algorithms to data, you need to understand what inherent strengths the UK has and where it should own, access or collaborate in securing those capabilities, and to take a systems-level approach.
+
+All this implies that it is a whole-system challenge. It is infrastructure, compute, platforms, data—which I will likely come back to repeatedly—models, applications, security, skills, institutions, research, trust, adoption and value capture. Without that comprehensive view, the danger is that we focus exclusively on a competition with the large frontier labs to think about whether we should approach or in some way secure our own large-scale model. That is an ambition for some countries, but there are other ways we can assure sovereignty without necessarily going down that route.
+
+The Chair: Following on from the whole point about sovereign capabilities, is building data centres in the UK the right priority and, if so, why?
+
+Professor Sir Nigel Shadbolt: Is it the right priority? The provisioning of compute must be a consideration in any part of your supply chain. It is about having some capability to deliver a certain assured level of compute provision, and having it on premise or under some degree of national control or jurisdiction. The question will be how much and what that looks like.
+
+Again, within the Oxford context, there is an interesting proposal, EXOq, for quantum-enabled, on-premise compute that meets a small part of such a demand. We will see this repeatedly.
+
+There will be questions. What does six-gigawatt provision look like? How much of this can we provide in a rather challenging energy pricing and grid delivery context? We should certainly not turn our face away from the development of appropriate capability.
+
+The Chair: Before we move on to Professor Ghahramani, Sir Nigel, perhaps you could just very briefly tell us what the main recommendations from the Council of Science and Technology were. What would be the key ones, in your view?
+
+Professor Sir Nigel Shadbolt: The first recommendation and the evidence pack that we put together here argue that we should first develop a clear overview of the UK AI ecosystem, taking in this systems-wide approach. What assets do we have? What capabilities do we have?
+
+We have increasing investments in some core areas. There is a view that the UK does not do chip design. Historically, it has led some of the great companies that have been established in developing the standards for chip design. Indeed, a recent investment on UK AI chips is an example of where we can well aspire to develop and innovate in that space.
+
+There are also fast-developing, young, innovative companies from areas that like to build or imagine building sovereign AI models or data repositories and depositories, and trusted research environments. What does that landscape look like? Where are we strong?
+
+For example, as we were hearing just in the last couple of days, we are particularly strong in the area of AI security and assurance. Our credentials are internationally leading in that area. What does that landscape look like? Map the landscape; that is the first recommendation.
+
+The second recommendation is a clear governance for AI sovereign choices. We have some of that in place. We have the AI Taskforce, which Lord Vallance chairs. It is very much focused on a delivery capability. Members of the CST have met with Lord Vallance and talked about the challenges and opportunities there.
+
+A third one is investing in the foundations of long-term AI capability. That is within our universities, within our public services and within our educational provisioning. That is a long-term commitment for the future.
+
+The fourth recommendation is to maintain trusted access to leading AI models while building our own selected capabilities. This is the idea that we might achieve a great deal with resilience by building relatively modest-scale models that are instructed and trained on either very secure or very particular national data assets.
+
+The Chair: Are you seeing the Government enacting some of those recommendations?
+
+Professor Sir Nigel Shadbolt: Significant amounts of money have been voted into some of these areas. Again, there is an increasing awareness of the importance of this within our national public and economic life.
+
+The challenge will be in delivery. Sometimes, even when significant amounts of money are voted through, those things can get disarticulated or the commissioning and procurement can become problematic.
+
+We have an interesting case of a computing capability in Edinburgh that was commissioned, stood down and recommissioned. There are examples we can look at where the constancy of purpose is sometimes problematic, but there is an increasing understanding that the investment required is of such importance as to demand national effort.
+
+One area where we need to pay particular attention is our sovereign data assets. We have unique datasets, and we should be very thoughtful about how we make that data available and how we invest in it. At the Open Data Institute, which I have the privilege of co-founding and co-chairing with Tim Berners-Lee, we talk about data as infrastructure and the foundations of data for AI. These systems really are dependent on high-quality, assured data assets. The UK has a lot of strengths in that area, but investment is required.
+
+The Chair: Professor Ghahramani, what do you think sovereign AI should mean for the UK?
+
+Professor Zoubin Ghahramani: Thanks for welcoming me as a witness here in the House of Lords Science and Technology Committee. Sovereignty does not mean going alone; sovereignty means having enough capacity to be resilient, as Sir Nigel pointed out, across the entire stack, and to be resilient in the current geopolitical environment with sufficient partnership between the public and private sectors, as well as partnering with other like-minded countries that have been investing in the stack, and making sure that we are not too dependent, at any point in that stack that goes all the way from chips and hardware manufacture to the AI models and the AI services on top of those models, on any single points of failure.
+
+The Chair: You, of course, lead research at Google DeepMind, which was a lab founded in the UK but is now owned by a US company. What does that ownership mean in practice for how the UK can access and influence frontier AI?
+
+Professor Zoubin Ghahramani: Google DeepMind, originally founded as DeepMind more than a dozen years ago, has an incredible presence in the UK, as I am sure you are all aware. I happen to be the UK site lead for Google DeepMind as well. You have seen our lovely building in King’s Cross. There are over 1,000 researchers based here in the UK. We do a lot of the core technology and research for model development here, and the contributions of Google DeepMind to the UK AI ecosystem are tremendous. If you just consider the AI ecosystem in King’s Cross and the start-ups, many of which have now become unicorns, many of them are spinouts of researchers from Google DeepMind.
+
+Google DeepMind has had a tremendous influence on the AI ecosystem in the UK. Similarly, many of the people developing the technology are based here in the UK. Of course, AI is a global technology. Google’s products and services are available around the world. I am sure the UK economy benefits tremendously from the many Google products and services that we have here.
+
+Lord Drayson: Professor Ghahramani, as DeepMind is a subsidiary of Alphabet, which is a US-domiciled company, am I right in understanding that the frontier models that you develop here come under US export controls?
+
+Professor Zoubin Ghahramani: I am not an expert on that topic, but the models are widely available across the world and widely used here in the UK. We also develop open-weight models that people have built on. They have been downloaded millions of times and are freely available to work on.
+
+Lord Drayson: I am not quite hearing an answer to my question, though.
+
+Professor Zoubin Ghahramani: I am happy to come back to you.
+
+Lord Drayson: It would be really helpful if you could write to the committee.
+
+The Chair: Lord Drayson, you wanted to ask something about the Prime Minister’s remarks yesterday.
+
+Lord Drayson: Yes. Thank you, Chair. Yesterday, the Prime Minister set out four principles or guardrails in response to what the AI Security Institute has recently reported. Would you like to comment, Professor Ghahramani, on whether it is likely that the US Government will support the establishment of such guardrails?
+
+Professor Zoubin Ghahramani: It is difficult for me to comment on what the US Government will likely do; however, I know that we have partnered extremely closely with the UK’s AI Security Institute, working with the UK AI Security Institute from the very beginning and evaluating our models before release.
+
+We also work with the US CAISI, the analogous organisation in the US. That partnership is very valuable to us because we want to ensure that our products are released in a safe and responsible way. We have literally billions of people around the world using our products, and the safety testing and guardrails are an essential part of model development and release.
+
+Lord Drayson: That is really helpful. Can I conclude from that that Google agrees with those guardrails forming cornerstones of a framework for the management of AI globally?
+
+Professor Zoubin Ghahramani: We are very happy to continue working with the UK Government and the AI Security Institute. This was released only last night, so we can come back and discuss exactly what we think.
+
+I will say that guardrails are incredibly important. That has been part of our framework for releasing models. We developed the frontier safety framework. We helped convene international meetings around AI safety and security at a very early stage, including some of the earliest ones. This is something we are deeply committed to. On the specifics of the guardrails, we can come back to you again, but that is definitely a direction of travel that we are committed to.
+
+Lord Drayson: Professor Shadbolt, you probably heard on the “Today” programme this morning, coming into this committee, that the statements by the AI Security Institute have really caused concern. The Prime Minister has responded. Would you like to comment on your reaction to these principles?
+
+Professor Sir Nigel Shadbolt: As Professor Ghahramani said, there is increasing awareness that the rates of acceleration are significant. There is this concept of AI being used to improve AI in some sense.
+
+There are differences of opinion as to how broad that can be. It does not have to be extraordinarily broad to still be very consequential. Where AI is being used to improve a particular task deployment, that could be, sadly, in cyber offensives or developing malware as much as it could be in developing new insights in drug delivery or drug discovery. We are seeing the speed of progress enhanced by the co-working of human scientists and engineers with these AI systems. That is just a fact.
+
+Back to your point, it is about how we establish levels of governance and oversight that are credible and command public trust. You are beginning to see that appreciation within the frontier labs. There is an essay by Dario Amodei, and there are the practices and statements of companies such as Google and OpenAI, developing this concept of the perplexity measure as a way of trying to establish how capable these models are. There is also the talk of having internal oversight or individuals who have access at the employer level to independently verify the progress and the security measures.
+
+That is all very well and good, but you have to believe that these companies cannot be marking their own homework or even, in a sense, be in a position where trusted contractors are brought in to do that. It will require really independent scrutiny. The conditions under which the AI Security Institute was given access to models is an encouraging precedent in that area. It is about keeping the flow of that exchange vital, vibrant and expertly informed by having access.
+
+You point to the ITAR potential export restrictions that can be applied. Whatever happens, we have to have really credible evaluation measures. What is the stack of oversight, security and testing you need? It is three years to deploy a drug into use. Pausing for a number of weeks is a start to a recognition, but there is so much to do here about building a consensus. I welcome the Prime Minister’s commitment to that.
+
+Lord Duncan of Springbank: In your initial statement, Sir Nigel, you spoke about constancy of purpose when you spoke about the situation in Edinburgh, suggesting that political elements can lead to an inconstancy of purpose. I am conscious, looking at the Prime Minister yesterday, that he is seeking to give greater confidence, but there is still a great groundswell of popular unease at the speed of development and, seemingly, at its impact on so many walks of life. Are you uneasy about the general acceptance by the public of what could be extraordinarily good or extraordinarily bad?
+
+Professor Sir Nigel Shadbolt: You have to absolutely pay attention to the sense and concern that you have in the public mind, and to the communication and how you build trust and confidence because, as you point out, there are huge upsides and benefits to this technology. Again, a comment made on the “Today” programme today was that you do not build cars without developing brakes. They go fast because you have thought about the whole safety assurance around these systems. If the public cannot see that, they will become notably and rightly alarmed.
+
+When you come on to specifics, if we take the data centre challenge, on the one hand, yes, we need compute power, but then there are concerns around sustainability. We have to have a really informed conversation about what those trade-offs are. If we are going to promote AI growth corridors and we want to do some of this for ourselves, where will we get that compute capability from? How will we provide the data centres for it?
+
+That conversation has to have an ear to the concerns of the public, and there are many levels in the AI stack I talked about where trust could be lost. Inappropriate use of our national data assets would be one. Inappropriate use of sustainable energy would be another, as would a feeling that our best ideas and talent, or indeed our creative content, was being appropriated in a way that was not fair.
+
+Lord Ranger of Northwood: I am always interested in this car analogy, because I am finding it confusing. I know people are trying to explain these concepts to a broader audience, but I would consider frontier labs as more of the super car or an F1 car, whereas everyone else is really driving a standard road car. We need to differentiate in these conversations that we tend to fly between.
+
+Professor Ghahramani, I would like to ask about your review in 2023. You found that there was a lack of long-term vision for compute and that we were falling behind. We have constantly had this feeling that we continue to fall behind; I do not know whether we are.
+
+From what you have heard since, has there been enough progress on those recommendations that you made in that review? If not, where has that progress been lacking?
+
+Professor Zoubin Ghahramani: Just to give some context, I wrote the review in 2022 or 2023. It does not seem like so long ago that it was published. Of course, in AI times, that is an eternity. This was even before ChatGPT, Gemini and products like that were released. AI was not, at the time, a product that billions of people were using in their daily lives. This was before AI contributed to winning a Nobel Prize in chemistry or solving the Millennium Prize challenges in mathematics. It was before trillion-dollar IPOs. It was before trillions were committed to data centre build-outs. As has been alluded to, it was also before some of the major geopolitical issues and AI becoming a top national security topic across the world.
+
+A lot has changed. Frankly, we have not done enough. If there was urgency back then, there is even more urgency now. We should redouble our commitments, so I really welcome the Government’s UK compute road map with the target for six gigawatts. I also welcome the investments that have been made recently with the AI research resource, investing in the sovereign AI fund and the new national supercomputer in Edinburgh, as well as Isambard in Bristol and Dawn in Cambridge.
+
+Just like roads and railways, this is really fundamental infrastructure. This is really the building block of the modern economy. It is not just about AI; it is about every single time we pull out our mobile phones and we use almost any service. From shopping to banking to entertainment to search, we are relying on that infrastructure. It is absolutely essential for the UK to continue not just building the infrastructure, but considering the entire stack that we have been talking about.
+
+Lord Ranger of Northwood: You are quite right to highlight all those various changes that have happened since 2023. In terms of the adjustments that the Government have made and the things you have listed around government investment, does it feel like we are addressing this in the right size and scale, considering we are talking about those billions, the existential development and the integration into everyone’s life at a super-fast speed? Does how the Government have responded feel appropriate?
+
+Professor Zoubin Ghahramani: One can always do more. We can do more. There are difficult trade-offs, but let me just address some of the things where perhaps more could be done. The Chancellor’s data centre covenant is an excellent approach to thinking about how we build data centres. We need to make sure the energy infrastructure and the power grids are up to the standards to be able to build that infrastructure.
+
+We also need to address both the regulatory environment, so that we can do that build-out more quickly, and that hearts and minds aspect of making people understand that this is the infrastructure of the future and that the UK critically depends on having that infrastructure, or at least some of it, housed here. It does not need to be entirely isolated from the rest of the world, but some of it should be housed here.
+
+Also, we need to invest more. In my review, I talked about talent. We have incredible talent in the UK. We are a real powerhouse in terms of the high end of talent, but I would like to see massive investment in educating the general public. If I imagine every 15-year-old being able to use AI tools and thinking that they could start a business that was dependent on the current AI tools, that would be a fantastic boost for the British economy. That is an area where we could do more.
+
+Lord Ranger of Northwood: I agree with you on that. Professor Shadbolt, maybe you can come back on this point. We hear the phrase “the stack” and the various different elements you both referenced, whether it is infrastructure, compute, data, et cetera. Without the fundamental of compute, you cannot power your own AI. Is there not a need for a proportionate understanding of where the UK wants to focus across this stack? We cannot do all of it. We cannot have all the skills. Should there be more of a focus on compute? Should we be clear about how much?
+
+Professor Sir Nigel Shadbolt: We should not underestimate the potential for speciation. I think of it as many varieties of models that will be available, such as the open-weight models. Many models will run on the edge. With the computing infrastructure on your phones and local devices, and the amount of innovation that will happen in that space, there is a huge amount of decentralised compute available.
+
+Yes, we need to be part of the big bets on large-scale data centres or very large-scale infrastructure, or we need to at least be in collaborations where we have some secure access to some of that capability. I would suggest that there are opportunities for the UK to look into those opportunities.
+
+To the point about what we must, in some sense, guarantee as a minimum, the CST report calls for mapping the ecosystem and understanding where these critical points of resilience under duress are, for example. Where is the demand to help advance our scientific and engineering capabilities? Surprisingly, in many areas the models used there can be relatively modest. They are well focused and precisely targeted.
+
+It is easy to say, but there is not one size that fits all here. There has to be a minimum capability for on-premise compute power. The aspiration has been laid down. It could be revisited.
+
+Lord Ranger of Northwood: That is a wonderful answer. I am really appreciative of that, because you brought up different elements of the concept around compute, including decentralisation. In edge computing, we have considered it for the best part of the last decade, particularly when it came to autonomous vehicles and how they are going to be run, but the challenge has always been network capability as well if you are going to maintain that. This all forms part of a compute strategy. Where do you think that strategy should sit?
+
+Professor Sir Nigel Shadbolt: It demands a systems-wide perspective, because, even with all the networking solved and the compute delivered, there will be issues around deployment, diffusion, regulation and implementation. We know that.
+
+This is something that is sufficiently urgent. We should be constantly reviewing and scanning what our current capability looks like. This is such a core and transverse part of our infrastructure.
+
+Also, what is the technology offering up? To Zoubin’s point, the UK is blessed with extraordinary talent, and we have been investing in new AI fundamental labs. We know that we are not done. The race has not been run yet. It is a constant process.
+
+There are likely to be improvements in efficiency and capability, and attempts to transform how we do some of the learning more efficiently and economically. This is a constant process and we should be really backing our core sense of capability, which we know is deeply attractive to the very labs that we sometimes are concerned about, because they hire all the very best people and our talent.
+
+Again, this is a general capability. To get real diffusion, you need a population that is aware of what the opportunities in deploying this capability are, as well as proportionate safety around those technologies.
+
+Baroness Willis of Summertown: Before I start on my main question, could I just ask a slightly additional one, Professor Shadbolt, based on your comment about the car and brakes, and how we do not have the equivalent analogy right now with AI? The people who have been driving safety in cars, predominantly, are the insurance companies. What is the equivalent approach? Who should be that insurance company for AI?
+
+Professor Sir Nigel Shadbolt: One question is where liability sits with these systems. Again, it is being recognised that the companies deploying this cannot absolve themselves of the liabilities. Indeed, law tends ultimately to find that out if that has not been taken seriously. Many labs are absolutely taking that seriously. It is about a more careful examination of what the harms are and what they amount to, because it is not one class of harm.
+
+One of our challenges is that, when we worry about AI acceleration, it is about the bad actors who will use it to do bad things. That is clearly a major area of concern at the moment. In some sense, it is the AI performing in ways that surprise us and potentially lead to results we did not anticipate. Then there is the more general “loss of control” concern. Those different kinds of harms require different kinds of oversight and different kinds of ultimate recourse and redress.
+
+There is the question of who will bear the cost if these things go wrong and what those harms look like. Again, within this place, there are Bills under consideration—the data Bill, the Health Bill and the cyber Bill—where these considerations are in mind and amendments are being made. It is very important that we enumerate what those harms look like, including new kinds of harms. We can foresee some harms and they should not surprise us, such as how these systems affect children. AI child-centred design is now recognised as an explicitly distinct, separate harm. How do you assure and insure against it?
+
+Baroness Willis of Summertown: Thank you, that is really important. I have two more detailed questions. The first one is on the Government’s 2025 compute road map. It sets out a target to more than triple the UK’s capacity to at least six gigawatts of AI-capable data centres by 2030. I have asked this question before. Is this focus on one particular metric the right way to measure what the country needs?
+
+Professor Zoubin Ghahramani: Obviously, any metric is a proxy for something that is quite complex. One thing to consider is that six gigawatts in 2030 means a lot more than six gigawatts a few years ago, because the compute efficiency of the chips has increased dramatically. For example, Google builds its tensor processing units and, over the last eight years that we have built generations of tensor processing units, the compute capacity has gone up 60-fold per watt. That is something to consider.
+
+This is directionally the right message. This is roughly a tripling of the current capacity. As Sir Nigel pointed out, a lot of the compute sits on our devices and our phones nowadays. We have local models that run privately on-device. They can do quite a lot of low-latency work, even when you do not have an internet connection. It is becoming very decentralised, and I foresee that in the future it will not necessarily just be about the massive data centres, but also that decentralised compute that is available on all our devices.
+
+Baroness Willis of Summertown: Does that need a different metric, though, if it is actually decentralised? Are we looking at two different things?
+
+Professor Zoubin Ghahramani: We are looking at two different things. The metric really addresses only the large-scale data centres. A lot of the discussion has been around thinking about the training of models, but I would argue that, nowadays, the training happens among a number of players, including some around the world, so in China, Europe and Canada. There are a lot of open models as well. The really interesting thing is the usage or inference; this is the token usage, as they call it.
+
+Baroness Willis of Summertown: Then how do we work out what the potential usage is going to be? We can keep saying, “We need this” and “We need that”.
+
+Professor Sir Nigel Shadbolt: It is about the quantification of how you understand what you have available, without again saying, “We need to map the AI ecosystem”. Proper instrumentation is part of that. As Zoubin said, that power number is a proxy for something else. It is changing its interpretation all the time.
+
+If you were to simply sit down and calculate the amount of distributed compute available to individuals in this country, you would get to a very, very large number, and one that is priced in, in some sense.
+
+It is quite important that we ask, “Are we able to estimate the demands on new data for training or for fine tuning?” Again, the actual architecture, the overall way in which these models learn, is being transformed all the time. We have very different architectures than we had just a few years ago, which, in essence, loop back and are able to make their own process. This brings us back to the whole issue about where that self-improvement will take you as well. It is super important that we have dependable measures of what capability looks like.
+
+Baroness Willis of Summertown: Just moving on slightly then from what size or number of AI-capable data centres we have, the next question is where they should be. Professor Ghahramani, you mentioned that you upheld the Edinburgh facility. At Edinburgh, it was stop, start, stop, start.
+
+How well do you think the Government are doing in providing the continuity of supply, data centres and SMEs, and putting that sort of funding network together in order to deliver this metric?
+
+Professor Zoubin Ghahramani: We talked about sovereignty before. It is very important to the UK for some of that capacity to be housed in the UK. That is what we are talking about here. The six-gigawatt figure is the one that we are discussing as UK-based.
+
+I want to put that in the context that, when I open my phone and I do something on it as a Briton here, I am using compute that could be in a data centre somewhere outside the UK. We are leveraging compute that is globally distributed for various different things.
+
+I acknowledge that the Edinburgh supercomputing centre was paused, which was unfortunate. Part of my recommendation was to invest in that, but that was not followed and it then reversed. If we get to that six gigawatts by 2030, we are in a much better place than now. Again, I also want us not to just fixate on one number and the compute that is on UK soil in large data centres.
+
+Baroness Willis of Summertown: Nigel, maybe you can pick up on this. With UK compute, it is one thing to have the public on their phones; it is quite another when we want to do this research that enhances AI going forwards. What is your view on this and where the Government should be playing a role?
+
+Professor Sir Nigel Shadbolt: The provisioning of serious compute for our research intent for universities, for example, is problematic. We have not found an efficient way to procure and deliver this at pace. I hear some very dire stories from colleagues who are trying to stand these capabilities up. If we have an aspiration to have sovereign capability and to drive our science using these remarkable new insights and capabilities and this new technology, let us work out how we can procure compute at least well in advance of what we are currently looking at for our most essential research institutions.
+
+Lord Drayson: My questions are focused on the concern that is growing within the general public, reflected in the political discourse, around the global AI supply chain and Britain’s position within it. By that, just to be clear, I mean whether or not Britain makes AI here and whether or not it owns it here.
+
+Both of you have stressed the talent that the UK has, and you have mentioned the importance of building that six-gigawatt capacity. My focus is on who will own that six-gigawatt capacity, because the ownership of AI determines where the wealth created from AI lands. Sadly, the UK has not been successful in capturing that wealth creation, DeepMind being a very good example.
+
+Professor Ghahramani, could you comment on what you think the UK should do? Particularly as a largely services economy where there is huge potential, as you have said, if the population can really embrace AI, how can the UK take action to ensure that that AI is owned here and the wealth is created here and not somewhere else?
+
+Professor Zoubin Ghahramani: That is an excellent question. It is important to focus on the value capture and value generation side of AI. One could argue that we are moving towards a world where AI is, first of all, extremely competitive. The major companies are competing on a daily basis, and there are many offerings, including many open-weight models. They are not exactly free in that you have to host them, but they end up being very economically viable.
+
+You could imagine that the value is being created by, in essence, turning electricity into intelligence measured as tokens. That is almost becoming a commodity. People can now switch between different AI providers. Maybe part of your concern is that dependency on any single source of those AI models. It is actually quite easy to switch between different sources of AI models.
+
+The value is being created by, in essence, having intelligence sold by the million-token. Where is the value actually captured? I would argue that the UK, being a highly developed, primarily services economy with great educational institutions, is well placed to capture a lot of the value from AI just by transforming our existing businesses to become more and more AI-first, or generating new businesses and investing in new UK start-up companies that are natively AI-first.
+
+Lord Drayson: Within the complete supply chain, you were starting to give some indication about where that value can be captured onshore in the UK. People are starting to talk about a taxation crisis. The UK has failed to tax companies such as yours successfully. The value created does not reside in the UK from what DeepMind has created. That is just a fact.
+
+Therefore, as the technology changes and, as you say, as token production becomes commoditised, do you see that a focus on the use of open-source models and the UK becoming a leader in open source is one strategic way for the UK to get back in the game in terms of retaining ownership and value here, such that that taxation could be generated to fund public services?
+
+Professor Zoubin Ghahramani: Let us consider value creation among service industries. By the way, I would not discount the potential for AI in manufacturing either. There is a tremendous opportunity there for transforming manufacturing through AI-aided design.
+
+Let me go back to services. The current situation is that, as I said, it is extremely competitive, and there is what is called the Pareto frontier of models, which is the most expensive and capable models on one hand, and the cheapest and fastest models on the other.
+
+I would not say that the strategy should be to focus solely on the open-weight models. The open-weight models provide a great counterpoint to the closed models. There are other countries that have invested in building on these open-weight models, but you need to allow different industries to choose the point on that Pareto frontier. Do they want to go for the highly capable, closed models or the fast and cheap open models, depending on the use case? In a sense, making businesses have all these choices is the way forward.
+
+Lord Drayson: Sir Nigel, I am really grateful for your views as to how the UK can address this challenge. Absolutely, it is clear that AI is going to dramatically change our economy. We can improve our productivity by being in the lead in applying AI. I am really concerned about the making of AI, the selling of AI and the retaining of the value here in the UK. What should the UK do about that?
+
+Professor Sir Nigel Shadbolt: We have always had a very clear tradition. We do not put up those export controls very often when companies come offering to acquire our young start-ups.
+
+The CST report looks at a nine-part value chain when we talk about the agency across AI, from physical infrastructure through to governance. It recommends that we dissect out what we can reasonably own, what we can collaborate on, and what we should at least aspire to have access to. Those will put different demands on us.
+
+In terms of where we can control our own destiny, as a research academic I would naturally come back to the extraordinary productivity and excitement at work that I am seeing in our science and engineering labs across the UK. We are seeing rates of exploration and innovation that are extraordinary speed-ups. How do we keep that locally?
+
+Lord Drayson: In your expert opinion, what is it that the UK needs to own? It is interesting, for example, that China does not allow Chinese citizens’ genetic data to leave China. Other countries have much greater controls than the United Kingdom. In your expert opinion, what should the UK ensure that it owns in the 21st century?
+
+Professor Sir Nigel Shadbolt: Our data assets are a crucial aspect of this. We talk often about the depth and quality of our cultural data assets, such as the BBC archives and what exists in our libraries and museums. We talk about our extraordinary, deep longitudinal health and social care or education data. We talk about the data we have collected variously for the delivery of a whole range of public services. We have not understood the nascent and inherent value of that as an infrastructure to feed very capable AI learning systems into the future.
+
+Rather than simply contracting out our future of trusted research environments in health, we should be building and procuring UK companies to do that work.
+
+Lord Stern of Brentford: This is really to follow up on Lord Drayson’s question. Capturing value for the UK depends on financial institutions and the structure of capital markets. It depends on law and the application of the law, particularly through regulation. It depends on tax systems. It depends on valuing and controlling data, and so on. The UK is quite good at finance and law. That is one of its comparative advantages.
+
+As well as capturing value, there are the questions of competitive processes and entrepreneurship, which you have to feed into the system. Given the centrality, do you think that the UK Government have under-focused on these areas and that they should look very carefully at the way finance, tax, law and control over data come into strategy and policy in this area?
+
+With all due respect, you are very talented tech brethren, but this is a different part of competence, and one where we happen to be quite good in the UK. If we get still better at it, those are services that we could export. As part of strategy, do you think we need much more focus in this area?
+
+Professor Sir Nigel Shadbolt: We have built world-class capabilities off of those assets in the past, and somehow we imagine that they take care of themselves. Regarding data as infrastructure and the feedstock of AI is the right way to think. It is interesting how often, in the AI strategic review, somehow it is thought to be taken care of.
+
+Lord Stern of Brentford: Data is just one bit of what I just said. It is a much broader question than that. My question was about the use of UK talent in finance and financial institutions, law and the application of law, and regulation, to help us both capture value in the UK and promote our competitive processes, while also becoming expert in an area that is surely going to be very big internationally.
+
+Professor Sir Nigel Shadbolt: We have imagined and talked quite a lot at the ODI in the past about the whole notion of the emergence of a new class of professionals in assurance and insurance of these products. What does the future look like for talent whose skills live in a world of audit, assessment and new kinds of products and services? That is something we should definitely pay attention to.
+
+Legal services is another good example there, you could argue, although, if I look at where the innovation is happening in that space, it is often in other companies not based in the UK that are moving very swiftly into this space. Again, we have great talent and history in this area.
+
+Baroness Jones of Whitchurch: Sir Nigel, you set out in the CST report the priorities, which you already explained. The emphasis was on looking at the talent that we have around the country and then building on selective capability, so it is not an ambition to compete at the bigger level, but just to pick what we are good at and go for that, if I can put it that way.
+
+If we look at what is happening globally now, for example, in the United States they could cut off access for us to some of their data centres, and they are meant to be our friends, let alone the people who might be more hostile to us. Where will we end up if we are playing that game of just piloting and having small-scale interventions? Do you not have a bigger ambition for us to try to compete more substantially in that global market? I do not mean necessarily in the next two or three years, but is that not our future that we have to compete at that bigger scale?
+
+Professor Sir Nigel Shadbolt: I would hope that we have not, in our advice, in some sense given the impression that we feel we should inevitably be modest in our aspirations; it is quite the contrary. The view is that, with the resources we have and with our tradition, we should be confident about our ability to innovate.
+
+If we just think about one area, which is the future of new forms of compute and exploration, we could do world-leading, groundbreaking work. The idea that we are a second-order power in that regard is just not borne out by the facts. Look at the destination of our graduates and the actual number of founders who have ultimately come out of UK provenance.
+
+There is every reason to believe that we have the opportunity and the potential to be a real first-class citizen in this world, with the ambition across health, climate and a whole range of application contexts in which we have a deep tradition of innovation.
+
+Baroness Jones of Whitchurch: We have been very good in that sector, as we have been discussing, but up until now we have not placed a great deal of emphasis on the sovereign nature of that. As we know, we have created fantastic talent; a lot of it has gone abroad. Following on from the discussion we were having, to what extent should we now focus on it being sovereign and on our ownership so that we can protect ourselves against potential global threats in the future? How would we do that?
+
+Professor Sir Nigel Shadbolt: People might say that our mercantile instinct to support open markets has led to the loss of some sovereign capability when we might have been more careful over stewarding and securing it. Other people would say you would not have got the capital investments that you need or the risk appetite to allow those things to flourish. There is this constant refrain about whether we have the appetite to invest in these new possibilities to the level we require.
+
+We are taking seriously the thought that, in areas that we know we have a deep tradition in, we should be more solicitous and thoughtful about where value ultimately resides but, to the point, we have an issue around whether our capital markets are capable of going on that journey with our best innovators and providing the conditions. People will say the markets are so globalised now that you have to be thinking about very broad access from the outset.
+
+There is no easy analysis to this, but we are having this discussion, talking about sovereignty in this systems-wide way and recognising that it is not about keeping your arms around everything; it will be about choiceful collaboration, secure access on some occasions and, in areas that we can well imagine, very careful, controlled airgap systems that you absolutely need UK on-premise capability for.
+
+Lord Winston: Given your recent appointment at Oxford, I wonder whether you would be kind enough to tell the committee what you feel would be the three or four most important ethical considerations for this committee to consider in this area?
+
+Professor Sir Nigel Shadbolt: That is a great question. There are almost meta-principles; they are principles about how we even want to frame these ethical dilemmas. The Human Fertilisation and Embryology Authority is often used as a great example of how to build public trust. It was a great example of a plurality of voices coming together to discuss the opportunities and challenges in this realm. Decisions that affect a lot of people should involve a lot of people. How do we set up the process to understand the ethical breadth of challenges we are facing?
+
+In terms of the ethics themselves, I believe there is a fundamental duty for a thing to say what it is and be what it says. The notion that you need to know when you are interacting with an AI and that that is a declared feature is one such. Again, drawing on insights from medical ethics, there is the issue of equity and access to these models. Is there a reasonable expectation that people can get access to the range of capability they need? That is a second consideration.
+
+A third would be around the whole issue of harms. It is essential that we do not resort to a simple utilitarian principle of maximising the benefit across the most. Our approach to these systems and so-called alignment, making the system behave in the way we want it to, needs to be richly infused with a range of ethical traditions, from social contract to virtue ethics. No one particular set of doctrines will give you the range of response you want out of these systems.
+
+There is the fundamental principle that these systems should in some sense be scrutable and that you have a reasonable confidence that the system is operating within boundaries that you have established and have aligned it with.
+
+Lord Stern of Brentford: Would you add human rights to that?
+
+Professor Sir Nigel Shadbolt: Human rights for—
+
+Lord Stern of Brentford: Well, there is the right to be protected from harm or the right to access. Think of Isaiah Berlin and positive and negative liberty.
+
+Professor Sir Nigel Shadbolt: There is a very long list you can articulate.
+
+Lord Stern of Brentford: That is not minor. That is not just one thing on the list.
+
+Professor Sir Nigel Shadbolt: No, of course it is not minor.
+
+Lord Booth: As has already been mentioned this morning, AI has developed incredibly rapidly over the last four to five years. Everyone needs to update their strategies continually. What do you think is coming around the corner, in terms of both hardware and software? How do you think it should affect how the Government’s strategy for AI is developing?
+
+Professor Zoubin Ghahramani: I run a research organisation at Google DeepMind, so we are constantly thinking about what is coming around the corner. There are some incredible opportunities and there are some interesting areas to discuss as well.
+
+In terms of incredible opportunities, we have seen an absolute transformation of the sciences. We will see even more acceleration in, for example, materials design for solar panels and novel batteries. We see opportunities in drug design. Already we are seeing some very promising candidates that were aided by AI. There are advances across the entire science space.
+
+To come back to the value capture, the UK is extremely well positioned to be able to capture that deep technical value that will come from using AI in the sciences. That has been a focus area for us at Google DeepMind.
+
+An area we have not talked about at all is robotics, and that has also been advancing very rapidly. The challenge and opportunity there is that robotics will provide a movement from thinking of AI in the digital space to looking at AI in the physical space. Of course, we have industrial robotics in manufacturing already, but over the next decade—let us say that conservatively—we will definitely see a transformation of a lot of physical labour via robots.
+
+We have a great example of this already in the UK, which is autonomous driving. The company Wayve is one of the world leaders. It is a UK-founded company. It came out of my colleagues in the engineering department at Cambridge. Self-driving cars are just robots with wheels. We will see humanoid robots as well coming over the next few years. That is something to consider in terms of strategy. I do not have easy answers there, but science and robotics are the examples I would give.
+
+Lord Drayson: Professor Ghahramani, you have highlighted the transformation in the sciences that is taking place. Isomorphic Labs just spun out and has just done a $5 billion fundraise. It has as its mission to solve disease. If it succeeds in that mission, it is going to transform healthcare, but it is owned by the United States.
+
+There are these companies that are being formed. There is another company doing materials science; again, that is US money. Wayve is US money. How does the UK solve this problem that this science, which we all agree is being developed here, is not owned here? To my colleague Lord Stern’s point, what should the Government do about this?
+
+Professor Zoubin Ghahramani: Part of the challenge is that the capital markets have a different risk appetite. That risk appetite, in recent years, at least in the tech sector, has really paid off for some of the venture funds in the US that have taken these incredible gambles. Some of those gambles will not pay off. Those are not the ones you mentioned, but the seed investments for some start-ups seem ridiculous and potentially laughable.
+
+Encouraging a better environment for the great strength in the UK financial sector to invest in some of those UK companies would be welcome. There are probably lots of mechanisms via taxation and other mechanisms that could encourage that.
+
+I would also question the very binary notion of US-owned or UK-owned. Certainly, public companies are owned by their shareholders, and there are many UK shareholders in a lot of these technologies.
+
+Lord Drayson: Professor, that is a fair point, but the export controls run through ownership and control, as you know. That is why people are concerned about the US CLOUD Act in particular.
+
+Professor Zoubin Ghahramani: I will come back to you on your previous question. The question of export controls is something that has not historically been wielded against friendly countries.
+
+Lord Drayson: It shows the strategic importance of AI now in the modern world.
+
+Professor Zoubin Ghahramani: That is where I come back to my thoughts around sovereignty. That is where it is very important to be resilient, as Sir Nigel also pointed out, and to be able to partner but to partner broadly, and not to be dependent on any single chokepoint in the value chain.
+
+The Chair: We will very soon be coming to the end of the session, but it is so interesting that we have some more questions.
+
+Lord Stern of Brentford: If I could check on my interests, I chair the Global School of Sustainability at the London School of Economics, which has a major funder, Envision and its CEO, that works in AI and renewables. I chaired Systemiq, a consultancy firm that works in this area, for eight years and still advise it. Relevant to this session, my daughter-in-law is the managing director and head of Google’s AI.Exchange, which is about to open next week in King’s Cross.
+
+We have heard about so much coming down the track. One thing we know is that there is a lot coming down the track. Of course, we do not know exactly what that will be. That uncertainty is the point of my question.
+
+We are going to get a lot of stranded assets and obsolescence. A lot of the data centres might look like dinosaurs five years from now. There is the obsolescence story, but also, if you look back to the railways and so on, you get bankruptcies from the structure of financial markets and competitive organisations, which are not necessarily about obsolescence; they are just about what happens in the Schumpeterian eliminating of competition.
+
+One way or the other, whether it is obsolescence or the structure of competition, we are going to see stranded assets and bankruptcies. In these circumstances, how would that knowledge that this is going to happen affect strategies? Should you wait and see? Should you look at “no regrets” strategies? Should you recognise that sometimes there are second-mover advantages? Should you decide that you are going to specialise in the use rather than the creation? The fact that so much is going to change surely affects strategy in all these ways and some.
+
+Given that this is about government strategy, national strategy and indeed private-sector strategy in this area, would you like to comment on how those certainties of the uncertainty, if you like, should affect what we recommend and what we do?
+
+Professor Zoubin Ghahramani: This is an excellent point, and it is something that we grapple with as well. I grapple with it in my work.
+
+Coming back to government recommendations, when I wrote the review of the future of compute, I tried to take into account the uncertainty. It was not necessarily around any particular design. For example, we do not know what chips will come. We think that, at least in the near future, those data centres, as long as they are well provisioned with sustainable energy, will be assets where one can swap in new chips as new generations come in. One has to factor in the depreciation of those assets, but the demand is certainly there. Even those older-generation chips are quite useful for surveying. I am not concerned that much about stranded assets when it comes to the current demand in compute capacity.
+
+There is a different aspect of obsolescence and stranded assets that relates not to physical assets but even to business models. In the early days of this AI boom, which is just two or three years ago, there were a number of businesses that were thin layers on top of models. These are service businesses of the kind that the UK is very good at. Some of those businesses have struggled because the models become so capable that the business model becomes a stranded business model that does not work any more.
+
+We need to plan for a future where we look at the trend lines and see that the models will become more and more capable. We see the trend lines around more distributed compute, more multi-agents and many agents interacting, potentially in a network, and possibly a market economy of agents interacting on your behalf. It is not what we have now, but this is something that we see potentially happening.
+
+I mentioned the point around robotics. We look at the trend lines in robotics and we need to anticipate what the factories, services and emergency response mechanisms, such as disaster response, look like in an era where robots can do some of that dangerous work.
+
+It is about having foresight and being able to set up mechanisms to do continual replanning rather than writing up a strategy and just executing over three or four years, because that will not work.
+
+Lord Berkeley: Those are very interesting answers so far. The purpose of our inquiry is to look at ways of making improvements to the Government’s strategies for compute and AI. Is the policy meeting the urgency at the moment? You have given us some answers already. What do you wish policymakers understood that they do not seem to?
+
+One thing that I thought was very interesting that one of you said this morning was that data is infrastructure, which many of us probably find quite interesting.
+
+Can you give us two or three recommendations that we could pass on to the Government as to how they could improve their policies in this area?
+
+The Chair: Lord Berkeley is asking for your top three recommendations.
+
+Professor Sir Nigel Shadbolt: It is a great point. Governments often struggle to get the range of opinions and to come to a balanced assessment. Recently, our Governments have been understanding of what this technology’s opportunities are. I think right back to the AI opportunities plan and earlier. There was a serious attempt to understand what the space of opportunity was like.
+
+My recommendation would be for policymakers to be always alert to the key fact you see repeated time and time again. Development in this space is uncertain. Certain trend lines are clear, but how that will play out and what the consequences are is uncertain, so they have to be prepared for surprises. They have to be agile in that respect.
+
+It is about agility and then ability to be resilient. Do we have a plan B in this situation? We are hearing increasing attention being paid to the question, “What if some of the services that sit on older digital infrastructure are compromised in various ways?”
+
+The third one is to understand how, in this space, you need to absolutely maintain trust with the public. These cannot be decisions that are made in closed rooms by very few individuals.
+
+The Chair: Professor Ghahramani, what are your top three recommendations?
+
+Professor Zoubin Ghahramani: We can divide this up into how we build AI and what we do with AI. The top recommendation is to ensure that the UK can build the infrastructure. That involves electric grid infrastructure updates, sustainable energy provision, regulations that make all of that possible, and a hearts and minds campaign around the building.
+
+Then what do we do with AI? That is also incredibly important, and possibly where more of the value sits. It is about really investing in making the UK economy AI-first, with education and the use of tools. I was not joking when I said I would love to see every 15 year-old think about what they can do with AI and how they might start a business. Make sure that the UK has the best environment for talent and the best environment to invest in the wonderful start-ups that we have here. Also, partner with other countries and companies.
+
+The Chair: Thank you both very much. That has been extremely revealing and interesting. We are very grateful.

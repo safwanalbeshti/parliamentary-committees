@@ -122,7 +122,7 @@ The JSON is checked automatically.
 ## Official metadata
 
 * Parliament oral-evidence ID: 18427
-* Required source hash: `6b690aa95b33ffa3922b6ca02c0373ca8dd3a1ab0ae418216a5d2f28f9ba928e`
+* Required source hash: `c84988fc56966bfc0e1f07a097a406911dd5576002a14a93862b7137ffaa357f`
 * Committee: Economic Affairs Committee
 * Subject: Tax reform
 * Meeting date: 1 December 2026
@@ -137,6 +137,7 @@ The JSON is checked automatically.
 
 These are automatically detected and may contain errors. Use only labels that are clearly real speakers in the source transcript.
 
+* The Chair
 * I will start with this question
 * Dan Neidle
 * Baroness Alexander of Cleveden
@@ -144,11 +145,12 @@ These are automatically detected and may contain errors. Use only labels that ar
 * Lord Carrington of Fulham
 * Baroness Wolf of Dulwich
 * Lord Butler of Brockwell
+* Lord Reid of Cardowan
 * Lord Burns
-* The Chair
 * Lord Newby
 * Lord Razzall
 * Lord Prentis of Leeds
+* Lord Young of Cookham
 
 ## Output structure
 
@@ -158,7 +160,7 @@ Return exactly this structure:
 {
   "schema_version": 1,
   "source_id": 18427,
-  "source_sha256": "6b690aa95b33ffa3922b6ca02c0373ca8dd3a1ab0ae418216a5d2f28f9ba928e",
+  "source_sha256": "c84988fc56966bfc0e1f07a097a406911dd5576002a14a93862b7137ffaa357f",
   "title": "A concise, engaging title",
   "label": "1 December 2026 · A short picker label",
   "summary": "One paragraph explaining what the hearing covered and its main conclusion.",
