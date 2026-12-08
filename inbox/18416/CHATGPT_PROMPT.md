@@ -122,7 +122,7 @@ The JSON is checked automatically.
 ## Official metadata
 
 * Parliament oral-evidence ID: 18416
-* Required source hash: `11c914ecfa96195258df47a68b65c9d99e9665ce8c553e7ca7eaf217e8fc0067`
+* Required source hash: `b53aec2325cb1f7bcd6c3b5ccbd198da968ba7bf4e3956182f47f24685e924ad`
 * Committee: Women and Equalities Committee
 * Subject: Equality at work: flexible working and disability
 * Meeting date: 3 December 2026
@@ -162,7 +162,7 @@ Return exactly this structure:
 {
   "schema_version": 1,
   "source_id": 18416,
-  "source_sha256": "11c914ecfa96195258df47a68b65c9d99e9665ce8c553e7ca7eaf217e8fc0067",
+  "source_sha256": "b53aec2325cb1f7bcd6c3b5ccbd198da968ba7bf4e3956182f47f24685e924ad",
   "title": "A concise, engaging title",
   "label": "3 December 2026 · A short picker label",
   "summary": "One paragraph explaining what the hearing covered and its main conclusion.",

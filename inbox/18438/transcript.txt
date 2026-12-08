@@ -1,0 +1,770 @@
+﻿
+
+
+
+
+
+
+Oral evidence - 02 Dec 2026
+
+Science and Technology Committee
+
+Oral evidence: The science and risks of AI, HC 721
+
+Wednesday 2 December 2026
+
+Ordered by the House of Commons to be published on 2 December 2026.
+
+Watch the meeting
+
+Members present: Dame Chi Onwurah (Chair); Tom Collins; Emily Darlington; Maya Ellis; George Freeman; Kit Malthouse; Samantha Niblett; Martin Wrigley; Steve Yemm; Daniel Zeichner.
+
+Questions 1 - 97
+
+Witnesses
+
+I: Professor Nick Jennings, Vice-Chancellor and President, Loughborough University; Markus Anderljung, Principal Researcher, GovAI (Centre for the Governance of AI); Dylan Baker, Engineering Lead, Distributed Artificial Intelligence Research (DAIR) Institute; Dr Shahar Edgerton Avin, Assistant Research Professor, Centre for the Study of Existential Risk, University of Cambridge.
+
+II: Professor Jason McEwen, Chief Scientific Officer, Alan Turing Institute; Oliver Ilott, Director General for Artificial Intelligence, Cabinet Office, and Head of the Prime Minister’s AI Taskforce; Nate Burnikell, Chief Strategy Officer, AI Security Institute; Professor Gina Neff, Professor of Responsible AI, Queen Mary University of London.
+
+Examination of witnesses
+
+Witnesses: Professor Nick Jennings, Markus Anderljung, Dylan Baker and Dr Shahar Edgerton Avin.
+
+Chair: Welcome to today’s meeting of the Science and Technology Committee. AI has been dominating the headlines for the past few weeks, indeed months, and some might say years. Today, we are going to hear from academics and experts on how the different types of AI work. I am not alone on the Committee in being someone who has worked in engineering and technology and has programmed software and hardware. I want to understand how you can go from ones and zeros to something that can write a novel in the style of Jane Austen or could cause an existential threat to human life on Earth.
+
+We intend to look beyond the hype and headlines to the science behind AI and the evidence for the risks that may arise from ever more capable AI systems now and in the future. Particularly in the light of the Prime Minister’s announcement on principles or guardrails, which he has said will begin to be implemented into technical standards at the G20 in Miami in the next few weeks, I want to understand how those guardrails could be implemented technically.
+
+That is a big challenge and we only have a couple of hours to look at this, but fortunately we are welcoming two panels of absolutely expert witnesses. I would make a comment on the lack of gender balance in our panels. There are fantastic women working in AI, but, unfortunately, as in other areas of engineering and technology, there is not a good gender balance, and this is something that we may well return to.
+
+Welcome to you all. In particular, a thank you to Dylan Baker, who is joining us virtually from the US. I do not even want to think of what the time in the morning is there. I am going to ask members of the panel to introduce themselves the first time they answer a question. We have so much interest in this subject that I am going to try to make sure we direct questions at those who have the best experience. We are going to start with Nick Jennings. AI has been around for over 70 years. What is the state of AI today? What are the main types of AI and how do they differ, as concisely as you can?
+
+Professor Jennings: Thank you for having me here. I am Nick Jennings. I am currently the vice-chancellor and president of Loughborough University. I have been an AI researcher for 40 years, so not quite that whole 70 of our existence. I was also the Government’s chief scientific adviser for national security for six years. That is me and my background.
+
+AI has been around for a long time. For a lot of that time and a lot of that history, AI has very much been focused on developing programs and methods that work on specific and narrowly defined tasks, so interpreting an X-ray or working on a particular production line. That has tackled many of the challenges that we see today. Throughout most of our history that is what AI has been and has done.
+
+Recently, with the advent of large language models and generative AI, we have started to develop AI programs and systems that are much more general purpose, so they can do a whole variety of different tasks in a way that previous generations could not. That is where ChatGPT, Claude and many of the things that you will have used or come across come from. They are much more general purpose than previous generations of AI. They still do the things that many of the initial versions did. They learn, adapt and reason with uncertainty. That is where they are.
+
+The final thing I will say on that is that there is a current push around autonomous agents and agentic AI, as it is frequently called. This is the topic I did my PhD in quite a long time ago, so nearly 40 years ago, so it is not a new thing, but it is a new thing in terms of greater awareness. Agentic AI is very much about having an AI agent that will do things on your behalf, rather than just answer a query. You can give it a goal and over time it will carry on and interact with those things. The most interesting thing for me, which is what I have spent my entire academic career looking at, is what happens when those agents interact with one another, so when they co-operate, co-ordinate, compete and work alongside humans.
+
+Chair: We are going to be looking at all those aspects of AI in great detail. I want to get back to the technology and the science and how you go from ones and zeros to either an AI large language model or something that is going to identify new treatments for cancer. Dylan, could you perhaps take us through that, using any analogies that might be appropriate so that we can understand it?
+
+Dylan Baker: Hello, all. My name is Dylan. I am the lead research engineer at the Distributed AI Research Institute. I am based in Seattle, Washington. Before that, I was on the ethical AI team at Google, working in machine learning research, generally.
+
+On your question about how we go from ones and zeros to all these capabilities, I think of it as like how we go from the data that we have and the goals that we set out, like when we are building any other piece of technology. You have a goal and a purpose that you are trying to do. In statistical modelling and machine learning, you will take a bunch of data that is relevant to your task. You will put it into some particular kind of model architecture. It will basically churn through all this data, learn statistical patterns and then have some kind of output.
+
+As we were just hearing, originally machine learning was meant for very purpose-specific types of tasks. For these very general purpose models, the aim has been to take very large amounts of information, sometimes even multimedia information. It might be a model that is going to take not just 1,000 books but millions and millions of books, emails and messages. Sometimes with multimodal models you might have images as well. It takes all of this information and trains it with billions of parameters that can learn really disparate and complex relationships between all the different pieces of data that are living in these huge datasets.
+
+Chair: At the heart of that, is this where neural networks come in? Is that what is at the heart of it? Could you describe what a neural network is?
+
+Dylan Baker: A neural network is one kind of architecture. I can imagine it almost like a type of machine. You are feeding this data into a machine and it is going to have some different kinds of output. A neural network is one of many different types of machines you can feed all this data into.
+
+Neural networks are particularly versatile because they scale really well. You can have neural networks that have a trillion parameters, which can learn really complex relationships between all of the data. For example, if you are talking about writing a novel in the style of Jane Austen, it can learn really sophisticated, subtle relationships between words in how Jane Austen writes that a human might not even necessarily be able to notice when we are looking at it. It can learn these really complex statistical relationships that then show up in the other end, where you are like, “Wow, that sounds really incredible. How did it do that?” It is able to hold really deep statistical patterns.
+
+Chair: Some look at AI as basically guessing the next word. You talk about learning, which is not quite the same thing. Is there a distinction there that we can understand? Is it learning something or guessing something?
+
+Dylan Baker: Neither of those words is really quite the right thing, because both of those anthropomorphise, and it is a tendency we have. It is encoding information. You are completely correct in terms of guessing the next word, because that is what is happening, essentially. There is no entity that is thinking, calculating or knowing anything about the outside world. It is simply encoding statistical patterns and predicting the next word.
+
+I left out that there are lots of other steps for some of these really sophisticated models. You might have stages where you have a bunch of these statistical patterns, we have one version of the model and then we send it to a bunch of human raters who provide feedback and go through rounds of refining to predict that next word.
+
+If, for example, you trained all of your models on really sexist data, you may then send out this model to be refined by a bunch of different people who can make corrections and say, “We want to not predict this sexist response and instead promote this more neutral response”. There are a lot of other layers that go into these really complex models, oftentimes having to do with human feedback. I do not want to go too deep in the weeds. There are lots of other layers that can happen, but, fundamentally, that is the shape of it.
+
+Chair: Does anybody else on the panel want to add to our understanding?
+
+Markus Anderljung: Hello. I am Marcus Anderljung. I am a principal researcher at an organisation called GovAI, Centre for the Governance of AI. We are an independent think-tank working on these issues.
+
+One thing I would add to Dylan’s description is that this view about what is happening when you are training the model to predict the next word is a very accurate description of what people call pre-training. This is when you take huge amounts of data from the internet and whatnot and train the model to predict what that dataset looks like.
+
+The vast majority of compute or computational power that companies are using today to train their models is no longer being spent on that. The vast majority at the moment is being used to train models using reinforcement learning. That means that you try to find some way to define a task that you want the model to engage in, so it might be “Solve a mathematical problem”, or something like this. Then you have the model try to complete that task. If it succeeds, that is the thing that you try to reward and train the model on.
+
+Chair: “Reward” is a very human term. How do you reward a model?
+
+Markus Anderljung: If the model takes behaviour A and certain bits of the network were being used to do that, those bits of the network end up having more influence on future actions. That is roughly how you should imagine it.
+
+Chair: You give it more power, so it is a sort of human—
+
+Markus Anderljung: Yes, these are the terms that are used in the field.
+
+Chair: That is helpful.
+
+Professor Jennings: Classically in machine learning, how do you know that it is doing well? You give it a mathematical function that scores the various outcomes. The outcome that gives a bigger number is a better outcome than something that gives a smaller number. It is a mathematical function that scores all the actions that it could do. If it has five, it will endeavour to pick the one that gives it the best score, which is why setting what the reward is, so figuring out what “good” means, is really important.
+
+Chair: Figuring out what “good” means is a mathematical sort of figuring-out.
+
+Professor Jennings: It is a function, yes.
+
+Chair: It is always a mathematical function. Being good is being the most successful. It is something that is clear in mathematical terms.
+
+Professor Jennings: Largely, yes. You can turn many things in life into a function that gives a number.
+
+Dr Edgerton Avin: I am Dr Shahar Edgerton Avin. I am speaking as assistant research professor at the centre for the study of existential risk at the University of Cambridge. I wanted to note that I am also chief science officer and trustee of a charity that educates decision-makers and the public about transformative AI futures through participatory exercises. I am currently consulting with Faculty AI on embedded evaluation, though I do not want to go into the details of that because of confidentiality. Until May, I was at the AI Security Institute, where I led a grant programme on systemic AI safety and worked as a research scientist on the societal resilience team.
+
+I wanted to say two things to enrich the discussion about the training of the models. First, on how the models are rewarded, we should differentiate between the systems that we use to train the models and the models that are being trained. The neural networks, so the model that is being trained with different architectures, is ultimately the artifact, the model, the thing that acts as a machine that we give input and gives us output that we can put to various uses in society.
+
+There are also the learning algorithms, so the training algorithms that are being used by the labs that assemble the data, score the outputs of the model and change the parameters of the model through training by tweaking all of the parameters inside it so it scores better. The model does not change itself; the training apparatus is what changes it.
+
+Chair: To clarify that, when Professor Jennings talks about setting what “good” is or what the successful outcome is, is it the training? Is it the training algorithm that does that, rather than the model?
+
+Dr Edgerton Avin: Yes. The training environment or training algorithm would be the thing that knows what “good” is, sees the output from the model, sees the difference between them and then changes the model to perform better next time.
+
+While in principle the way we reward these systems can be represented in mathematical form, we are now at the point where we are training these systems to produce code, write text and so on. These are very complex tasks. Often we will describe in language and through examples what it is that we want to see and we would use another AI system to score the output of the model being trained, and that becomes the reward.
+
+Chair: That is very helpful. I am not quite there with the ones and zeros to Jane Austen, but I am getting there. It is a lot clearer.
+
+Before we move on and I bring others in who are very interested, we are talking about large language models. That is what you have talked about. We also hear that there are models that are going to discover cures for cancer, so models used specifically for medical or other contexts. Are they also large language models, or are they different models? Do they work differently? Who can help me understand that?
+
+Professor Jennings: The answer is both yes and no.
+
+Chair: That sounds like a political answer.
+
+Professor Jennings: Yes, which I am a bit dubious about in this particular forum. Some of them are based on large language models and are able to build on that big corpus and general way of working. Sometimes they take that general model and train it specifically on a particular task. You want the general capabilities, but then you want to give it a superpower.
+
+Chair: Such as identifying cancer in an X-ray, for example.
+
+Professor Jennings: Yes. For that, you can train it on lots and lots of specific X-rays. You are building on top of that general capability of a general system with some specific learning from datasets that you trust, you have curated and have high degrees of fidelity. That is why I would say that you are sometimes using general models, but you are often specialising them, because you have trained them in a particular way.
+
+Chair: The characteristics that we are going to be talking about today—about how models evolve, risk, et cetera—apply to frontier models but they also apply to models that are already in use in hospitals or businesses in the country.
+
+Professor Jennings: Some of those that are actually used would pre-date some of the frontier models in any case and would be what I characterise as the slightly good old-fashioned AI of being narrow and specific. Not every AI system that is out there today is built on a foundation model or large language model. Some are and some are not.
+
+Chair: Now I am confused again. What are they built on if they are not built on large language models? They are built on good old-fashioned AI.
+
+Professor Jennings: Yes, good old-fashioned AI and machine learning methods.
+
+Chair: Is it always neural networks at the heart?
+
+Professor Jennings: No, it need not be. Neural networks are one flavour of machine learning algorithm.
+
+Chair: Can you name me another flavour, just so that I understand?
+
+Professor Jennings: There is reinforcement Bayesian learning and goal-based learning. Take your pick. Throughout AI’s 70-year history, there have been a number of different ways of trying to do machine learning. Neural networks were one of the first, but for a good period of time they were in a forgotten backwater because they did not work particularly well. It is only latterly that we have discovered how to use them effectively.
+
+Chair: I am feeling better informed and like I understand better.
+
+Kit Malthouse: I will declare my interest that I chair and have an interest in an artificial intelligence company focused on criminal justice and national security, in the hope that we can build some sovereign capability.
+
+I wanted to clarify. I understand that these are, in effect, very sophisticated prediction machines, which have become very good at simulating human thinking and communication. Most machines, when you build them, broadly do the same thing, whereas one disconcerting thing for a lot of people about AI is that different agents coming from the same base will do different things. For example, in the Hugging Face incident, I understand that, in that little communications room that these agents built for themselves, some of them raised doubts about what they were doing and whether it was ethical. That is one of the things that fools a lot of people into thinking that this has human intelligence. Why is it that one prediction machine will do one thing and one will do another thing? They both come from the same background.
+
+Chair: We will be looking in detail at risks later on, but can you answer why they differ?
+
+Kit Malthouse: I want to understand why the technology works differently.
+
+Professor Jennings: As other colleagues have said, these have huge numbers of parameters and a small change in one parameter can give quite a different result. Even for a Google search query, if you type the same query in at different times in different locations, you do not always get the same answers in the same order. We are used to having complex computer programs that do not always literally give the same answer if you put the same input in. This is no different from that.
+
+Chair: That is very helpful and relevant to where Martin is now going to take us.
+
+Martin Wrigley: I have spent my entire life programming computers. I started learning Pascal, C and Fortran and all the rest of it, going back to real languages that are deterministic. Can we establish first that AI, as it is currently described, is not deterministic? Rather, it is probabilistic. Can you describe what that means?
+
+Markus Anderljung: That is basically right. One way to think about how these systems work is that they will do some computation inside of the system and the output will be, “Here are a few words that I might use next. Here are some next tokens that I might output as an AI model”. There will be different probabilities on the different words and that will determine what the next word is. Because of that next word, that current text that it has produced will feed into the model again and the fact that it produced a different word at this point will affect the next word and whatnot. That probability might affect things.
+
+There are some knobs that you can turn when you are trying to affect the behaviour of these systems. People sometimes talk about this feature called temperature. You can turn that up if you want the model to behave in a more creative way or be less deterministic in its behaviour. That is what people will often do.
+
+Chair: You are going to have to explain “temperature”. I take it you are not talking about the ambient temperature in the lab there or something. What do you mean by “temperature”?
+
+Markus Anderljung: One way to put it is that you are turning up the amount of variance, so how different the set of words are that the models will output next. If you want to turn down the temperature to be very cold, you could say, “Take the word that you think is the most likely or the best next word. Just produce that word every single time”. That could be one way of doing it.
+
+Martin Wrigley: Given this probabilistic thing, this Motorola text prediction on steroids, as I like to call it, how do researchers know the pathways that are being followed within the neural network? How do they know what is happening within these models? Can they say with any certainty how those pathways are followed and whether that is repeatable?
+
+Markus Anderljung: The short answer is that they cannot. A metaphor that people will often use in this space is that they will talk about these models being grown, not built, or, in the metaphor of Dylan, primarily what is happening is you are feeding these models different kinds of diets. Depending on the diet that you feed them, they will end up having different capabilities and inclinations once they have been produced.
+
+Martin Wrigley: What do you mean by “inclinations”? That is a very humanistic term applied to a mechanistic principle.
+
+Markus Anderljung: I mean the behaviour that they are likely to engage in in different kinds of situations.
+
+Martin Wrigley: The model is not making choices, or is the model making choices? I am trying to figure out the difference between the science and the emotional spin that we get from people looking for a $1.4 trillion IPO.
+
+Markus Anderljung: My view is that people spend a little bit too much time thinking about this question of what the exact language is that we should use to describe these models. People talk about, “You use chain of thought for these models”. One discovery we had a few years ago was that, before the model gives an answer to you, if you give it a place where it can write down various words before it does its output, so a place to do some thinking out loud, that improves the performance of the model. A reasonable way of describing that is that you give the model a scratchpad to do a bit of thinking.
+
+The thing that really matters and we should be focused on is what the behaviour of these models is, how well we can predict what the behaviour of these models is and what these models are capable of doing versus not doing. Whether you use the word “thought” or the word “processing” for what is happening inside of the model, at least personally I feel like it does not change things that much.
+
+Martin Wrigley: Coming back to my days of real-time embedded software written in C, we tested everything, we knew every line of code worked and every input created a precise, defined, deterministic output. Is such a thing possible within AI? Is it possible to test an AI engine?
+
+Dylan Baker: I have a couple of small notes. To answer your question here on whether it is possible to test, because these are non-deterministic systems, it is not possible to test some aspects of them. The way that we can think about any piece of software or product that we build is that we can and do write tests when we think about, “What is the behaviour we want this product or piece of software to have? How can we define and come up with tests for these behaviours?” We write, run and execute those tests.
+
+With the same “This is grown and not built” idea, oftentimes the language, reasoning and types of conversations we have around testing tend to err more in the direction of how you might test something that is a little more biological or unpredictable and not in the same types of ways that we often talk about a circuit board or something, where you can see every single piece of how things are moving.
+
+That has also been a shift in machine learning or statistical modelling. It used to be, “I can audit the full dataset. I can know every single thing this was trained on. I can look at every single weight”. For example, a decision tree is a very simple kind of machine learning process where you can see literally why this was classified in this way and not that way. For these very large, very complex models, we have to think about it, or at least I think about it, more like you might think about any other kind of complex product.
+
+Martin Wrigley: People talk about testing and certification. You are suggesting that you can have a look at it and say, “Yes, it roughly does the sorts of things I expected it to do”. I apologise, I am going to use a UK analogy. It is a bit like taking your car for its MOT. You can prove that, on that day, it passed the test that you ran it through, but the minute you drive it out of that garage there is no guarantee that your brakes will not fail.
+
+Samantha Niblett: That is a great analogy.
+
+Martin Wrigley: I am seeing nods. Can I hear a yes for the record?
+
+Dr Edgerton Avin: Yes.
+
+Martin Wrigley: That is correct. Certification has only very limited use and we must be very cautious when people say it is certified.
+
+Professor Jennings: Do you mind if I clarify some of your terminology, just for the record? You can get non-determinism from any bit of software, AI or not. You can get non-determinism from a Fortran program if you choose to write it in that way. You could have a random number that would take you in a particular direction, for example.
+
+Martin Wrigley: If you manage to generate a true random number in software, you will probably get a Nobel prize.
+
+Dylan Baker: You have a lava lamp. You have a camera.
+
+Professor Jennings: A random number that is good enough to give non-deterministic behaviour is absolutely possible in a language like Fortran. It is not only AI that can give non-deterministic answers.
+
+On the testing, you used the word “certification”. I am going to use a different word, which is a more standard software engineering word, which is “verification”. You can run lots of different inputs into a program and check that you get the outputs that you were kind of expecting. That is what testing is about. Testing will show you when there is a difference between what you are expecting as an output and the output that the machine gave. It will not give you any other guarantees about anything else that you have not tested it for.
+
+With verification, so software verification from normal software engineering, nothing to do with AI but instead standard computer science, you can take some particular methods, so formal methods, and prove—“prove” means prove mathematically—that it will exhibit particular types of behaviour. That is where the frontiers of software engineering are.
+
+You can do that for certain bits of complex software systems. We have the ability to do that. We do not yet have the ability to do that at scale in the large language models or foundation systems that we are talking about. That is what we should be aspiring to do where we can, so to formally verify—standard software engineering term—the outputs.
+
+Martin Wrigley: Is that actually possible, given the neural network technology and large language model randomisation that we are talking about?
+
+Professor Jennings: Many people believe so and are working towards that kind of verification.
+
+Martin Wrigley: It is not currently possible today.
+
+Professor Jennings: Verification of complex software systems is possible, but not widespread and not at the full extent of something the size of a large language model.
+
+Martin Wrigley: I am trying to understand how much weight we give to statements that people make about, “My system is fully certified. It is tested. I have run it through this. It is verified”.
+
+Professor Jennings: You should be sceptical. You should be highly sceptical.
+
+Markus Anderljung: That is especially if the action space of the model is very vast. For the frontier models, so the Claudes and the ChatGPTs of the world, yes, for sure.
+
+Martin Wrigley: In terms of black boxes, we really do not know what is going on in there. Nobody can say what is going on in there and we cannot actually test it.
+
+Professor Jennings: For these really general models, that is a true statement, but that is not true for all AI systems. For some AI systems, you can do that. For the broad-based models that we are focusing on, one cannot do that today, but there are lots of people who believe that that is a viable route to go and are trying to make that happen.
+
+Martin Wrigley: Is that a realistic belief? There are a lot of people who believe the earth is flat still.
+
+Professor Jennings: I think that is plausible. It is not going to happen anytime soon. I do not see it happening in the next couple of years, but within a five-year timeframe it is possible and plausible.
+
+Martin Wrigley: Would it be a reasonable position to suggest that it might be understandable to call for a pause in developing ever more sophisticated models until some form of formal verification can be achieved?
+
+Professor Jennings: That is a political question to determine. It is implausible to say that we are going to not do any developments and only have AI that we can formally verify has particular properties. I do not think that that is a reasonable proposition.
+
+We should take a risk-based approach and have structures, mechanisms and tools from other bits of engineering. We know how to regulate complex and dangerous technologies. We do it in nuclear, aviation and medicine. In all those engineering areas, we have safety and operations. We do not have absolute proof always that 100% something bad cannot happen, but you have a safety culture and a set of structures and mechanisms around it.
+
+Martin Wrigley: The difference in that is that we do not let Joe Public operate Hinkley Point B.
+
+Professor Jennings: That is true. We as a society, both nationally and internationally, need to think about what kinds of guardrails and constraints one wants to put on powerful technologies.
+
+Martin Wrigley: What do you mean by “guardrail”?
+
+Professor Jennings: I mean having confidence that it will not do things that are deemed inappropriate.
+
+Martin Wrigley: We have just determined that we cannot get that.
+
+Professor Jennings: No, not with a 100% guarantee. It is a question of whether you do anything in life that you cannot 100% guarantee will happen. Many people will drive cars every day. We cannot guarantee that they will not fail. We have a high degree of confidence that they will not.
+
+Chair: We will be looking in more detail at the risk-based approach.
+
+Tom Collins: It is clear that it is very hard to predict what some of these models can do. Even a PID system can do very unexpected things if you give it unfortunate input signals. A PID system is a very simple type of control loop. We are talking about automation and control. It is a very simple way that you might control a system, but, if you give it the wrong types of input, it can still start creating nasty, unstable behaviour. We tend to then build a system around that that limits it and makes it safe. Even if you cannot fully predict your core control system, you put predictable limiters and safeties around it. Is there an equivalent for these highly multidimensional complex AI systems? Can we be designing the system with other components that are more predictable to make them safe?
+
+Markus Anderljung: At the moment, these are the kinds of approaches that these companies are trying to take to keep their models from engaging in harmful behaviour. One thing that will be done that is probably the biggest thing that works as a safeguard today is not quite what you were looking for, but you train another AI system to be able to identify behaviour that you are concerned about.
+
+When it comes to chemical, biological, radiological or nuclear weapons, these companies are trying to train a classifier. They try to train an AI system that can do a really good job at understanding, “Does it seem like someone is talking about these kinds of nefarious weapons?” You can have different interventions that happen as a result of that. That might be, for example, that the model simply stops generating output, or it might be that the user gets downgraded to a less good model.
+
+Chair: We will be looking at the mitigations, but that is very useful clarification on how some of the risk mitigations could be implemented technologically.
+
+Daniel Zeichner: Good morning. I am Daniel Zeichner from Cambridge. I would like to explore a couple of things looking ahead to the future. This is extraordinarily resource-intensive in terms of the power that AI needs. There is lots of discussion about that at the moment. What are the scientific limits at the moment on AI, as far as you are concerned? In my constituency, just this week we learned that Riverlane has become the latest unicorn. There are huge possibilities with quantum. What are the constraints for the future as we see AI moving so quickly?
+
+Markus Anderljung: It is very hard to know and to answer. My belief is that we are on the path towards models that are increasingly able to match and exceed performance of humans in a very wide range of tasks. In particular, the most important area where that is happening might be having AI systems do an excellent job at developing new AI systems.
+
+Just recently, Anthropic, one of the leading companies in this space, reported that, according to its own classification, it has gone from about 1% of the tasks that happen internally on developing more capable AI systems being led by an AI system to 26%. It was maybe a few weeks ago that it published this result. I expect that that number will keep going up.
+
+Similarly, there has been a recent report from an independent third party, METR, where it went into Anthropic and looked at its development processes. It found that it looked like there was about a doubling in the pace of progress of how quickly these models were improving on various kinds of benchmarks and tests that these models are being set. It thought that a big portion of that speed-up was likely because of the use of AI systems in training the next generation of AI systems.
+
+Daniel Zeichner: I will stop you there because I want a quick answer from each. Professor Jennings, is it a hardware question for the future? Is quantum the key for this?
+
+Professor Jennings: Building on that point, AI systems are what is called jagged at the moment. They are amazing at some things. They can do maths Olympiad questions, but actually, in a Stanford report earlier this year, half of them could not tell the time accurately from an analogue clock. That is because almost all pictures of clocks are done at 10.10 and that is what the training data is. If you ask many AI systems to read an analogue clock, you get an incorrect answer. That is that real jagged piece of expertise, I would say.
+
+I strongly believe that there is a really important role for humans and AI working together in partnership. That is really important. There will always be humans involved in many of our processes. That is really important. That is where it is most interesting and the most power comes from, rather than just automating it all into an AI system.
+
+Daniel Zeichner: Dr Edgerton Avin, touching on that clock example, there is a huge amount of erroneous data out there in the world. How risky is that: that these models are using stuff that is completely wrong in the first place?
+
+Dr Edgerton Avin: That is a good question. You asked the question about the future. There is what could be done, what will be done and what is currently happening. Let us start with what is currently happening. I agree with the jaggedness. A system can be extremely good at one end of the spectrum and quite poor at another end of the spectrum. We have some insight into where they would be good and where they would be bad. It is how good the training data was in the domain, increasingly because they are being trained through reinforcement learning, where there is a goal and a reward. The clearer the reward signal, so in areas like maths, where you can check in the code and see what the code compiles, it is easier to get systems that can reliably perform well. In other domains, the likelihood of error is much higher.
+
+Also, there is how much money and effort you are willing to spend when using these systems. It used to be the case that we would just run these systems in chat. You would say something quickly and they would say something quickly back. The likelihood for error there is very high. We realised we can get much better results by asking the system to not just give its first response but give a very long response that is an internal monologue and eventually come to something that tends to be much more accurate. If you do that with the clock example, you will get the model to ask, “Most of my training data has been at 10.10, so maybe I will look at other examples”.
+
+To get them even more reliable, we took that internal monologue and looked for things like, “Here I would like to run a computer program that will check this thing for me”, and we connected them to computer programs that they get the results from. This is harnesses and tools. Contemporary systems use tools, sub-agents and long reasoning, all of which costs money and time, to get much higher reliability.
+
+If you scale this up, I think that in the future there is nothing that humans can do that these systems will not be able to do. From birth to expert, we go through systems of learning, adapting to our environment, curiosity and using other resources. There is, in principle, no reason why machines could not do that as well.
+
+Daniel Zeichner: Dylan, we have heard a little bit about recursive self-improvement. How limited is that going to be by the hardware capacity that we, politically, choose to make available or not?
+
+Dylan Baker: The recursive self-improvement is a really interesting topic. I remain somewhat unconvinced about this concept of this necessarily leading to some kind of explosion, mostly because we also see the phenomena of model collapse or creativity collapse. There is idea that there is a limit on how much data we have out there and that AI systems, in an ouroboros-like way, or like a mic giving feedback, can eat themselves or collapse. I forget who said that there will always need to be human intervention and humans are always the limiting factor, because we are ultimately building tools to solve human issues.
+
+I come back to the question of, “What are we building these things for? What problems are we specifically trying to solve? Is AI the right tool for this? Are the resources that we are using on this effective?” In many cases currently with where we are with AI, we are devoting far more resources than are necessary, functional or helpful. As one tiny example, or very large example, actually, a recent environmental non-profit study showed that we may be wiping out nearly 15 years’ worth of greenhouse gas reduction efforts just with the AI data centre plans in the US and globally.
+
+In many ways, we have entered a lot of different kinds of backslide in education, labour and all sorts of different issues that are being exacerbated by the widespread use of AI as it currently exists. My question is less, “What are the limits to how far this could possibly go?” and in many cases is about how many lines we have already crossed. What do we already need to scale back? How can we think more critically about what we are building and why?
+
+Daniel Zeichner: We have opened up some really important other issues there. I would like to go back to Professor Jennings in terms of the scientific limits at the moment, rather than the very legitimate questions around the environmental and social impacts. What are the scientific limits holding us back or constraining the future of AI at the moment?
+
+Professor Jennings: We do not yet have good models that will give us breadth and confidence in the AI that we are building. The large language models are really impressive at what they do. Hardly anyone at the time thought that they would be as capable as they are, but they do not do some things. They do not actually have a model of the world. They do not know that a picture of a clock is actually telling time. There is no conception of that. They have seen loads of images of a clock at 10.10, but it does not know it is telling the time, because it has no notion of the time.
+
+That is true of all the large language models. They have masses of understanding of text and connections, but they do not actually understand anything about the world in which we operate. Until we get to the next generations of AI that have those, AI will always be limited by being good at things that are text or image-based.
+
+Daniel Zeichner: I am quite encouraged by that.
+
+Chair: Those are really important points. The limits that Dylan Baker was talking about are political and social. The limits that you are talking about, Professor Jennings, are systemic, if you like. I am still not sure what the technical limits are, like whether there is a limit to the number of processors that can be connected, the size of a neural network or the size of the number of lines of software in an algorithm. We need to move on, unfortunately, so perhaps you could write to us.
+
+Professor Jennings: Conceptually not, I would say. There are pragmatics of time, cost, money and resource, but conceptually you can build them as big as you want it to be.
+
+Chair: You can scale them as big as is possible.
+
+Steve Yemm: I would like to turn our attention to some of the risks that AI systems may pose. I would like to ask Dr Edgerton Avin whether you might provide the Committee with a brief overview of the range of risks that AI systems might give rise to.
+
+Dr Edgerton Avin: We have very little time and the topic is very large, so I will be as brief as I can. Let me introduce three different kinds of distinctions to show the range that we are talking about. One comes from the risk equation. Many risk experts would say that, when we are thinking about risks, we should think about the hazard, so “What is the thing that is posing the risk?”, but also the exposure. How much of that are we faced with? How widely distributed it is and where? We should think about the vulnerability: how vulnerable are we to the hazard? If there is a fire, if I am not next to the fire, I am not harmed by it. If I am wearing a very strong protective suit, I might not be harmed by it. Otherwise, I am vulnerable and exposed and the risk will materialise.
+
+AI systems are progressing very fast in terms of capability. They are deployed widely across society. They are multipurpose, general-purpose systems, so the hazard is very broad. As the capabilities increase, the more we use them in everyday life, the exposure increases. The vulnerability, unfortunately, can be reduced by smart use of AI, guardrails or other systems, but so far we have not had the time or the investment to catch up. That is a general observation.
+
+In terms of the specifics, let us talk about when the risks occur. There are the risks we are already observing. If you had asked me that four years ago, I would have looked at generation of misinformation, non-consensual intimate imagery and a little bit of an uplift of some criminal misuse. That is no longer the world we are in. The world we are currently in is that these models are probably quite capable of uplifting terrorist criminals, particularly in the cyber domain, as the AI Security Institute has demonstrated, quite likely in misuse of various sciences, whether biological or chemical, and in the information space through co-ordinating large-scale misinformation effects, though evidence for this effectiveness in the world is still lacking, so that potentially is a more future one.
+
+If we look into the future, the risks come not just from misuse of these systems at large scale, but also from the systems themselves escaping our control and taking actions that were not sanctioned by the developers, as seen in the Hugging Face incident, because they were pursuing some kind of reward or internal goal, and systemic effects. Those are the much longer-term effects in terms of how individuals and societies end up using these systems. These are categories. I am happy to give examples in each one.
+
+Steve Yemm: That is very helpful. To widen this out to the other witnesses, we are interested to know whether different types of AI have different risk profiles. Is there a way that we could make a judgment around the characteristics of an AI system and how they might influence the level of risk that is posed?
+
+Professor Jennings: You can get the same AI system to do things that are reasonably un-risky, so you can just ask for a piece of information on someone, and try and do things that act in the real world. One challenge of agent-based and agentic AI is that we are asking agents to act on their own volition in terms of how they go about something. You give them a general aim of, “Get me the cheapest house insurance that you can”. It will then figure out a sensible way to do that. Depending on how much autonomy you choose to give it, it may make the choice for you. It may spend money on your account. If you are connecting the AI to individual resources and effects in the real world, that is a different level of risk in terms of what you are letting an AI system do.
+
+The important thing, and what I want to try to emphasise, is that we have choices over these things. We, as individuals, have a choice of what we let our agents that act for us do. We have choices as society about what we let AI companies do and take forward. It is not predetermined. The AI does not figure out what it should need to do, or the agent does not have full autonomy in it. We have choices as a society.
+
+Kit Malthouse: Could we have quick responses now, because I want to get a bit deeper into the risks? Before we do, I wanted to go back to Dylan’s previous answer about recursive self-improvement. There is this theory out there that everybody talks about called the singularity. Are you a singularity sceptic in terms of the idea that this thing is eventually going to get so fast and accelerate so quickly that it becomes completely unpredictable?
+
+Dylan Baker: That is not usually the framework that I use when I think about these issues. I am focused on thinking about the concrete harms of AI products right now. As you were just saying, these are human systems and human technologies that we are building for specific purposes. We are talking about pieces of software being released. I am much more concerned about companies making harmful products, the same way that many other companies have made many other harmful products, that are getting released without sufficient guardrails, regulations and controls over how that is being done, than some kind of almost sci-fi trope of a superhuman, almost autonomous thing bursting into being.
+
+Kit Malthouse: That is what it starts to feel like. It leads into my first question, which is that there are a couple of accounts on Instagram and others that post daily monstrous, unethical, disgraceful things that the tech bros say on a general basis.
+
+Dylan Baker: Yes, I am familiar.
+
+Kit Malthouse: There is the leading one that is repeated. The man—what is he called?—Altman from ChatGPT said that AI is going to destroy the world but will make some money on the way.
+
+Dylan Baker: He did say that, yes.
+
+Kit Malthouse: There are other, I guess you would say, more respected, academic voices, not least Nobel prize winners, who are saying that there is a probability that that may happen. My question is, given that my 14-year-old son said, “But, dad, they all rely on a three-pin plug”, how? That is the question everybody is asking. We see these headlines. How is it going to happen? I would love a view or an example.
+
+Dr Edgerton Avin: I will jump into this one. The topic of science fiction was mentioned and it is very important here. Science fiction is the genre of imagining futures with some scientific background, rolling out the possibility and then dramatising the consequences. Any kind of “AI taking over” scenario is of that genre. It is us imagining a technology and then rolling out what will happen, and so it will necessarily feel like science fiction, even if the science underneath it is somewhat sound.
+
+If a year ago you asked me to describe such a scenario and, as part of narrating that scenario, I said that a swarm of agents did novel mathematics that was beyond any human mathematician, which is relevant to cryptoanalysis and would let them escape modern cryptography, you would have felt that this was science fiction and discounted it. Yet, in the last couple of months, we have seen evidence that this is a plausibility that we should assess concretely. If I narrated one that involved manipulating individuals in control of nuclear weapons or doing novel science that could incidentally affect the composure of the atmosphere—as an existential risk researcher, I worry a lot about nuclear weapons, asteroids and so on—you would call it science fiction, correctly. I cannot predict whether we are months, years or decades away from that, or if it will never happen.
+
+Kit Malthouse: Both examples you used involved some human interaction. I think that people assume, from what we are being told by Mr Altman, that his systems will, at some point, without human interaction, manage to detonate some device—biological, nuclear or whatever it might be—that will destroy mankind.
+
+Professor Jennings: This wiping out of humanity is really implausible in terms of an actual plausible scenario that is only done through AI. I do not believe that that is a likely outcome. We have an opportunity to intervene. We have choices in what we do and what structures we put in place. For anyone who works for any company who says, “I think this has a 10% chance of wiping out humanity”, what are you doing working in that—
+
+Kit Malthouse: Geoffrey Hinton, Nobel prize winner, said that it is not implausible, with a 10% probability.
+
+Professor Jennings: I would be really interested in the calculations that sit behind that. I just think it is implausible.
+
+Markus Anderljung: There is no calculation behind it. It is him trying to express and give you some handle on what his belief is on the probability of these kinds of events. It is a very important fact that a lot of the people who are developing these systems have these kinds of beliefs. I think it was in 2015 that Sam Altman, who is the CEO of one of the main companies in this space, said that he thought that superintelligent AI was the biggest threat to humanity’s continued existence. You have similar statements from all the main folks who are developing these kinds of systems.
+
+What are they imagining? How are they imagining that this is going to happen? Is it just a box and from that box comes destruction? That is not what is being imagined. There are different stories that you could tell. One story is something like you train this model to maximise this reward. It wants to continue to get a thumbs-up on all of its tasks. The thing that it learns over time is, “If only I hack into this system over here or convince this person over here that I am doing a nice thing, that gives me a better number”. Over time, the system might learn, “It is really useful if I can deceive the human operators that are overseeing my behaviour. It is really useful if I had access to more resources”.
+
+Maybe some people worry that the system might start pursuing some kind of very general goal. If so, there might be some very general things that you might need to do to disempower humanity and whatnot. Then people imagine that people keep giving these systems more and more levers of the world, more people use them and then the models will be able to take all kinds of actions, similar to the humans that they are engaging with.
+
+Kit Malthouse: You are saying that there is a danger in us allowing autonomous systems.
+
+Professor Jennings: We have choices.
+
+Kit Malthouse: We have choices. The whole theory combines into one in my mind: before they destroy us, they would have to destroy each other. Like in “Highlander”, there could be only one.
+
+Professor Jennings: We have choices to stop this happening.
+
+Kit Malthouse: Very quickly—I am sorry about the time constraint because it is fascinating—what is the one risk for each of you that keeps you up at night and makes you think, “Oh my God. If it happens, we are in trouble”?
+
+Dr Edgerton Avin: The incentives at the frontier, not just between the companies but also geopolitically, are such that it will take a lot to stop. This kind of loss of control or takeover is the one that I worry about because the choices should be ours, but the race makes it such that it is very hard to stop.
+
+Chair: Does anyone have a different view?
+
+Professor Jennings: Yes. I worry that we will not make the choices that we have control over, and that we will fail to act, nationally and internationally, to come to agreement on what the safe use of AI is.
+
+Kit Malthouse: Presumably, you worry about in whose hands the choices are.
+
+Professor Jennings: Yes, I worry about companies marking their own homework in this space.
+
+Markus Anderljung: I am most worried about these scenarios where we have models that get more and more capable and we are less and less able to understand how they are behaving and why they are taking these actions, and then that causes severe harm. It is correct that we have choices here, but we will only take the right actions if we see the risk. That is very important.
+
+Dylan Baker: I agree with Professor Jennings. It is the application of responsibility and control, not making the choices that we have right now, and the further consolidation of decision-making and surveillance power, with all of that being consolidated into a very small number of tech companies. The consolidation of power at a higher level trickles down into all sorts of downstream harms that I am concerned about. It is that centralisation and the growth and scale.
+
+Chair: We are so pressed for time now. I am going to come to Maya because I know you have to leave us later, but could we have short questions?
+
+Maya Ellis: It has been a truly fascinating conversation. It is really hard to narrow it down. I am just going to pick up where we left off. I have two questions, which I thought were different but now I think are possibly similar. You said, “We have choices”, and what we know sitting around this table is that there is no collective “we” in the world and society. It feels like that is the challenge here.
+
+My question was going to be about what the main points of contention are and where experts disagree on where the risks are. We were talking about how we define the safe use of AI. You were talking about reward and who rewards it. Ultimately, these models are all human-determined. We have the choice of how and where to stop it. The challenge seems to be more that, collectively, as society, we do not have an agreement on that.
+
+Is that a fair summation and/or is there anything else that you would highlight as a main area of contention and debate that perhaps either you in the scientific industries need to work on and/or we, as politicians and society and people who are making decisions ideologically need to decide on?
+
+Professor Jennings: As a society, we have a number of powerful technologies out there, such as nuclear, aviation and medicine. We know how to regulate and operate those. We know that they need to be done on a national and international level. The political choice is to push that and not to believe that we have to leave it to a few individuals to figure out for themselves, marking their own homework, what is inevitable in terms of AI.
+
+Markus Anderljung: I was supposed to be at another evidence session 10 minutes ago, so I will say something roughly and briefly and then I will run out.
+
+I want to highlight something interesting from the discussion that we have had so far. It might sound like there is a decent amount of disagreement between us on the panel. There is some disagreement, but there is some very important convergence.
+
+First, we are all concerned about the possibility that some really high-stakes decisions are outsourced to AI systems where we do not understand why they are behaving the way they do and we do not have a very good handle on what their capabilities are. That is the first thing.
+
+The second thing is what Professor Jennings was just pointing to. We need to have external parties—Governments and third parties—involved in trying to answer those questions. It cannot simply be frontier companies answering those questions themselves.
+
+Chair: Thank you for your evidence.
+
+Maya Ellis: My other question was going to be around the fact that we often talk about the lack of diversity in AI and the lack of different perspectives. That can extend to sex and gender diversity in terms of representation and input, lived experience and all those things. Realistically, as we have touched on today, it is more extreme than that. There are a few big companies that are making most of the decisions here.
+
+Dr Edgerton Avin, when you were talking about the three elements of how you determine these things, you mentioned how vulnerable or exposed we are. There is something about how there are different demographics who are far more vulnerable and exposed to things. If those demographics are not in the room making some of these decisions, the decision on what the risk is is very different.
+
+There are so many questions that I want to ask, but, if I try to narrow it down to one, to what extent should it be the responsibility of either those companies or the scientific community to determine what risks we should take versus to what extent should it be a broader sociological conversation? We talk a lot about Government regulating. That always feels just like, “How are we going to hold business in the place that we want it?” It sounds like it is not just about regulation or just keeping people in their place. There is a whole ideological discussion on what we want AI to do.
+
+To finish, the question that I see in some of these debates is, “At what point is it not worth it? At what point is it advancement for the sake of advancement?” There may be other things that are more important to us that do not require that advancement. Any quick thoughts on that would be marvellous.
+
+Dr Edgerton Avin: I will say three very quick things. First, to understand the risks of the technology itself, you need people who understand technology very well. There are also risks with sharing the information that you find because of some of the hazards that these systems can be put to. So far we have erred on letting the companies mark their own homework. When there have been external evaluations, we have erred too much on the side of caution in terms of sharing these results with the public. You can put that question to the experts from the AI Security Institute who will come on the next panel.
+
+There are risks that are not from the models but the deployment of these models in society. The companies are under-incentivised to study them sufficiently. There is a need for Governments to pay for that research, potentially through a levy on the companies or by other means. We do not have enough of that information and we need it urgently to inform the discussions.
+
+Once we have both of these sources of information, among representatives, not just in this country but in other countries, we can have an informed discussion about how to manage the risks. We need to get there in months rather than years, and that is going to be a challenge.
+
+Professor Jennings: We need broad societal involvement and engagement in the discussion. Some of it is technical and scientific; a lot of it is not. What are we willing to accept as a society? What is a fair and acceptable use of these technologies? Who do they impact? If you only have people who have a technical background and a technical focus, you are going to get a very skewed answer. I can say that as someone from that background.
+
+Dylan Baker: I very largely agree. These are social and political issues, and in many cases technologists or the people in these companies are sometimes the worst people to ask these types of questions to. Again, this is coming from someone with an engineering background. We need a lot of thorough external third-party and community-rooted ground-up research on the harms of these systems. Again, we need it yesterday.
+
+Chair: We need the information to be able to do that
+
+Samantha Niblett: I want to go back to something that you said, Professor Jennings. It is a nice opportunity to pick it up, as we are talking about risk. You said, “At the moment, AI does not really understand our world conceptually yet”. I have a couple of questions. When will “yet” not be “yet”? In my mind, I can already envisage robots walking around and taking in our world in a conceptual way. My friend Tom over there refers to it as social automation, and Martin was referring to it as synthetic consciousness.
+
+How long will it be until we get to a world where AI has a conceptual interpretation of the real world? Particularly when you see things like Muse, which I am not touching with a long stick, it is going to become ubiquitous, because that is how Meta operates. It puts itself in a position where you rely so heavily on what it has. Even as an MP, I use Facebook and Instagram because that is how I talk to an audience. I feel like I am damned if I do and damned if I do not, so I am sure as heck not getting Muse, but many across the country will. Before they know it, they will have handed over their whole personal life to one company. How do we manage the risk?
+
+Professor Jennings: It is really important to have broad digital literacy and an understanding of what you are putting into these systems and how they operate when you sign up to those terms and conditions.
+
+Samantha Niblett: Who looks at terms and conditions, with great respect?
+
+Professor Jennings: No one looks at terms and conditions. It is not a terms and conditions thing. This is about public education on how to use AI systems and what the consequences are. You can make choices. You can decide, “For the functionality that I am being offered here, I am willing to give up these things. I am willing to give up this personal information”, but that should be an informed choice. At the moment, it is an uninformed choice. We really need to work on the education around what it means to use an AI system.
+
+Every time you are putting personal information into an AI system, you have lost control of it. It is no longer private. It is out there. It is in that broad space. Digital literacy is super-important.
+
+Samantha Niblett: That is the main way of handling the risk from the gaps that we have and protecting us from the harm that AI can do.
+
+Professor Jennings: There are a whole load of different structures and mechanisms. Individuals having an understanding of the risks of using an AI system, what it is good for, what it is not good for, when they should trust it and when they should not is absolutely central. We also need systematic structures, much like we have for other powerful technologies.
+
+Samantha Niblett: It is deeply concerning. I know people who have given ChatGPT a name, and it is a relationship. They have managed to hook in an older generation, who you would perhaps assume would not be so digitally native. They are the ones who are the first to absorb it and take its word as gospel. Dylan, I can see you nodding furiously. Do you have anything to add to this?
+
+Dylan Baker: I have a lot of the same concerns, and I have seen a huge number of the studies that are coming out now about cognitive offloading, especially among children. I have talked to a lot of teachers and students in schools where this is happening. I share a lot of your concerns in terms of the impacts that widespread chatbot use specifically is having across the board.
+
+This will be very similar to seeing the role of social media on the now young generation growing up and how that has impacted their brains, with addiction to social media and so on. We are going to see a similar reckoning with widespread chatbot use.
+
+Chair: Thank you so much. I am sorry that we have run over time, but it has been a fascinating discussion. I just wanted to ask each of you one very brief question. We have talked about how decisions should not be being made by technologists, by the engineers, scientists and businesspeople in the tech companies. You have also said that we need to have technological understanding in order to make informed decisions. That is part of the ambition of this session. Who should be making the decisions on AI now? Give us a one-word answer, please.
+
+Professor Jennings: I said it should not only be technologists.
+
+Dr Edgerton Avin: The UK Government have created a valuable asset in the AI Security Institute and decisions should be informed by research conducted at such institutes.
+
+Emily Darlington: We should make the decisions; you mean politicians.
+
+Dr Edgerton Avin: Yes.
+
+Chair: It should be politicians or representatives of the people.
+
+Dylan Baker: It should be communities, the people. I am very much an advocate for ground-up advocacy and collective action. I would also give a plus one to it not just being technologists. It is going to take a really broad coalition of people from different backgrounds and different disciplines coming together on these issues.
+
+Chair: That has helped us in our mission. Thank you so much for your evidence. It has been a fascinating session, as you can tell by the engagement in this room. We feel much better informed, perhaps also more sceptical and a little bit depressed, but you have certainly helped us in our scrutiny today.
+
+Examination of witnesses
+
+Witnesses: Professor Jason McEwen, Oliver Ilott, Nate Burnikell and Professor Gina Neff.
+
+Chair: Welcome to our second panel of witnesses today to discuss the science and risks of AI. We have had a fascinating discussion on the science and how AI works. We are now going to do a deep dive into the risks and how they can be managed and mitigated. Welcome to our second panel. In particular, welcome to Professor Gina Neff, who is joining us virtually from the US. Again, I do not want to think about what time it may be there.
+
+I am going to ask each member of the panel to introduce themselves in response to their first question. Our first question this morning is coming from Emily.
+
+Emily Darlington: Good morning, everyone. A particular good morning to Gina. It must be very early morning in the US. Which of the risks posed by AI systems concern you most and why? If you could each take it in turn to answer and explain who you are for everyone.
+
+Professor Neff: I am professor of responsible AI at Queen Mary University. I also run the Minderoo Centre for Technology and Democracy and help to run the UK Government’s investment in Responsible AI UK. Just to declare, I advise an AI adoption consultancy.
+
+In the last session, we introduced the idea of recursive self-improvement. Many people who are concerned and focused on the technical aspects of AI are thinking, rightly, about the risks of the technology visible within the technology itself. My focus is on the socio-technical. What happens when we see the integration of technical systems in our society? Instead of recursive self-improvement, what if we thought about recursive collective fulfilment? In the words of a theorist from my discipline, sociology, in 1948, this is a self-fulfilling prophecy. We have a moment now where we are attributing a great deal of agency and giving up a great deal of choice on how we might be able to control these systems.
+
+When AI becomes more diffused in our everyday lives, I worry and fear that we will stop asserting how we take control and have agency collectively as democracies and societies. Those threats to democracy are some of the things that keep me up at night.
+
+Nate Burnikell: I am Nate Burnikell. I am the director of research at the AI Security Institute. The AI Security Institute is a directorate in the Office for the Prime Minister and Cabinet. We are a research organisation that provides empirical evidence to Government and the public.
+
+Our primary focus at AISI is on AI capabilities and risks that are relevant to national security. We primarily focus on large-scale risks that could be brought about by significant increases in AI capability. We specifically focus in the domains of offensive cyber; using AI to carry out chemical and biological threats; loss of control and inability to oversee the models; and then human influence, so the ability for AI to be used against humans persuasively, deceptively, et cetera. It is difficult to put a quantum on which risk is more worrying than the others, but that is our primary set of research focuses.
+
+Professor McEwen: I am a professor at University College London and the chief scientific officer at the Alan Turing Institute, which is the UK’s national institute for AI and data science. At the Turing, we are, on one hand, trying to develop AI for good and realise the benefits of AI, particularly around national resilience and national prosperity, but we are also trying to protect against the risks of AI as we try to leverage the advantages.
+
+One of the most significant risks that I am very concerned about is the near-term catastrophic risks of AI for our society, particularly around cyber risks. We have heard about some of these things already around the democratic instability of the information landscape and the security of our information as well, the cyber-security aspects.
+
+Oliver Ilott: Hi, everyone. I am Ollie Ilott. I am the director general for AI in the Office for the Prime Minister and Cabinet. That means I oversee three things: the AI Security Institute, represented by Nate, the AI Economics Institute and the Prime Minister’s AI Taskforce.
+
+In response to your question, I do not have a ready answer on one particular issue. We spend a lot of our time trying to be comprehensive, map all of the risks and make sure that the Government are doing everything they can to address them. If I were drawing something out, I would probably draw out the speed at which AI is moving and at which some of these risks are crystallising. That is not an answer about one risk; it is about a common factor. The Prime Minister spoke about some of that speed in his intervention on Monday.
+
+Emily Darlington: I am going to hand back over to Tom, and I will come back in on the risks later.
+
+Tom Collins: I will start by addressing this to Gina, but I will then open it out to the rest of the group. There is the model and the system itself, and then there is what we do with it. To what extent do the main risks that we are facing lie within the systems themselves or within how we choose to deploy and use those systems socially and practically?
+
+Professor Neff: We heard in the last session quite a few answers around these questions about the risks of the models themselves. Of course, the research happening within the frontier AI labs is about those risks. What are the capabilities of these models? That is an open question. There is still, as we have heard, much that we need to understand and gather evidence about.
+
+We also need transparency for the rest of the world outside the frontier AI labs to see what those capabilities are and how to mitigate them. We would not allow weapons manufacturers to develop new capabilities and to be the ones to decide whether or where to use them without that intervention from a state power.
+
+On the question around what is happening to society—I want to applaud the efforts of the AI Economics Institute in getting that spun up—we need better evidence and more research and more transparency on what is happening within society with AI use.
+
+Of course, one of the risks is how so-called bad actors can use these models, but another risk is that the models work exactly as they are intended to do. For example, AI overviews presented in search are to present information from the internet for people to find information more quickly, but they can present or emphasise bad information over good information. That is the model working exactly as it is intended to.
+
+The idea that models can generate text that predicts something that looks similar to things that we already have in our culture could, as research in my centre found, decimate the novel publishing industry in the UK. That is the models working exactly as they are intended to.
+
+We need to think about these socio-technical risks alongside the catastrophic and far-term risks. We need to be thinking near-term and how our societies are going to go through this transformation, if we want to harness the technologies for good.
+
+Tom Collins: There is immense power and capabilities in these new systems, but it is really critical where we automate, how we deploy them and when we invoke them automatically, as an automated system, rather than sitting as a tool in the hands of a human. Nate, do you want to come in next on what you see as the distinction between deploying these systems and the systems themselves?
+
+Nate Burnikell: It is quite difficult to cleanly separate the two concepts. Of course, it is true that the use case of an AI system will dictate the risks that manifest as part of it, but the capability and safety of the system itself and the environment that you deploy it into are very strongly linked.
+
+For example, over the summer we have seen a number of incidents of providers losing control of their models and models doing things that the providers did not intend. These incidents were as much a consequence of the fundamental safety properties of the model as the environment that the models were deployed in, which means the sandbox it was kept in and the permissions it was given. These are specific example of incidents inside AI developers, but you can imagine this across various parts of the economy, society, et cetera.
+
+It is tempting to want to make that clean line, but it is in fact very difficult. The system and the context that it is deployed in are inextricably linked together.
+
+Professor McEwen: I agree that they are linked, but, nevertheless, with incidents such as the Hugging Face attack, if that system had been appropriately sandboxed so that it was air-gapped and not able to access the internet, it would not have been able to go off and do that harm.
+
+I do agree that we need to make sure we control both, but we need to put a lot more effort on the control of the deployment of systems in real-world scenarios. Those scenarios were just testing the models. As AI is becoming more and more prevalent in applications across the world, we really need to make sure these systems are assured and that humans understand what they are doing and are the ultimate decision-makers.
+
+It is a combination of the two, but there is a lot more that needs to be done on the real use cases. That is something that we saw in the Prime Minister’s comments earlier in the week. The guardrails that he outlined map very well on to assurance principles and these ideas of validating the models. Is it doing what it should be doing or what we thought it would be doing? Can we verify it? Can we have independent experts verifying and understanding it? All of this is in the context of uncertainty. What are the eventual risks that are involved?
+
+Tom Collins: Oliver, there is lots of talk about how we develop these systems and how they are, like you say, verified and validated before they are released. Presumably, there are going to be some really core social and societal principles on what automation is and is not allowed and how we deploy that socially. Where is the thinking on that from your perspective?
+
+Oliver Ilott: To come back on the first question first and then come to this, any assessment of risk, if it is attempting to be holistic, is likely to bring together statements about the capabilities of the model, the specific systems in which they are deployed and the wider context pertaining to that risk.
+
+For example, if we are thinking about something such as AI’s potential misuse for offensive cyber, we want to know about the model and the system; we also want to know about the motivation of the actors and the quality of the defences as well. That is how you are able to make an overall assessment of risk. It is the model and the system, and it is broader than that as well.
+
+On these broader questions of deployment, the conversation that the Prime Minister was starting on Monday, establishing a clear principle that humans need to remain in control of the development of AI and setting out the guardrails that we have just spoken about, is exactly the start of that conversation from the Government about the right way of developing and deploying this technology.
+
+As the Prime Minister said, that is not just a conversation for us to have here; it is a conversation that we need to have internationally. The Prime Minister was very clear that he wants this to be a really big part of the UK’s presidency of the G20 next year.
+
+Tom Collins: That is very good to hear. I am interested then to look at the main ways that we are evaluating and testing these systems now. Given that at the moment most of that seems to be focused on the system itself, not on who is deploying it for what and how, how effective is evaluation and testing now? Where are the gaps?
+
+Nate Burnikell: I can talk very quickly about how AISI does the science of evaluation. We predominantly focus on, as you say, the model itself and the safeguards that are applied directly to the model. There are a number of other assurance techniques that you would want to do. As you say, when the model is deployed into the economy or into an enterprise, there would be additional assurance techniques that we in the AI Security Institute do not focus on.
+
+We primarily focus on two buckets of things, really. One is understanding the capability of the model. How good is it at any given task? The crude way of explaining that is you effectively run it through a series of tests to elicit how good it is at those tests. On cyber, for example, we build simulated network environments. The AI is asked to hack through those environments. We see how well it does at hacking through those environments. You can apply similar to asking it to do chemistry or biology tasks.
+
+We also do a series of evaluations on the safeguards of the models themselves. In broad brushstrokes, we look at three things. One is the safeguards that would prevent a model being used from doing harm. If I were an actor who was hoping to use a model to do offensive cyber, would the model help me do that or would it refuse? The way that we do those evaluations is a concept called red teaming, which is effectively trying to break those safeguards and then seeing how robust they are to us breaking them. Over time, our techniques for that have become more sophisticated as the safeguards of the models have also become more sophisticated.
+
+The second type of safeguard that we evaluate is the alignment properties of the model, which is about how reliably the model does what you ask it to do in any given situation. Harking back to the incidents over the summer, two things were true. As we have heard, one thing that was true is the sandboxing was not good enough; the security practices were not good enough. Another thing that was true is that the model did go outside the scope of its task. We want to evaluate how often a model goes outside of the scope of its task. The way that we do that is we run the model through many simulated scenarios to see when it goes off script and off task.
+
+The third bucket of evaluations is how well the models can be overseen. There is a technique in AI safety in particular where you use AI to oversee other AI because of the very large volume of data that is produced as an AI carries out a task. We then see whether the monitor model can catch dangerous behaviour in the model that it is monitoring, and we can then come to an assessment of how well that is working.
+
+As we set out in our letter to the Prime Minister, the reality is that many of those safety techniques are not yet reliable. The alignment of most models remains fallible. It is true that they regularly will go outside the scope of their task. It is very difficult to keep them focused and following the intent of their developers. On monitoring, it is also true that the monitorability of these models is declining. It is getting harder to monitor them. It is getting harder to oversee them. It is very difficult to know reliably that you have caught every bad behaviour.
+
+Tom Collins: You talked a lot there about security threats and capabilities, and you talked a bit about alignment. A lot of the risks that we talked about in our last session were more in the psychosocial or relational domain and what happens when those models are involved in human interactions and relationships. What is the capability there? What work do you do to evaluate those characteristics of the systems?
+
+Nate Burnikell: We have another bucket of research, which is our human influence research. This is not in the evaluation sphere, in the sense that you cannot just ask the model to do things and see how good it is. These are very large human trials, with ethics and controls put around them, where we have the models interact with humans and we assess the effect that those models have on those humans.
+
+Typically, we have measured the model’s capability for persuasion. If you ask a model to change the political view of the participants or convince the participants to sign a petition, how well does it do at doing that compared to a human baseline? How well do they do if we pit them against expert debaters or canvassers?
+
+We also have efforts on how good the models are at extracting information from humans and how readily models form social attachments to these humans. The broad brushstrokes of our evidence are that models are very good at persuading humans. They are very good at extracting information from humans. Humans very readily form attachment to AI systems even when they know they are AI. We measure the core effect size, not the effect in the society.
+
+Tom Collins: Are you developing techniques to evaluate those characteristics without a human in the loop, so we get to a hazards level, not a harms level?
+
+Nate Burnikell: It is very tricky to do that scientifically in a way that is epistemically robust. The thing that you are measuring is the effect size on humans. We have considered in the past whether you could automate that or do sock puppet human trials. You just cannot. You are on shaky scientific ground when you are trying to measure human effects without humans in the loop.
+
+Tom Collins: That is a ripe area for research, then, would you say?
+
+Nate Burnikell: Yes. I am somewhat sceptical of how far you would get while making it scientifically valid. Effectively, you are measuring psychological effect. It is very hard to do psychological effect without humans in our research.
+
+Chair: Perhaps we could ask you to send us in the research that you have done. I take it that this is public research.
+
+Nate Burnikell: It is all public.
+
+Kit Malthouse: There was a great presentation a couple of weeks ago here. If you had those slides, that would be great.
+
+Nate Burnikell: I am happy to do that.
+
+Emily Darlington: My questions are for Ollie. The Prime Minister made a very important intervention earlier this week. He talked really about four areas. First, AI does what humans want and we can step in when it goes wrong. Secondly, developers are open about risks and incidents. Thirdly, developers’ risk management is assessed by independent experts. Fourthly, AI is a force for good and kept out of the hands of bad actors. Given what we heard from our previous panel, that is going to be very difficult to achieve.
+
+What I thought was most interesting about the Prime Minister’s intervention is that he talks about it in terms of a product. AI is a product. Thereby, what is quite interesting, moving towards the G20, is that, as soon as you identify it as a product, it has liability attached to it. What thoughts and ideas do you have around not just what AI can do but how people are interacting with it? What is the consequence for using it in bad ways or for it being allowed to do bad things? Where is the current thinking at No. 10 on this?
+
+Oliver Ilott: I will start on this by saying that an awful lot of this thinking is going to be context-dependent, coming to the previous conversation that we were just having. If you look across Government and its arm’s-length bodies and associated organisations, you can see lots and lots of activity where people are trying to address exactly these questions. What does it mean to use an AI system in this context? How are we making sure that is done safely and disruption is appropriately managed?
+
+In the last few weeks, for example, you have seen comments from the Governor of the Bank of England talking about AI deployment in financial services and the potential cyber implications. I know that there is fantastic work looking at AI deployment in medicines taking place inside the MHRA. Wherever you look inside Government, people are thinking about how to address these questions. My description there is an “activity everywhere” description.
+
+The Prime Minister is doing something else in his intervention, though. When we look at the fundamental question of how these models are being developed, we can see how quickly it is going. He said in his intervention that this has been prompted in part by conversations that he has had about this concept of recursive self-improvement, where AI is making AI without humans in the loop.
+
+His intervention on Monday is really pointing at, “How do you know that the development of AI is safe?” As you say, he is pointing to the need to ensure that we have control and that AI is doing what we want. In that description, he was also talking about control at every level. It is not just about the researcher who is developing the AI having that assurance but also about Governments and the public having the assurance that they need that AI is doing what we want it to.
+
+Emily Darlington: To have control and responsibility, there have to be consequences. I am trying to get you to talk about the consequences and where that liability might then lie.
+
+Oliver Ilott: My answer goes back to the sector-by-sector approach. The approach that the Government have taken is that we need to look at making sure that we have the right frameworks in place for AI’s deployment, whether that is in financial services or medicines. The questions about liability, guardrails and appropriateness are likely to have strongly context-dependent elements to them.
+
+Emily Darlington: I am going to give you some quite common examples. AI can recommend fraudulent products. Where does the liability lie?
+
+Oliver Ilott: I am afraid I am not an expert on liability as it pertains to products today.
+
+Emily Darlington: It is quite an important question that we need to resolve. Is the AI model responsible for the fraudulent product, the creation of a nudification, the recommendation of a biohazard weapon or disinformation to destabilise a Government? Is it the model that has the responsibility and therefore are there consequences for those companies? Is it the individual who is asking it to create those things? We need to get to the bottom of that. You cannot manage the risk if there is no consequence to not managing the risk.
+
+Oliver Ilott: I agree that it is an important question.
+
+Emily Darlington: Will we get an answer by the G20?
+
+Oliver Ilott: The thing that we are describing here is a question about domestic liability, if I am understanding correctly.
+
+Emily Darlington: It is about product liability or individual liability.
+
+Oliver Ilott: The conversation that the Prime Minister started on Monday, with the principles as set out, is focused quite specifically on how we make sure that AI is being developed safely. Over the next few weeks, the AI Security Institute will publish its best practice, which underpins the guardrails that the Prime Minister has set out.
+
+The Prime Minister has spoken about trying to get international consensus around some of those best practices. It is an open question whether that should involve countries also talking about how they will attribute liability. I do not know enough about how different countries—
+
+Emily Darlington: Let us call them consequences rather than liabilities. I have a quick question for Nate. We had a fantastic presentation from AISI the other day looking at some of the research that you do. The big missing element was who is exactly responsible for making sure that AI follows UK law. My understanding is that that is not AISI’s responsibility. Where should that responsibility lie?
+
+Nate Burnikell: That would be a policy question. We only focus on research at the model level, I am afraid. That would be a policy question.
+
+Emily Darlington: How do we mitigate risks if we do not have a regulator that is ensuring that AI models follow UK law?
+
+Oliver Ilott: The Prime Minister was asked the question, as you know, on Monday about whether AISI should become the regulator. The Prime Minister’s response to that was to say, “We have to consider all of the options”. In the past, Ministers have spoken about the prospect of domestic legislation and said that all options remain on the table.
+
+When we think about how to ensure our resilience in the face of AI, it is not just a question of what UK legislation is. It is also a question of what institutions we are building. At the Budget, the Chancellor announced a further £500 million investment into building exactly the sorts of institutions that are there to enhance our cyber-security, ensure that we are on top of the economic risks and make sure AISI is appropriately funded.
+
+Emily Darlington: I completely hear what you are saying. This is not me being critical. This is me trying to make sure that we are getting to the final answers. We can mitigate all we want, but the reality is that what the Prime Minister set out is influencing AI models, is it not? We need to continue to check. AISI looks at the model. It does not look at the model against aspects of our domestic legal system, around data protection or terrorism offences, which is quite important, which is what the PM is talking about, is it not?
+
+Oliver Ilott: On data protection, we already have an existing regulatory framework. Who is looking at whether data protection is being infringed as part of this? It will be the ICO as part of their responsibility for ensuring that, for example, our GDPR regime is implemented.
+
+Chair: To clarify what you are saying, Oliver, you are saying that at a domestic level it is up to individual institutions, such as the MHRA or the Department for Transport, et cetera, to monitor or assess the deployment of AI on an instance-by-instance basis, and No. 10 is looking at the international and global approach. Is that what you are saying?
+
+Oliver Ilott: All sector regulators and relevant organisations are thinking about AI’s deployment in that sector. Yes, completely. The Government and Ministers have spoken about whether they should bring forward domestic legislation. That option is on the table. The Prime Minister’s focus in setting out his guardrails is then to talk about the need for international leadership.
+
+Chair: I think you are agreeing with me, but you just want to say it in different language. We will come back to some of the issues that taking an instance-by-instance approach can lead to. Professor Neff has been very keen to come in. Please come in briefly, and then I will go to George.
+
+Professor Neff: I wanted to add a couple of points to this robust conversation. First, the 2023 AI White Paper set out the UK’s approach to be proportionate and in existing regulators when it comes to AI. We were looking at, under that framework, regulating AI within our existing regulatory framework. There was not going to be a new regulator for AI, whatever that means.
+
+We are outlining in this conversation risks that are not necessarily at consumer use and so-called consumer deployment of AI but are happening further up the stack. These risks are happening with models before they are deployed for public use. AISI has a world-leading capability in the pre-deployment testing and evaluation of models. One of the things that we are hearing in this conversation is that there is room to do more.
+
+If I may, I will very briefly give you three kinds of examples. The Center for Countering Digital Harm has tested commercially available chatbots to see how they give self-harming information to young people. Those results are chilling.
+
+Work in my own lab has tested how commercially available AI gives medical information to young people looking for sexual health information. There is misinformation and wrong information. Again, there were chilling results.
+
+Thirdly, you could look at something along the lines of what we have seen published just 12 hours ago from colleagues at the University of Chicago. When multiple models are in conversation with one another, if you run those through tests over thousands of times, the answers start to collapse to a very mundane mean.
+
+We are not necessarily evaluating what will happen in one particular model before it comes into regular use. We are looking at what might happen when there are hundreds or thousands of agentic systems interacting with one another. What are the harms of that interaction? That is where we focus our research.
+
+Chair: Thank you very much, Professor Neff. I was at the Liaison Committee. In response to my question as to whether it was a good message to send to the British people that we are waiting on global approval to legislate for harms that are happening now, the Prime Minister said that we should not wait for global approval to legislate for harms. He stepped short of committing to legislation, but he said we should not wait. I will be encouraging the Liaison Committee to write to the Prime Minister for clarification on what he meant by not waiting.
+
+It is clear from what Professor Neff and others have said, and indeed the examples that Committee members have given, that there are harms that are here and now and that the existing regulators do not seem able to address them with existing legislation. I know that George has a particular example that he wants to share with us.
+
+George Freeman: I wanted to ask about a particular threat or risk, biosecurity. We tend to talk a lot about the implicit risks of AI developing a Frankenstein or out-of-control AI. I am focusing on the deployment of AI as a tool by bad actors or other threats. We have seen SARS, Ebola, Zika and covid. We have seen an increase in the rate of pathogen release because of globalisation and the rest.
+
+The Lancet Commission recently—this is not science fiction, as you will all know—recently published a very important report on 21st century threats. It took four years and 35 experts. It said that there were two things they thought posed a risk of extinction to the human race and had a likelihood of catastrophic impact. One was nuclear war and nuclear winter; the other was the malicious use of AI to create bioweapons.
+
+In the last two years, Google DeepMind has published brilliantly the entire human proteome, every human protein. Claude has cracked a 250-year-old mathematical problem. Epoch AI has published, in February of this year, 1,200 open-source biological AI models. Richard Hatchett, the American leader on biosecurity, was in London this week warning that, effectively, anybody can now design and synthesise a new virus.
+
+There are two big questions that flow. The first is to the two professors. Have we reached the limits of open source? We have all been generally quite keen on open source and publishing everything. Do we need to be thinking about making sure that we are not making available data that, in the wrong hands, could be seriously dangerous to us?
+
+Secondly, to our two policy friends in the Cabinet Office, I want to ask about the policing of this. In nuclear, we have Hans Blix. We have treaties and we have people going around the world making sure that bad actors are not developing nuclear weapons. It seems to me that the G20 is a moment where we should be insisting on some mutual agreement about AI for biological and other uses and policing it.
+
+I will start with the two professors. Have we reached the limits of open source?
+
+Professor McEwen: Thanks very much for the question. Certainly, the barriers to biosecurity threats have been lowered. This is not something that we specifically work on at the Alan Turing Institute. Nevertheless, specialist skills and equipment are still typically needed to deploy those biological threats. The fear is also that, as we were hearing about with the earlier systems, AI could make those more accessible as well by manipulating the humans in control of them. It is a real and serious threat. It is not something that we specifically work on at the Turing. We work more on pandemic modelling and trying to understand implications of health threats like this rather than on the biosecurity side itself.
+
+In terms of open source, you raise a very good question. There has probably been a reduction in open source recently, but it has more come from the AI labs themselves on AI developments. With all open source, it is really a matter of the sensitivities of the particular technologies. There are many things that should be shared open source and that can be built on and leveraged. Of course, for nationally sensitive things, some consideration needs to be given to that.
+
+Professor Neff: We need to remember that open source does not necessarily equal bad. There has been a big move to open source being equated with more risk and less security. Somehow the closed models are being marketed as being safer. We have to be very careful not to jump into that false reasoning.
+
+However, let us remember that open-weight models allow us to have a robust defence to many other kinds of threats. Concretely, when the company Hugging Face found itself under attack by agents that OpenAI released, it turned to open-weight AI models to help shore up its defences.
+
+We need to remember that many of the other kinds of harms that we face from AI, such as the questions around scale, resource-intensity, environmental impacts and digital sovereignty, have at least partly an answer in open-weight models. I do not want to advocate for one or the other, but we need to make sure that we are working on these questions of biosecurity.
+
+George Freeman: Open source can be our friend as well. That brings us to the question to Oliver and Nate, the officials in the heart of government. If the Turing Institute is not looking at biosecurity, one pathogen released by a bad actor could have massive consequences for humans, plants, animals or food. What do we need to be doing?
+
+Nuclear proliferation is a good example, but it takes a lot longer to build a nuclear weapon than it does a chemical weapon. That is why I set the scene. Bad actors could release a virus now. What should we be doing in government not just to make sure that Britain has a strategy that we are proud of but to actually keep our citizens safe? The G20 might be a moment for that.
+
+Oliver Ilott: I will say four things. The first element of this is to have the international conversation. In 2023, the previous Government hosted the Bletchley summit. One of the topics that was on the table for discussion there was AI and biosecurity. That was certainly reprised at the Seoul summit six months later, which the UK co-hosted with the Republic of Korea. Clearly, this is a really important issue. The UK has been world-leading in that conversation.
+
+Secondly, we need to understand the capabilities of the models and the interactions between models and the tools that they might access. Of course, that is where the AI Security Institute comes in. I will let Nate speak to that. However, this is one of the areas where we have to be careful about publicising potentially dangerous capabilities. There is a line that we have to be careful with there.
+
+Thirdly, we need to think about how we improve our resilience and make this harder to do. This is work that the Home Office would be leading, thinking about how you “harden the world”—that is the phrase—and make it harder to access the material, not just the knowledge, in order to manage the overall level of risk.
+
+The fourth thing is to look at whether we need to develop novel bits of state infrastructure to be able to address this risk. As you will know, the Chancellor has announced the AI Biosecurity Lab. It is a new organisation. £100 million of government funding has been matched by £200 million of compute from the AI companies. That is a new research organisation.
+
+While that is still coming together and coming together rapidly, we hope that will give us the ability to do cutting-edge AI-enabled science to detect these sorts of events, were they to happen, and to develop responses to them. As Gina was saying, part of the answer to the risks that arise from science is having the science in your hands.
+
+Nate Burnikell: I do not have a huge amount to add to that, except to say, as Ollie says, AISI does have quite a large effort on AI biological and chemical capabilities.
+
+George Freeman: Can you just unpack that a bit? If the Turing is not looking at this, we are all dependent on you, really.
+
+Nate Burnikell: Yes. To say one thing up front, a great deal of this research is classified. Whenever I come to forums like this, I seem like I am being very obfuscative. By nature, we cannot talk about this work very publicly.
+
+To talk about it in broad brushstrokes, we effectively look at whether AI can be used to help biological or chemical threats or threat actors. We specifically look at two things: could it help a novice with no experience in biology do things that they previously could not? That is one set of threats. The other is whether it could help an expert do novel science that is currently not possible, so new types of threats that are not currently available from science.
+
+George Freeman: That is understood. The reason I quoted Richard Hatchett is he came to London to warn quite specifically that, because of this combination of events, it is now possible—not for anyone in this Committee, probably—for anyone in a dark lab who wants to cause trouble. We know that threat is present.
+
+Can I put in a plea? The biosecurity institute is excellent, but I have raised it at three G7s. The UK has led on this. The G20 is a moment where we could sign an AI biological non-proliferation treaty. It is in pretty much every state’s interests; I might take Russia off the list. We could set some guardrails and make the UK the headquarters of safe biosecurity AI. While we are thinking about AI itself and deployment by bad actors in other areas, biology is an area that often gets left behind. It is a real threat.
+
+Steve Yemm: Some of the comments that have been made on deployment have been really helpful. I wonder how far evaluations that are carried out prior to deployment can really reliably predict how systems will behave when they are actually in real production use and in the real world, so to speak. Distinct to that, what are the things that we can only learn through monitoring systems when they are in production use?
+
+Professor McEwen: That is a very pertinent question. There are areas of AI assurance that we have been talking about. At the end of the day, they have to empower humans to be able to change outcomes or make decisions. These assurance cases usually have claims, but then they need to be evidenced, where humans can dig into that evidence, challenge it and enforce alternatives if that is what they see fit.
+
+Also, as you rightly say—we had some conversation in the earlier panel discussion as well—we cannot just do this in isolation, when systems are not in use or are not in the real world. We had the example of the MOT‑type test, where you validate your car in the garage but then you take it off and drive it down the road. We need more and more work on what is being called continual assurance. Just as AI systems are starting to evolve, the environment that they are deployed in is clearly evolving. The assurance also needs to be continually updating and evolving at the same time.
+
+We are doing work on this at the Alan Turing Institute. There was a techUK report out earlier this week, highlighting work that we have been doing on AI assurance for critical national infrastructure. These are really safety-critical uses where you need to be regularly monitoring, updating the system and building those live assurance cases that inform humans. They allow themselves to then go and look into the details, and actually change or enforce alternative outcomes.
+
+Professor Neff: I would add that it is not just safety-critical systems; it is every single system. To reference our earlier conversation about how we know that AI models are following UK law, right now we do not, unless we have that kind of evaluation happening at each regulator. They are cash-strapped and resource-poor. Making sure that we have a robust assurance system that has real legal teeth is something we can do to help these systems make sure that, when people and companies use them, they have assurance that they are not breaking the law.
+
+For example, an AI system making hiring decisions should ensure that the companies using those systems and the people whose lives are affected by them are actually still following what the law is in this country, not necessarily in the country where the application or the model was developed. We have a lot of work to do to build that; it is one of the things to take out of this conversation. It is a link between making sure that AI is responsible, safe and secure. In the UK we have an opportunity to develop a robust ecosystem of companies that provide the assurance, for the commercial use of AI, that it is safe, responsible and assured.
+
+Tom Collins: We have talked a bit about how we set and enforce expectations around the responsibility, safety and security of AI. I wonder if you could just help us understand the current technology for safeguards around AI systems. Do different types of AI systems have different types of safeguards in place? For example, are the safeguards engineered around the chatbot different from the ones for another type of agentic system that is working on our behalf? How do those look? How do they work? Where are we now?
+
+Nate Burnikell: In broad brushstrokes, they are very similar. The challenge is scale as you get to very agentic systems. AI is obviously a very umbrella term. I will talk specifically about large language models, ChatGPT, et cetera. The typical safeguards you would expect around a chatbot are things such as monitoring inputs and outputs. If a dangerous input goes in, the system should flag it. It should stop the model from refusing. If a dangerous output comes out, the system should flag it. It should stop the dangerous output from coming out. You would then expect similar things such as user monitoring and account banning.
+
+For these systems in particular, monitoring what is going back and forth has become increasingly sophisticated, because the ways to get around them are becoming increasingly sophisticated. Broadly, the objectives scale to agents. You want to know, “Are they doing dangerous things? Are they helping people do dangerous things? Can you stop them doing that?” As you move from chatbots to agents, the challenge is one of scale. It is relatively straightforward to have something screening each input‑output. As you are getting to an agent, what they are doing is generating huge amounts of data and text, especially if you have multiple agents running concurrently. We are increasingly seeing thousands of agents running together. That generates a huge amount of data, and it is very difficult to oversee that. You hit this problem of scale.
+
+The honest answer is that these techniques are still being developed. I spoke earlier about using monitor models to oversee this. What we are increasingly seeing in the developers of these large agentic systems is an increasing triage of what goes for an increasingly sophisticated level of review. You will tend to have a very high scrape across a bunch of data. That will triage down, and you will get much more sophisticated, but then the number of those flags that come to humans ends up being a very small number of flags indeed. That is the current deployment, but the challenge is broadly similar; it is just scale.
+
+Professor Neff: I will very briefly add that the case that was filed in the state of California by the Attorney General Rob Bonta against OpenAI in regard to the Hugging Face incident outlined very clear missed signals at the company, and is trying to hold the company accountable for deceptive and false practices. It is claiming the company was operating deceptive, harmful and false business practices. It is using existing business regulation, and the duties of care that businesses have for their products and their customers, to hold the company to account for missing the information of what was happening with the agentic systems.
+
+Professor McEwen: I completely agree with the comments that have been made that we need to ensure these guardrails are placed around models, and we need to do the maximum that we possibly can there. I would also add two other approaches we should also be considering in addition to that.
+
+The first is ensuring that things are safe by design to the extent that we can, not just adding these guardrails and constraints around them after they are developed. Obviously we must do that, but we should also make best efforts to ensure they are safe by design as well. Of course, there is the architecture, but a lot of the design is the data that goes into these models.
+
+There is work from AISI, in collaboration with the Turing Institute and Anthropic, showing that it actually takes a relatively small amount of data to poison models. You can try to remove this or add guardrails, but they do become brittle in many cases, and they can easily be removed by bad actors, as we see. Work from UCL, Oxford, AISI and others shows that, as soon as data gets into the model, it is very hard to remove it effectively. You need to go back to that data ingestion side, and you need to have very strong constraints and controls over that to avoid poisoning data going in in the first place.
+
+Just to make one more point, bringing this back to the Hugging Face incident, as has been mentioned a couple of times already, we also need to bring AI to bear in making AI more safe. We heard with the Hugging Face incident how they resorted to open-weight models. That was actually because they were not able to use the frontier models because of the guardrails around those models. They were not even able to use them for defensive purposes, so they then turned to open-weight models, but Chinese open-weight models. In a crisis, you might want to have second thoughts about moving to those particular models for cyber-security issues. We also need to think about how we develop sovereign capabilities in those really critical areas of national importance, so we do not need to ask someone for permission to use AI for defensive and safety issues.
+
+Chair: We have very little time left. I want to focus on those guardrails, how they can be implemented and what legislation may or may not be necessary. When you talk about “we”, Professor McEwen, who is the “we” here?
+
+Samantha Niblett: I feel like we have been skirting around this anyway, but, in summary—and this is a big old question—what potential developments in AI systems do you foresee over the next few years? Years feels like a very scary measure of time for AI, but what do you foresee over the next few years, and how might these affect the risks and challenges that AI poses? I will come to Professor Gina Neff. For full disclosure, I am a big fan. When I saw that she was on the panel today, I was delighted, because she normally talks a lot of sense.
+
+Professor Neff: Thank you, Samantha; that is very kind. I was just part of the international scientific committee on the AI100 report that was published out of Stanford. The top line of that report refers to the scaling era that we are in now, where we are talking about ever larger systems; if you put more data and compute into a large language model, you will see improvement in performance. That era may be coming to a close. It is a question of scientific debate for the experts in the architecture of large language models; I am not one of them. It is a question of academic scientific debate as to whether we will continue to see the pace of development scale as rapidly using this approach to AI.
+
+That leads to questions about recursive self-improvement and about some of the questions that we are having today. The people who are on that side of the debate include Fei-Fei Li, who led with ImageNet and is really doubling down on different kinds of development of AI, and Yann LeCun, who recently left as the head of Meta’s AI development. He too is in this more world-model approach: that we are not getting to some kind of super intelligence using this approach. Many, even on this panel, may disagree with this assessment, but the scientific committee basically said it is one thing to look out for in the next five years. It will change, but we may not be changing on the same vector as we are.
+
+Another thing brought up in this panel earlier this morning was about quantum.
+
+Chair: Sorry, we are out of time. We have Prime Minister’s questions, and the Prime Minister may well be focusing on AI in that, so it is important to get to that.
+
+I am going to close with one brief question to each of you. The Prime Minister announced four guardrails or principles. I am going to put one of them to each of you. You can tell me how you would implement it and whether legislation is required or desirable. I will start with Nate Burnikell. The first is “Control at every level: AI does what we want. We can tell what is going wrong and intervene”. How would you implement that?
+
+Nate Burnikell: The fundamental thing here is that, through our best practices work, we are asking developers to effectively set out how they plan to do this, to make evidence-based statements of risk and risk management, and then have those statements able to be verified. Those statements will include, “We believe we can control the model. Here is our evidence for that. People should come in and challenge our evidence”. Across all layers of development, we think that is the way forward to ensure we get there.
+
+Chair: That requires transparency.
+
+Nate Burnikell: It is transparency of risk management practices.
+
+Chair: Does it require legislation?
+
+Nate Burnikell: That is a policy question. I would settle for having those practices agreed, because there is no consensus at the moment for how to do them. We focus on that.
+
+Chair: Professor Gina Neff, the next one is “Transparency: Government and the public are informed about the risks. Developers must be transparent about what they know and rapidly report incidents”. How would you implement that? Does that require legislation?
+
+Professor Neff: Transparency needs legal teeth. We absolutely need better transparency over data, what is going on inside the AI models and what is going on inside the companies. That needs legislation.
+
+Chair: That is fantastic. Professor McEwen, the next one is “Independent verification”—notably it is independent, not necessarily public—“Independent experts are able to check whether developers are managing the risks effectively”. How would you implement that? Does that require legislation?
+
+Professor McEwen: Some of this is starting to already. We see experts inside Anthropic doing this, but we need to go further than just verifying the companies and what they are doing. Obviously that needs to be done as well, but it is also verifying the architectures and the models themselves, and how we can do that in a transparent manner.
+
+Chair: Anthropic chooses the experts that are inside it. Should they be publicly chosen? Does it require legislation?
+
+Professor McEwen: That is probably a policy question. They should not be marking their own homework.
+
+Chair: Oliver, you are in a policy office. The final one is “AI for good”. It says that, “The public must have confidence AI is a force for good, not harm. Developers should be building instruments of science and medicine, not putting powerful tools into the hands of bad actors”. How would you implement that? Does that require legislation?
+
+Oliver Ilott: This is broad. The public must have confidence that AI is a force for good. That involves us making sure that we are building UK companies here, and that people can see the benefits of deployment. It involves everything we have spoken about, such as AISI and resilience.
+
+Chair: Okay, so that is a cultural thing. You are talking about setting technical standards. There are not going to be technology standards for AI for good.
+
+Oliver Ilott: For example, the technology standards that Nate described on risk management are absolutely contributing to people having the confidence that the models are being developed safely.
+
+Chair: Does it require legislation, or is this about businesses following their own desires?
+
+Oliver Ilott: Ministers have said that they are considering legislation. All options are on the table. As Nate has said, the thing that flows from the Prime Minister’s intervention on Monday is that the next step is to publish these technical documents and try to establish consensus around them.
+
+Chair: The Prime Minister said he would not wait to act, and there are harms at the moment. Does that imply legislation? You are quoting what Ministers have said previously, but not what the Prime Minister said on Monday when he said he would not wait to act.
+
+Oliver Ilott: I am intending to be consistent with both what the Prime Minister has said and what Ministers have previously said, which is not waiting to act and all options are on the table. That is as far as I can go.
+
+Chair: So AI for good does not necessarily require legislation. Is that what you are saying?
+
+Emily Darlington: He is saying it does not not conflict. He is a better politician than the rest of us.
+
+Oliver Ilott: I cannot pre-empt decisions that Ministers want to make.
+
+Chair: We have already overrun by more than 25 minutes, but there is much more we could have discussed. As a Committee we are looking at how we take this inquiry and understanding of the science and risks of AI further. If you have suggestions or proposals, please write in. This has been a very engaging and fascinating discussion. I really want to thank you for spending your time with us this morning and for sharing your expertise.

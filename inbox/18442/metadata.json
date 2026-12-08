@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18442,
+  "activity_id": 39847,
+  "document_id": 316991,
+  "meeting_date": "2026-12-03",
+  "meeting_date_display": "3 December 2026",
+  "publication_date": "2026-12-07T16:27:24",
+  "title": "Core Tasks of Select Committees",
+  "committee": "Liaison Sub-Committee on Core Tasks of Select Committees",
+  "committees": [
+    {
+      "id": 841,
+      "name": "Liaison Sub-Committee on Core Tasks of Select Committees",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9949,
+      "title": "Core Tasks of Select Committees",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "CEO",
+      "organisation": "Institute for Government"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Senior Fellow",
+      "organisation": "Institute for Government"
+    }
+  ],
+  "speaker_candidates": [
+    "II",
+    "III",
+    "Chair",
+    "Professor Mulgan",
+    "Lisa James",
+    "Sir Bernard Jenkin",
+    "Ruth Cadbury",
+    "Ruth Jones",
+    "Dame Meg Hillier",
+    "Dr White",
+    "I think that Committees now function as three things",
+    "Sam Freedman",
+    "Fiona Cannon",
+    "Sir Peter Riddell",
+    "Sir David Clementi",
+    "The other problem is something that Dame Meg referred to"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18442/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18442",
+  "source_sha256": "7d8849e29a05b8c2031dbc589bdf85e8ef7071db194ecde563e1f60653be9b81",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

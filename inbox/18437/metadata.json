@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18437,
+  "activity_id": 39826,
+  "document_id": 316909,
+  "meeting_date": "2026-12-02",
+  "meeting_date_display": "2 December 2026",
+  "publication_date": "2026-12-07T10:44:30",
+  "title": "The UK’s constitutional safeguards",
+  "committee": "Constitution Committee",
+  "committees": [
+    {
+      "id": 172,
+      "name": "Constitution Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9861,
+      "title": "The UK’s constitutional safeguards",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Dame Antonia Romeo DCB",
+      "role": "Head of the Civil Service and Cabinet Secretary",
+      "organisation": "Cabinet Office"
+    },
+    {
+      "name": "Rt Hon Hamish Falconer MP",
+      "role": "Minister of State (Minister for Intergovernmental Relations and European Relations)",
+      "organisation": "Cabinet Office"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "Dame Antonia Romeo",
+    "Lord Bichard",
+    "Baroness Hamwee",
+    "Lord Griffiths of Burry Port",
+    "Lord Waldegrave of North Hill",
+    "Lord Burnett of Maldon",
+    "Lord Jones of Penybont",
+    "Lord Murphy of Torfaen",
+    "Baroness Laing of Elderslie",
+    "Hamish Falconer",
+    "Lord Cryer"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18437/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18437",
+  "source_sha256": "b0c336ff1429186b43ae1aa6f69ee993783d1a929e1d60cf3065826921fdd288",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

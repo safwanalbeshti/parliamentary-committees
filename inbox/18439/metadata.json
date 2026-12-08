@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18439,
+  "activity_id": 39810,
+  "document_id": 316954,
+  "meeting_date": "2026-12-02",
+  "meeting_date_display": "2 December 2026",
+  "publication_date": "2026-12-07T12:16:59",
+  "title": "The science and risks of AI",
+  "committee": "Science and Technology Committee (Commons)",
+  "committees": [
+    {
+      "id": 135,
+      "name": "Science and Technology Committee (Commons)",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10156,
+      "title": "The science and risks of AI",
+      "type": "Non-inquiry session"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Professor Jason McEwen",
+      "role": "Chief Scientific Officer",
+      "organisation": "Alan Turing Institute"
+    },
+    {
+      "name": "Oliver Ilott",
+      "role": "Director General for Artificial Intelligence",
+      "organisation": "Cabinet Office, and head of the Prime Minister’s AI Taskforce"
+    },
+    {
+      "name": "Nate Burnikell",
+      "role": "Director of Research",
+      "organisation": "AI Security Institute"
+    },
+    {
+      "name": "Professor Gina Neff",
+      "role": "Professor of Responsible AI",
+      "organisation": "Queen Mary University of London"
+    }
+  ],
+  "speaker_candidates": [
+    "II",
+    "Chair",
+    "Professor Jennings",
+    "Dylan Baker",
+    "Markus Anderljung",
+    "Dr Edgerton Avin",
+    "Kit Malthouse",
+    "Martin Wrigley",
+    "Samantha Niblett",
+    "Tom Collins",
+    "Daniel Zeichner",
+    "Steve Yemm",
+    "Maya Ellis",
+    "Emily Darlington",
+    "Professor Neff",
+    "Nate Burnikell",
+    "Professor McEwen",
+    "Oliver Ilott",
+    "George Freeman"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18439/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18439",
+  "source_sha256": "3570b18ec63179a63796953d022f57fea85726d4c5018652acc9f6289b3a20af",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}
