@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parliament_oral_evidence_id": 18427,
   "activity_id": 39647,
-  "document_id": 316816,
+  "document_id": 317060,
   "meeting_date": "2026-12-01",
   "meeting_date_display": "1 December 2026",
   "publication_date": "2026-12-04T11:25:39",
@@ -45,10 +45,10 @@
     "Lord Prentis of Leeds",
     "Lord Young of Cookham"
   ],
-  "transcript_status": "uncorrected",
+  "transcript_status": "corrected",
   "source_url": "https://committees.parliament.uk/oralevidence/18427/html/",
   "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18427",
-  "source_sha256": "c84988fc56966bfc0e1f07a097a406911dd5576002a14a93862b7137ffaa357f",
+  "source_sha256": "036221e6597157bdaf0a25b143927c6228f7a2a75c7a8e75019e01309fd862a1",
   "licence": "Open Parliament Licence v3.0",
   "packet_status": "source-updated",
   "source_document_format": "Html"

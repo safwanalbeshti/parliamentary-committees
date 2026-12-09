@@ -122,11 +122,11 @@ The JSON is checked automatically.
 ## Official metadata
 
 * Parliament oral-evidence ID: 18427
-* Required source hash: `c84988fc56966bfc0e1f07a097a406911dd5576002a14a93862b7137ffaa357f`
+* Required source hash: `036221e6597157bdaf0a25b143927c6228f7a2a75c7a8e75019e01309fd862a1`
 * Committee: Economic Affairs Committee
 * Subject: Tax reform
 * Meeting date: 1 December 2026
-* Transcript status: uncorrected
+* Transcript status: corrected
 * Source: https://committees.parliament.uk/oralevidence/18427/html/
 
 ## Witness metadata
@@ -160,7 +160,7 @@ Return exactly this structure:
 {
   "schema_version": 1,
   "source_id": 18427,
-  "source_sha256": "c84988fc56966bfc0e1f07a097a406911dd5576002a14a93862b7137ffaa357f",
+  "source_sha256": "036221e6597157bdaf0a25b143927c6228f7a2a75c7a8e75019e01309fd862a1",
   "title": "A concise, engaging title",
   "label": "1 December 2026 · A short picker label",
   "summary": "One paragraph explaining what the hearing covered and its main conclusion.",

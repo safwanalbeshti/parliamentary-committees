@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18444,
+  "activity_id": 39902,
+  "document_id": 317027,
+  "meeting_date": "2026-12-01",
+  "meeting_date_display": "1 December 2026",
+  "publication_date": "2026-12-08T10:21:04",
+  "title": "UK-US pharmaceuticals arrangement",
+  "committee": "International Agreements Committee",
+  "committees": [
+    {
+      "id": 448,
+      "name": "International Agreements Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10165,
+      "title": "UK-US pharmaceuticals arrangement",
+      "type": "Non-inquiry session"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Mr James Frith",
+      "role": "Minister for Health Innovation",
+      "organisation": "Department for Health and Social Care"
+    },
+    {
+      "name": "Fiona Bride",
+      "role": "Interim Director-General for Commercial & Growth",
+      "organisation": "Department for Health and Social Care"
+    },
+    {
+      "name": "Graham Floater",
+      "role": "US Director",
+      "organisation": "Department for Business, Innovation, Science and Trade"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "Lord Stevenson of Balmacara",
+    "James Frith",
+    "Lord Anderson of Swansea",
+    "Fiona Bride",
+    "Graham Floater",
+    "Lord Hannay of Chiswick",
+    "Baroness Lawlor",
+    "Baroness Bi",
+    "Baroness Verma",
+    "Baroness Anelay of St Johns",
+    "Baroness Bonham Carter of Yarnbury",
+    "Baroness Bonham-Carter of Yarnbury",
+    "Lord Boateng",
+    "Lord McDonald of Salford",
+    "James Firth"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18444/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18444",
+  "source_sha256": "b8695d9606ec915bd9b4490103c95a7cb06c0c8b243cae2e1906d3c9b971aa5b",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

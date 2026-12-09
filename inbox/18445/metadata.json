@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18445,
+  "activity_id": 39010,
+  "document_id": 317042,
+  "meeting_date": "2026-12-02",
+  "meeting_date_display": "2 December 2026",
+  "publication_date": "2026-12-08T11:07:02",
+  "title": "The work of the Secretary of State for Wales",
+  "committee": "Welsh Affairs Committee",
+  "committees": [
+    {
+      "id": 162,
+      "name": "Welsh Affairs Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 8769,
+      "title": "The work of the Secretary of State for Wales",
+      "type": "Regular evidence sessions"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "The Rt Hon Stephen Kinnock MP",
+      "role": "Secretary of State for Wales",
+      "organisation": "Wales Office"
+    },
+    {
+      "name": "Anna McMorrin MP",
+      "role": "Parliamentary Under-Secretary of State",
+      "organisation": "Wales Office"
+    },
+    {
+      "name": "Ciarán Hayes",
+      "role": "Director",
+      "organisation": "Wales Office"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "David Chadwick",
+    "Ann Davies",
+    "Llinos Medi",
+    "Andrew Ranger",
+    "Stephen Kinnock",
+    "Ciarán Hayes",
+    "Gerald Jones",
+    "Ben Lake",
+    "Anna McMorrin",
+    "Henry Tufnell"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18445/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18445",
+  "source_sha256": "43fab23d0e5b23abee19308cf4c8a84006d85d432a9ee2bbff30f0ded07c8895",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

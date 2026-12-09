@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18447,
+  "activity_id": 39882,
+  "document_id": 317141,
+  "meeting_date": "2026-12-02",
+  "meeting_date_display": "2 December 2026",
+  "publication_date": "2026-12-08T14:56:17",
+  "title": "Multilateralism",
+  "committee": "International Relations and Defence Committee",
+  "committees": [
+    {
+      "id": 360,
+      "name": "International Relations and Defence Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9772,
+      "title": "Multilateralism",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Sam Cannicott",
+      "role": "Chief Strategy and Delivery Officer",
+      "organisation": "Alan Turing Institute"
+    },
+    {
+      "name": "Stephanie Ifayemi",
+      "role": "Senior Managing Director of Policy",
+      "organisation": "Partnership on AI"
+    },
+    {
+      "name": "Markus Anderljung",
+      "role": "Principal Researcher",
+      "organisation": "GovAI"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "Sam Cannicott",
+    "Stephanie Ifayemi",
+    "Markus Anderljung",
+    "Lord Lamont of Lerwick",
+    "Lord Darroch of Kew",
+    "The thing that I would be most excited about would be this",
+    "Baroness Crawley",
+    "Baroness Fraser of Craigmaddie",
+    "The other bit is",
+    "Lord Houghton of Richmond",
+    "Another thing to note",
+    "Baroness Blackstone",
+    "Lord Ahmad of Wimbledon",
+    "Lord Grocott",
+    "Lord Bruce of Bennachie",
+    "Lord Alderdice",
+    "Baroness Prashar"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18447/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18447",
+  "source_sha256": "939e7bfcc25df9c70f58f53be5303f1fc6af368a86f4693a0885cbf06cc1c774",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18446,
+  "activity_id": 39875,
+  "document_id": 317101,
+  "meeting_date": "2026-12-07",
+  "meeting_date_display": "7 December 2026",
+  "publication_date": "2026-12-08T14:07:16",
+  "title": "HMRC's tax debt reduction efforts",
+  "committee": "Public Accounts Committee",
+  "committees": [
+    {
+      "id": 127,
+      "name": "Public Accounts Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9907,
+      "title": "HMRC's tax debt reduction efforts",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Permanent Secretary and Chief Executive",
+      "organisation": "HMRC"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Chief Finance Officer and Tax Assurance Commissioner",
+      "organisation": "HMRC"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Director, Debt Management",
+      "organisation": "HMRC"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Director General for Customer Services Group and Chief Customer Officer",
+      "organisation": "HMRC"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Director General, Strategy and Policy",
+      "organisation": "HMRC"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "John-Paul Marks",
+    "Myrtle Lloyd",
+    "Jonathan Athow",
+    "Jamie Miller",
+    "Justin Holliday",
+    "Sarah Green",
+    "Rupert Lowe",
+    "James Murray",
+    "Matt Turmaine",
+    "Mr Betts",
+    "Al Carns"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18446/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18446",
+  "source_sha256": "a8f0c211b46c5fb6f1816e4d95f26c056da26e67fac6b657a4185b49510462c9",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}
