@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18499,
+  "activity_id": 40050,
+  "document_id": 318098,
+  "meeting_date": "2026-12-15",
+  "meeting_date_display": "15 December 2026",
+  "publication_date": "2026-12-16T10:05:34",
+  "title": "Work of the Foreign, Commonwealth and Development Office",
+  "committee": "Foreign Affairs Committee",
+  "committees": [
+    {
+      "id": 78,
+      "name": "Foreign Affairs Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 8605,
+      "title": "Work of the Foreign, Commonwealth and Development Office",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Lindy Cameron",
+      "role": "Permanent Under-Secretary",
+      "organisation": "Foreign, Commonwealth and Development Office"
+    },
+    {
+      "name": "Nick Dyer",
+      "role": "Second Permanent Under-Secretary",
+      "organisation": "Foreign, Commonwealth and Development Office"
+    },
+    {
+      "name": "Tim Jones",
+      "role": "Finance Director",
+      "organisation": "Foreign, Commonwealth and Development Office"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Lindy Cameron",
+    "Nick Dyer",
+    "Tim Jones",
+    "Edward Morello",
+    "Dan Carden",
+    "Jessica Toale",
+    "Sir John Whittingdale",
+    "Alex Ballinger",
+    "Fleur Anderson"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18499/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18499",
+  "source_sha256": "5747f92dbe061fc3d312330d2f9d933bc412355f446b2914eebd916404e70d6b",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

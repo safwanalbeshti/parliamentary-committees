@@ -1,0 +1,310 @@
+﻿
+
+
+
+
+
+
+Oral evidence - 09 Dec 2026
+
+Financial Services Regulation Committee
+
+Uncorrected oral evidence: Regulatory sandboxes in financial services
+
+Wednesday 9 December 2026
+
+11.05 am
+
+Watch the meeting
+
+Members present: Baroness Noakes (The Chair); Baroness Bowles of Berkhamsted; Lord Davies of Brixton; Baroness Donaghy; Lord Eatwell; Lord Griffiths of Fforestfach; Lord Hollick; Lord Lilley; Lord Smith of Kelvin; Lord Turnbull; Lord Vaux of Harrowden.
+
+Evidence Session No. 12 Heard in Public Questions 135 - 145
+
+Witnesses
+
+Jessica Rusu, Chief Data Information and Intelligence Officer, Financial Conduct Authority; Sheree Howard, Executive Director, Authorisations, Financial Conduct Authority; Colin Payne, Head of Innovation, Financial Conduct Authority.
+
+USE OF THE TRANSCRIPT
+
+This is an uncorrected transcript of evidence taken in public and webcast on www.parliamentlive.tv.
+
+Any public use of, or reference to, the contents should make clear that neither Members nor witnesses have had the opportunity to correct the record. If in doubt as to the propriety of using the transcript, please contact the Clerk of the Committee.
+
+Members and witnesses are asked to send corrections to the Clerk of the Committee within 14 days of receipt.
+
+Examination of witnesses
+
+Jessica Rusu, Sheree Howard and Colin Payne.
+
+The Chair: Welcome to today’s meeting, which is the penultimate oral session as part of the committee’s inquiry into regulatory sandboxes. Thank you to Ms Rusu, Ms Howard and Mr Payne for attending. The session is open to the public. It is broadcast live and subsequently available via the parliamentary website. A verbatim transcript will be taken of the evidence and will also be put on the parliamentary website. I will ask each of you to introduce yourselves for the record and then we will get into the questions.
+
+Jessica Rusu: Good morning. I am the executive director, chief data information and intelligence officer at the FCA, responsible for AI and our innovation services as well. Thank you.
+
+Sheree Howard: Good morning. I am the executive director of authorisations at the FCA.
+
+Colin Payne: Good morning. I am the head of innovation at the FCA and the chairman of the Global Financial Innovation Network—GFIN.
+
+The Chair: Excellent. I will start with a background question. I understand that sandboxes sit within Ms Rusu’s area of responsibility, which includes innovation, as you explained a moment ago. Many of the firms that came to give evidence see the sandbox as part of or an alternative to the authorisation process, and we had mixed views on how well that worked in practice. How would you describe how sandboxes fit into how the FCA does business, and are executive responsibilities clear?
+
+Jessica Rusu: It is very clear that experimentation is very important to the role of financial services operating effectively. As set out in the previous testimony from the Bank of England, that experimentation can take different forms. Indeed, the regulatory sandbox that was launched in 2016 was that sort of test track, where you have the real experimentation of firms pursuing novel services with our existing regulations with real customers under those set boundaries.
+
+The digital sandbox—not to be confused with the securities sandbox—provides a different sort of testing environment, so that firms that are building products and services that are unique and novel can take advantage of a wide range of infrastructure tools that we provide, including more than 300 synthetic datasets—things such as payment transactions data, customer balances and fraud typologies—as well as more than 1,000 APIs that allow them to test, for example, an open banking connection in that testing environment.
+
+We have continued to evolve those services over the last 10 years. Many of you referenced the testimony provided by other witnesses that have participated in some of our innovation services. We continue to feel that that experimentation gives us a real grip on supporting the market, as well as testing new policy approaches, such as crypto policy or tokenisation. That experimentation role is a significant boon for us in the UK.
+
+The Chair: Looking at it from the perspective of firms, at the end of the day they want to be authorised. They are not especially interested in educating regulators, except to the extent that it helps them to get authorised, so their lens is getting authorised and being allowed to operate their business. I just want to be clear as to who takes executive responsibility for that in the experience of firms coming to the FCA.
+
+Sheree Howard: Responsibility for authorisation definitely sits within the authorisations area in my remit. Ms Rusu referenced the fact that firms that wish to live test through the regulatory sandbox, the first one we launched back in 2016, have to have permission, so they have to have an authorisation before they can start. That might be a restricted permission because we have been through the process of restricting them so that they can go into the sandbox and test, but they absolutely have to have been through our area.
+
+One of the things that we committed to in the response to the Prime Minister’s growth letter that arrived back on Christmas Eve in 2024—I had not been in authorisations long and realised that we needed to work much more closely together to help firms—was to assign an authorisations case officer straightaway. What tends to happen is that a firm will come into the innovation services, realise it needs to get authorised, then come into authorisations and so on. If we get it assigned straightaway, we can help it identify perhaps what permissions it needs as part of its business model and therefore help to expedite the process.
+
+I am sure we will come on to it later. One of our recommendations in that letter, which the Government have taken forward, is to look at a provisional licences regime. That is specifically to try to speed up that process for firms to market.
+
+The Chair: I hope we will get on to that later. Lord Hollick.
+
+Lord Hollick: AI is increasingly playing a part in the selection, choice and implementation of financial services. We have certainly seen in the insurance market, for instance, that the complexity of what is covered or what is not covered by a particular policy is often better understood by using AI rather than simply focusing on the price, which is obviously uppermost in a lot of people’s minds until they make a claim.
+
+The second area where I think AI is already beginning to make steps to help people is using agents. To what extent is the help from AI in selecting an insurance policy and possibly moving to acting on that and using an agent to manage your financial affairs appearing in the sandbox? If it is not—because I am not sure that the LLMs have come forward to say, “We are thinking of doing this. Could you please help us?” but maybe I am wrong on that—how does the FCA come to grips with that, to the extent that possibly there are some legal changes that need to be made? There are certainly some regulatory issues that are raised by this new activity.
+
+Jessica Rusu: We have been working on artificial intelligence for quite some time. In 2025 we announced an extension to the existing digital sandbox so that we could create what we call a supercharged environment for testing, which offers compute as well as additional support on artificial intelligence capabilities. That is something that firms have expressed an overwhelming desire to test with us. We have had more than 331 applications into our artificial intelligence testing environment and we continue to see that that is something that larger firms that do not need to participate in our test environment are also exploring.
+
+Therefore, we created a somewhat hybrid innovation supervisory model called live testing, where we go into firms that are in the process of deploying live products and services, such as the one you described. We go into their offices so that we can perform AI live testing around assurance, bias, model drift, risk management, and so on. Then as we move forward into a world of personal agents, we continue to see a real advantage to testing with the market, understanding the payments flows, the liabilities, indeed whether anything needs to change in the existing regulations and how consumers are protected.
+
+Colin Payne: I think it was mentioned just before to the Bank—the philosophy of innovation, so not concentrating on sandboxes as a terminology but more about how we deal with the philosophy. AI is an incredibly good example of how we have dealt with that philosophy. The AI Lab has been flexible. It has provided small firms with the opportunity to engage with us by supporting them with AI compute and it has supplied them with synthetic datasets that they would otherwise not have the capability to find themselves, which brings a very level playing field to the work that we do. We run it as a cohort, so we have cohorts of firms coming together. We open for applications with a clear date and then a clear exit strategy for each of those cohorts—three months each—and we choose themes that are particularly useful to us, as the regulator, and to the market.
+
+You mentioned agentic. The second cohort we ran was agentic AI. I personally have been writing about agents for some years and now they are with us, so we have an obligation to work with industry to clarify what we think of agents operating in our perimeter. I point out that it is not just sandboxes that we operate in the lab. To give you an example, on Monday we convened a round table on the back of the work we have done. We had all the labs with us and we had a variety of firms discussing agentic payments. That work will feed into a sprint, which determines policy. We are running policy sprints now, which are accelerators for us to consider policy issues. This works together as a system for us, so like a philosophy in a way, but it is a very systemic, very disciplined approach to a problem such as agentic AI.
+
+Lord Hollick: On that process, what have you learned in particular about, for example, agentic work that will possibly require a change in legislation and will require you to introduce new regulations so that in fact it can be continued in a way that is acceptable, with the risk being acceptable on both sides of the equation?
+
+Colin Payne: What it is doing is gathering evidence currently. The point about the sandbox work we do and the extended lab work is to gather data. We are very clear that it is evidenced-based activity. The kinds of lessons we are learning are about consumer use, the potential harm and the potential benefit. Of course, firms that are working with us are interested in exploring how far they can use the technology. In a principles-based regulator such as the FCA, getting that clarity is one of the most important parts of the work of the AI Lab because the firms will come to us and simply ask for clarification. That is our expertise: to clarify from the regulatory point of view. We are not looking to develop technology with them, we are not looking to develop their business models, but we are experts at sharing the regulatory boundaries that they are working with. We have to understand that with them and we lean in with them.
+
+Jessica Rusu: Earlier you asked about international, and that is another key point of the work that we do with firms. Not all the firms that are launching products and services into the UK market are familiar with our rules, our legislation and our policies. As well as our expectations for the consumer duty and vulnerable customers, the work that we do with firms, whether they are domestic firms or in fact overseas firms, helps us make sure that the products and services that are launched in the UK comply with our expectations.
+
+Lord Eatwell: I am intrigued by the notion of the cohort, which we have heard about several times, and there are two aspects I would like clarification on. First, how do you choose members of the cohort and how, therefore, do you exclude some? Secondly, what is the relationship between the members of the cohort?
+
+Colin Payne: It is a good question. It depends on the type of cohort we run. I mentioned the one that was agentic. If I use a different example, we did a cohort for stablecoins, based on the regulatory sandbox. It is public eligibility criteria for all our sandboxes. We publish those clearly. Eligibility is the first barrier that you have to get through. That is based around consumer need. It is at the benefit of the consumer, of course, and around the need to use a sandbox and the activity that we can provide. All those are the criteria for entry. Then we rationalise and scale those, so it is quite a mathematical choice. We do not choose by a particular firm, we choose by use case. The use cases which are the most valuable are the ones that are selected to go forward, so it is use case-based choice, rather than a firm-based choice.
+
+Lord Eatwell: Consumer need is your hurdle, rather than the growth and competitiveness objective?
+
+Colin Payne: These are all criteria that we apply. We are concerned about competitiveness. That is why we operate the general sandbox structure. That gives the opportunity for firms to work with us, but in the criteria that we are judging we are looking at consumer benefit and consumer need.
+
+Jessica Rusu: The regulatory sandbox is always open. We moved to an always-open model from 2021, so any firm could apply at any point.
+
+Colin Payne: To give you a bit of colour on that, we have a monthly innovation panel that I chair. We have extended that panel to include authorisation, supervision and other SMEs from around the FCA so that any choice of a use case is across the FCA. It is quite an unusual and complex-to-manage structure but beneficial because we get better communication across the organisation and we get the expertise from supervision and authorisations to make those decisions.
+
+Lord Eatwell: Finally, given your role in the international organisation you chair, Mr Payne, what have we learned in the operation of other sandboxes from mistakes they have made?
+
+Colin Payne: We have been tracking sandboxes since we came on to the scene in 2016. Others have copied us, and you would have heard that from other witnesses. Where we are currently with the work I do on GFIN, we have pivoted from a reporting back perspective to a programmatic perspective. That means we are focused on themes and we want to help the global community of innovators. We have learned that we can work together very effectively to track changes that are coming into the market. We have seen other members of our community move more towards the digital sandbox that we have. They have seen what we have done with AI, which they could only hope to do.
+
+We have tried to start to share our knowledge with them; for example, working with the Monetary Authority of Singapore, and I have just accepted the Central Bank of Ireland as the 100th member of GFIN, which I am delighted about because it is wonderful to work with our colleagues across the water. We see that Europe is changing. It is looking for that kind of experimentation. I think it is a direct response to the changing technology, the speed of change that we are all having to grapple with to answer some very difficult, complex questions. The AI Lab is an example, a blueprint. We were saying about cheering on for the UK. We can be very proud that we have established something early in this field.
+
+Lord Vaux of Harrowden: Let me probe on something you just said. You said that the use cases that are most valuable are chosen to go forward. That sounds to me like you are picking winners.
+
+Colin Payne: We are concerned about the quality of use case. That does not mean picking the winning firms, because I think that was the confusion. If you track it back to AI as a theme, it is a massive subject area. One of the problems we have is identifying those areas of the subject that are really important to the FCA. When we say picking use cases, when we look at agentic personal financial advice, for example, as one theme or insurance as another theme, these are where we look at the use cases that we think are very important at the moment for us to understand. In a way, we would like to pick the winning use cases, yes, because I think it would be beneficial to the market and to the work that the FCA does.
+
+The Chair: What about the people who do not get through? How do you approach the possibility that you are consigning to the scrap heap actually quite good innovations in the market?
+
+Colin Payne: Yes, we did think about that. It is very important to us not to have that impression or approach. What I convinced Jessica to do as part of our work with the FCA AI Lab was to create a new function called the academy, so if there were going to be those who did not get successfully chosen for a cohort, we could offer them something as a support structure. We designed an agentic academy, which has been very successful. It is a way of having a conversation.
+
+Jessica Rusu: The demand was so high.
+
+Colin Payne: The demand was incredibly high. When you have 200 applicants for a cohort, of course you cannot let 200 in, but after we have chosen the top use cases, we then work with them in the academy. They get the same kind of mentorship, the same kind of relationship with us, which can be very beneficial to them. They have a 10-week planned engagement with us. I think someone else used the word “engagement”. It is one of my favourite words in innovation because I think having the FCA engage with the industry in this way on multiple levels, whether it is cohort or whether it is academy, is very important.
+
+The final thing to say is we publish the outcomes and we have showcases of all our cohorts. We came out with a showcase a couple of weeks ago with an open invitation to come to Endeavour Square. We had 340 requests to come and join us at the showcase. That is another way of sharing with the wider community. While it is sometimes disappointing that you may not get into a cohort, there are other opportunities to engage with us and continue the dialogue. It is very important.
+
+Baroness Bowles of Berkhamsted: I want to explore a little where you have already started to get to, which is starting with the question of: who are sandboxes for? Is it to help firms innovate; is it to help regulators learn? I think the answer is obviously both. Moving on from that, where does it fit into the grander scale of things? Partly you have answered that through the academies and getting the learning out to the wider industry. You also mentioned policy sprints earlier. Ultimately, how does this fit in with, or does it replace, the more regular kinds of consultations that we expect? There are lots of moving parts, but at what point—especially from the point of view of a parliamentarian—do I get to see it and comment on it?
+
+Sheree Howard: I just want to assure the committee that this does not replace consultation and public commentary on any of the things we are doing, but it can help us get there more quickly. A very good example is a policy sprint that was done in 2025 for targeted support as part of the Advice Guidance Boundary Review. That helped inform what we discussed with firms, because various firms were involved—12 firms were involved in that process—but it also had the Financial Ombudsman Service as well as us and the Information Commissioner’s Office so that they could look at the entire ecosystem to try to inform. That helped inform the consultation that then went forward, which was obviously open to all to comment on and was very public. We did lots of events around that as well.
+
+From my perspective in authorisation, what normally happens is you identify a gap, you realise you need to have a policy, so you consult with people—you put forward a consultation and everyone comments on the consultation. Then you take it back and you spend time digesting all the consultation comments and you put forward a policy statement. If it is a new regime, we then would open the gateway some time afterwards. Industry and others have been so heavily involved in this process that it enabled us to open our pre-application support service early in this very important area.
+
+We know that consumers are not accessing a device and are holding on to cash; therefore, it is not productive assets to help the economy grow. They are also not getting the return that they otherwise would get if they invested it, so it is a cash-to-invest type journey. We were able to open a pre-application support service and get firms authorised quite early on in the process. It was a whole ecosystem of change and it enabled us to go much faster, but with complete open consultation in the process.
+
+Baroness Bowles of Berkhamsted: You do not think that there is any risk that sandboxes are replacing the policy engagement, as we know it now?
+
+Sheree Howard: No.
+
+Jessica Rusu: If anything, what Sheree is describing—and you would have heard Nick Hills talk quite frequently about us being an agile regulator—is we want to move faster, with pace, and we want to experiment with the market. We want to listen to feedback from firms. As Sarah Breeden described, the call-out for the digital securities sandbox came from the firms and the innovators themselves, where firms are pushing the boundaries of innovation and saying, “We need to move faster, we want change”. The traditional method of consultation—making rules, consulting on them and going through that legislative process—is quite lengthy. In many cases, it can be multiples of years before you get from ideation to completion.
+
+We are trying to move with much more pace and experimentation with the market. That is where we feel that this test-track approach, or this sandbox methodology, is coming into its own in the way in which we can operate. It is why I described that very innovative model of AI live testing with large firms that are testing novel ideas and releasing them where we do not have rules about artificial intelligence but they want assurance from the regulator, they want us in the room as they set their risk management approach. That is an agile way of working together with industry so that their boards and our policymakers can be more comfortable when we launch these novel products into the market.
+
+Baroness Bowles of Berkhamsted: In a sense, it is replacing what might have been some of the early-stage policy consultation type of work or augmenting it.
+
+Colin Payne: I think it is more augmented. I mentioned that I ran a round table with policy on Monday; the two of us ran it together. We use our methods to increase the velocity of feedback, we gather the data and the policy team gather what they need for the next stage. That runs into a sprint, where we can get detail over two days. That data informs their policy work and their consultation work. To give you a very brief example with stablecoin—and Sarah mentioned it from the Bank’s perspective—we agreed to bring stablecoin testing into our sandbox. The reason we did that is to check some of our assumptions. When you are dealing with a brand new technology, of course there are several sets of assumptions that are likely to come from policy. We also get feedback from industry, as Jessica mentioned.
+
+What that allowed us to do was to be very specific about certain areas—redemption dates, for example—and we were able to work through a very specific problem and enable it to go through the consultation process in a much smoother transition, which otherwise might have just received negative feedback from the industry and would have taken another three-month period, but it allowed our crypto regime to launch when we wanted it to. There are real, tangible examples of benefits that we can point to.
+
+Lord Turnbull: Do we need to talk more about the exit from sandboxes? We have had a lot of discussion about how you come in, much less about graduation. Let us suppose someone has an idea—it could be new customers, new technology, new products—and they talk to regulators, probably you, and say, “If you could tweak the regulatory structure, we could take it forward from there”. They do, and after a certain time limit they say, “This has been very promising. We want to take this further”, and they could say, “Can we just stay where we are with this regime with a few waivers?”, or do you say, “Come on now, you have to get back and play with the big boys now”? How do you make sure that there are some rules, that you cannot just languish in a sandbox, but also that people are clear when they enter it what the possibilities are when they leave it?
+
+Jessica Rusu: Yes, we are in fact very clear. For example, firms that come into the regulatory sandbox have very clear limitations around the number of customers they are able to launch to, so that we can have that test track approach. There is the other approach that Sheree mentioned, which is having a provisional licence where you just have a waiver and you say, “Go and do that”, but it could become problematic if you do not have the ability to remove that—the very circumstances in which you would want to say, “For this particular applicant, we want to limit and see how they are doing with a subset of customers before they go off and graduate from the sandbox” or you have that other approach.
+
+Sheree Howard: We have done very few waivers. In fact, I think we have done only one in this particular circumstance of the sandbox, but we give them restrictions on how much they can do and they have a very clear test plan for a very clear period. Sometimes it goes very well, and through clear working between innovation and authorisations we might slightly expand the amount that they can do. We might give them slightly more capability to do a few more transactions than we had said that they could do, but the test plan will still be the test plan and they will still exit.
+
+On provisional licences, coming back to Sarah Breeden’s testimony, she was very clear that when you are road-testing, it does not always work. That was a specific question from the committee. Under all cases, obviously if they are authorised there is a complete regime around them. Under the provisional licences regime, one of the reasons it needs to go through Parliament is there needs to be a very clear way of exiting them if they have to go into a supervisory run-off regime to make sure that consumers are protected.
+
+Lord Turnbull: How do you prevent salami slicing, that people have a limit on the number of customers or there is this limit on the financial size, and then they come along and say, “We want to carry on with this, but can we have bigger limits and take it from there with the same waivers that we have at present?” How do you wean them off that?
+
+Sheree Howard: I think we are very clear. They have a very clear test period and at the end of the test period, the test period ends. My example was where we had set a number of customers that they could deal with and they found greater take-up. While they were within the defined test period that we had set at the beginning in an agreed test plan with them, we allowed them to go slightly further.
+
+Lord Turnbull: If they had negotiated a waiver of some part of the framework, they would have to surrender that at the end of that period?
+
+Sheree Howard: What happens generally is that there is an authorisation with restrictions, as we would call it, so that they are very clear on what they can and cannot do. Then they would have to come to us to remove the restriction in order to do more business. For example, they would come back to the authorisations team, which is why working with innovation helps us accelerate that process.
+
+Lord Turnbull: You are not getting a distortion of competition, where some people are getting bigger and bigger but still having some slightly privileged position?
+
+Sheree Howard: No.
+
+Jessica Rusu: It is important to contextualise that. Something over 80% of the firms that come into the regulatory sandbox have fewer than 10 staff. These are very small entities and they must have permissions to operate in the UK. It is very important that they get road-tested sensibly before they move on to do bigger and better things. That is just some context around where there are different size firms and what we need to do from a risk management perspective.
+
+Sheree Howard: The reason for that is to make sure that we have powers—exactly the same comment that was made by Sarah Breeden earlier. We need powers.
+
+Lord Lilley: I am not clear to what extent it results in you explaining to firms in the sandbox how you interpret existing rules and regulations in the context of new and emerging processes and technologies and to what extent it results in you changing the rules and regulations and developing new ones or repealing old ones. Could you elucidate and perhaps give some examples of the latter?
+
+Jessica Rusu: Yes.
+
+Colin Payne: It is an interesting question. The majority of our work is exploring new technologies, which also have new business models built around them, new products, new services. Often we look at the quality of the novel innovation. That is our first criterion. Are they genuinely new ideas? That is a relatively high bar. To be a genuinely novel idea, to come into our environment, takes quite some doing. We have to look at this in the round.
+
+We understand that most firms are looking for permissions to do specific types of business, and these new technologies allow them to extend that business into new services and new products. We have seen this, for example, with Zilch, which I think has given some evidence. Zilch has come through most of our services, and we have given it advice on pushing it—pushing maybe is not the right word—but guiding it to the right authorisations colleagues to speak to, to understand through the pass service or other authorisations communications what it requires before it goes down the path of spending an enormous amount of money developing a new product.
+
+It is partly to support that thinking and give our expertise from the regulatory perspective. What we are not doing is co-building. We are not bringing them any advice when it comes to the technology. Of course, if it is deploying technology that, for example, will affect the outcomes to consumers, we have the experience to share with it what we have seen elsewhere, especially in a cohort. Someone asked how the cohort communicates together, so I will pull that answer into this question.
+
+The cohort shares an onboarding experience. You might have 20 or 25 firms coming together. We call it a boot camp. The boot camp shares how we will do things, the rules of engagement, the test planning, the limitations that we will put in place. All the firms share that boot camp experience and they all meet each other. A sharing and a community are set up. For us, those alumni and the mentorship that we give to those alumni are important.
+
+On adapting rules, the data that we collect goes to our policy, as I have said. Policy supervision will have access to all the outcomes of our work in innovation. In fact, twice a month we do a newsletter from innovation that goes across the organisation. We are also publishing a yearly annualised insights report to the market, which plays back everything we have done for the whole year. The first one we did earlier this year we published around London Fintech Week, so you can expect the next one for the 2026 year to be in May next year, around that time. It is really about communicating to that cohort. We are not particularly giving advice.
+
+Lord Lilley: Sorry, I think this has lost touch with my question. Are there examples of specific rules that you have changed?
+
+Colin Payne: Well, perhaps on the authorisation.
+
+Jessica Rusu: For example, we do these things because firms have told us that regulators are siloed and they are concerned about the speed of authorisations. They want to see us talking to each other and working with each other. There is any number of complex subjects, whether it is tokenisation or crypto; it could be a unique payment transaction or open banking methodology. All these things that firms want to do to succeed in the UK require some testing, collaboration with us, with authorisations colleagues and with supervision colleagues. For that reason, you have seen us doing quite a lot. You have seen us doing the scale-up service for high-growth firms, introducing pre-application support meetings so that firms can say, “What authorisation do I need? Where do I go? How does this fit with existing regulation?”
+
+As Colin mentioned, where we think that there is an opportunity to get feedback from the market on a particular emerging policy, such as crypto, we are able to convene very rapidly a policy sprint with firms that have a particular expertise on that subject to inform our policy colleagues on how to draft that initial version of policy, so that when we go to consultation we are halfway there. That is why we have this ability to work with the firm, and I think that is working quite effectively for us. That read-across from us into the Bank on the digital security sandbox and PISCES and others shows that that agile policymaking helps us go that little bit faster.
+
+Lord Lilley: That is all terrific stuff, but are you saying that it results in new rules, changed rules or repealed rules?
+
+Colin Payne: Well, to clarify, this is proactive. The work we have done—
+
+Lord Lilley: Is there not an answer to that like yes or no?
+
+Colin Payne: Well, yes, with the rules that are coming. Jessica mentioned crypto, for example. The stablecoin was one example where we looked at the next business day settlement. Previously, it had one version. We changed it to another. There was a change as we went to consultation, so it is ahead of the curve. I have not worked on any retrospective changes. It has all been open finance or proactive, so it is as they come.
+
+Lord Lilley: I do not mind if the answer is that there are no changes and what you are doing is an advanced concierge service and explaining how you interpret the rules. I just wanted to be clear to what extent it is that and to what extent it is helping you develop a new framework of rules.
+
+Sheree Howard: For the avoidance of doubt, we would expect firms to come to us with their view of what permissions they think they need. It might well be that as we interact with them we identify that they are approaching something, because it is innovation and innovative, in a novel way and actually they need different permissions from what they thought they might. We would expect them to have a view—
+
+Lord Lilley: Permissions you are already empowered to give?
+
+Sheree Howard: Yes. Policy sprints and other things are about how we implement new policy for new and emerging areas.
+
+Lord Griffiths of Fforestfach: We took evidence at the beginning of this review and we found that some people came to somebody—I am not sure whether it was you or the Bank of England or whoever—and said, “We do not want to go to a sandbox”. How significant is this? If they say, “We do not want to join a sandbox”, how do you then deal with them from a regulatory point of view? How do you deal particularly with smaller companies feeling maybe that, “I am not JP Morgan or Goldman Sachs or something. I am really not of any significance to them”?
+
+Colin Payne: Jessica mentioned the number of small firms we look after. Traditionally, that has been the way innovation has been successful. New firms are usually the ones that have more novel innovation in their offer, so they suit our requirements more. Interestingly, the JPMs and others of this world, as they have started to innovate post fintech, there are much more interesting conversations with elements of those. They actually work very well together. I think that some of the large incumbents now recognise the strength of working with smaller companies to supply key activity.
+
+We do not charge those that comes to us for the service so there is no cost directly to them. I mentioned that with the AI Lab we provide a great deal of added value, specifically compute and data, which is quite significant for many small firms because they have no access to that. For a lot of those which decide not to work with us, it is usually because we have had the conversation and there is no need for the work that we are doing with them. They have no real demand for the services we offer, so they usually withdraw at that point.
+
+Lord Griffiths of Fforestfach: Do you know why that is?
+
+Colin Payne: Often it is because they have a line into the compute or the mentoring. They may have a consultancy. They may be looking for services that we do not offer. They may be looking for validation or endorsement. The work of the FCA is well regarded globally and there is somewhat of a halo effect if you come through the sandbox. We are very sharp on that. We do not just accept people with that requirement—looking for an endorsement. Some people will walk away from that at that point.
+
+We are quite disciplined. The criteria that we demand and the test plans that have already been mentioned are quite rigorous. I come from a 30-year background of industrial innovation, from Apple through to now. I am very disciplined, surprisingly disciplined, because people think of sandboxes and innovation as some fluffy environment where people can just do what they want. They really cannot. It is very disciplined, and some people find that quite a challenge.
+
+Lord Vaux of Harrowden: When we did our report into the secondary growth and competition side of things, the FCA was very strong on sandboxes being one of the ways of encouraging growth and competition. How do you evaluate the extent to which you are, in fact, facilitating and encouraging innovation and thereby growth and competition or, in fact, just reacting to the innovation? Perhaps more widely, how do you evaluate the outcomes of the sandboxes on the participants and perhaps consumer outcomes?
+
+Colin Payne: I can start off and perhaps hand to Jessica. When I joined the FCA two years ago—I think that it is my anniversary today, by the way, so I am two years in—we commissioned one of the Big Four to analyse the work we do, the impact on the market and how we could improve the services. That has been a bit of a guide for us over the last year as to how we—
+
+Lord Vaux of Harrowden: Was that published?
+
+Colin Payne: No, it was not published; internal only. One of the requests was to communicate more with the industry; hence the publications of annual reports now. The insights report was one of the direct responses to that piece of work.
+
+It is fair to say that we are incredibly motivated by creating growth. Maybe a week after I joined, the Prime Minister wrote to us to ask for our response to growth. Of course, we contributed from innovation. The five-year strategy I think mentions innovation on each page. We are central, for sure. We are data-driven. We will be publishing in quarter 1 next year a response to that request, which is looking at the regulatory sandbox, how it has impacted investment in firms, how firms have succeeded and, inasmuch as we can, sharing information clarifying how this has been beneficial.
+
+Jessica Rusu: There was an independent study in 2024 about innovation services that found that firms that participated were 50% more likely to raise investment and 50% less likely to go out of business within a five-year period. There is evidence of firm success from that.
+
+As Colin alluded to, and with the list of 50 growth initiatives—Sheree was very much involved in all 50 of them—we have done quite a lot to make sure that innovation is not seen just as something that is only innovation services or only sandboxes. We have done quite a number of things and I have given evidence in other situations about the work that we have done to streamline reporting, to support firms, to make the connections between authorisations and innovation services more seamless, introducing pre-application support service, introducing the scale-up service for firms that are on a rapid growth journey. There are any number of things that contribute to that secondary international growth and competitiveness objective, along with GFIN, which Colin has already mentioned.
+
+Lord Vaux of Harrowden: Can I ask why the last lessons learned evaluation was in 2017? Do you plan to do something again—
+
+Colin Payne: We have had multiple documents released publicly since then, over the last year—I think eight publications, including good practice and areas for improvement in AI. While there has not been a single publication like that, we think the insights annual report does that job very well. We have our own internal reporting as well. That is how we have done it.
+
+Lord Vaux of Harrowden: There is no intention to repeat that exercise?
+
+Colin Payne: Not at the moment.
+
+Sheree Howard: In Q1, as Colin has already alluded to, there will be a longitudinal research base of firms that have been through the regulatory sandbox, to give that long-term outcome.
+
+Colin Payne: I think that it will give a little more detail than the 2017 one did, because obviously that was after one year of operation.
+
+The Chair: Have you ever done a cost-benefit analysis on the use of sandboxes? I have not seen anything published.
+
+Jessica Rusu: Cost-benefit analysis is looked at whenever we do a new policy approach. The way that we run the department is exceptionally lean. We have 20 headcount who look after all these services across all these firms, and the scale is incredible. You would have seen that the Mills review recommended that we scale the service even further, which is why we continue to look for new ways to share the lessons learned with firms.
+
+It is not only the longitudinal analysis of statistically which firms benefit. There are many other methods of success. Some of the small firms go on to do partnerships with some of the bigger firms; for example, if they have innovated a new payments method or a new fraud identification methodology. Many of the firms participate in multiples of our services, and we have quite a variety of firms doing all sorts of different things with innovation. It can be tokenisation; it can be greenwashing. Having one set statistical method for that is difficult. However, the education that we give back to the market and the feedback that we hear directly from firms that approach us to tell us that they have appreciated the work that we have done, that their firm would not be where it was today if it had not been for the FCA, are important to the lessons we take in as to whether it is working or not.
+
+The Chair: My question was whether there was a cost-benefit analysis, and I think the answer is no.
+
+Jessica Rusu: No.
+
+Baroness Donaghy: I am putting this crudely just to save time. The large firms that came to see us are, on the whole, smooth and complimentary about the FCA; the small firms are a bit wary and a bit snippy. You might expect that because of their smaller resources, perhaps less experience. Colin, you said you had been at the organisation for two years. The word “sandbox” is celebrating its 10th birthday, and I am none the wiser, really, about what that word means. It seems to be different things to different people. Are we going to drift into new clichés when you refer to boot camps and policy sprints?
+
+Colin Payne: I do not think so. Communicating is quite difficult. We live in a complex world and we try to make it fairly easy to comprehend. A sprint is well-known terminology in the world we live in. It is an acceleration. The definition is well known by everybody. You know what you are trying to achieve. A policy sprint is a simple conjugation of those two things. We try to make it as logical as possible.
+
+I think there is a challenge for us to make the communication simpler going forward, and it is a challenge we have accepted. My team is looking at that at the moment. As we have developed and evolved over time, for good reason, do you then look at it from the firm’s perspective? I am an advocate for taking the view from the firm, looking at its journey, and looking at what we have on offer and how it understands that offer, very simply. The simple answer to the question that you are asking is that I think we can always do better in that. We can simplify.
+
+When I first came across to the FCA, I was a participant in one of those sprints. It is interesting looking back to that experience. It is one of the reasons I joined. I came from industry and I brought in ChatGPT. This was 2023, early days. I had the chance to use FCA data in the sandbox in a limited environment and to develop something overnight. In two days we developed a product, and it was a revelation to me. I was in a firm that had 1,200 patents, in my area of digital banking. We were quite used to long-burn innovations. This was extraordinary. I became a fan of the process at that point.
+
+I think you can always do better trying to communicate it out. We mentioned the scale-up unit. Kalifa, who was mentioned in the earlier testimony, suggested having a scale box. We did not go with that terminology. We did not choose to name another box. Instead, we, with the PRA, decided that it would be a scale-up unit. But the principle of that is still to help with growth and experimentation, and to gain the intelligence from the market. Sometimes words do play a part, but we do our best to try to communicate simply and easily.
+
+Baroness Donaghy: The Bank of England was calling it a glide path. I am interested in the difference between sprinting and gliding.
+
+Colin Payne: There is an attempt to try to explain things and it fails sometimes.
+
+Baroness Donaghy: Yes, I understand. It is quite difficult even to make it interesting.
+
+Colin Payne: Sometimes it is about attracting attention.
+
+Baroness Donaghy: This is really what I am aiming at: this concierge service, which the FCA has developed over the last three years. The way that the three of you have been presenting this, I am particularly excited by the innovation panel. It seems to me that those are the areas to make it clear that we are open for business and try to facilitate particularly the smaller firms with the increased communication.
+
+Colin Payne: Agreed.
+
+Baroness Donaghy: I just cannot help feeling that sometimes the use of these words gets in the way of understanding, and being clearer about what the functions of the FCA are, which you have been today, would help. Do you have any comment about that?
+
+Jessica Rusu: We certainly do not have a trademark on the word “sandbox”. As Colin mentions, it comes from the technology industry, which is what my background is. I have used experimentation at eBay, PayPal and Ford Motor Company, and many other firms do experimentation. It is particularly important that novel experiments are road-tested. Driverless cars is a very good example for the seriousness of what needs to be tested before it goes into the market. We think very similarly about the emerging technology of personal AI agents. It is critical at this point that we have a place in which to do that experimentation with compute, with real datasets, with connections that allow us to understand how they work before they go out into the world.
+
+To share a little bit of my history, since I joined the FCA in 2021 every international regulator has come into the office with pen and paper in hand to interview me very carefully about the way in which we at the FCA have built our sandbox and what makes it so special and different and not just a process and not just a word. It is quite difficult to explain that experimentation. The regulatory sandbox and the digital sandbox are different. For the regulatory sandbox, with existing rules you must have authorisation to play and you do it with real-world customers. The digital sandbox is a synthetic environment in which you can test something before it reaches the market, under safe conditions. Those are two different test environments but nevertheless very important.
+
+The words do get in the way, but the point that we need to get across to everyone who wants to do business in the UK is that we are open for business. We have made those statements in particular to foreign firms that are experimenting in AI technologies and want to do business in the UK. They need to understand that we have those mature test environments, and that is why they are coming to talk to us. Colin successfully convened that agentic round table on Monday morning, and we are planning to do the policy sprint and deep testing work in January very quickly.
+
+Colin Payne: To have the entire lab community coming in at 9 o’clock in the morning, beamed in from San Francisco to join the FCA, was very special. It is a testament to how we reach out. We use modern communication in the best way we can. My LinkedIn is very active: 1.25 million every year reading the stuff that we put out. The content is valuable to the industry and we want to continue that pace.
+
+Sheree Howard: You mentioned “concierge”. I would see it as more about agility, more about demonstrating and more about driving the secondary international growth and competitiveness objective. That is our area of focus. There was a very specific term for concierge for international firms coming in, but I see this more about us working better together and working faster and more openly with business and firms to speed, be that authorisation or understanding technology change, so that we can adapt and make sure we are ready for it.
+
+Baroness Donaghy: If a small law firm—well, it could be a large firm—but if a firm came to you and said, “Could we join your academy and/or your boot camp because we just want a little bit of an idea of what our thoughts will be after we know what the requirements are?” is that something that you would do? No mention of experimentation or sandboxes but—
+
+Colin Payne: Yes. The cohort for the AI Lab is a very specific request for interest. We put that request out, and we will have an example of this in the coming weeks with the policy sprint in January. We have just published the email for people to express interest. You have heard some of the numbers that we deal with. It was published two weeks ago. We have had 150-plus expressions of interest already from a range of firms—small, large, medium, a real range. We expect that to probably double in the next two weeks and we are open for those to come. We have a pretty large community that we can bring to those sprints. The academy is a very specific link to the AI Lab. You can apply to it, of course you can. You can apply to it, but then you have to be in that cohort, so there is a limitation on that specifically.
+
+Jessica Rusu: The other thing that is very interesting from a transparency point is the observatory, which was launched a few weeks ago. The observatory gives detailed use cases that are open to the public, so anyone can access that to see exactly what was tested, how it was tested and what was novel about it. I have had people approach me and say how wonderful it is to have that transparency into what would normally be quite sensitive commercial information for a firm to share. We worked through that quite carefully. The reason for doing that is the competitiveness reason. We believe a rising tide lifts all boats. Having that information out in the market about what novel AI technologies are emerging helps boards and firms with already existing permissions to adopt the technology.
+
+I have had several people approach me in recent weeks to say thank you for the speech or thank you for that report or thank you for that bit of transparency that you put out there, social media, any channel. People are paying attention to those things and they have told me that it has influenced their boards to be more proactive about innovation. That is why I say it is difficult to always measure the reach or the impact of the innovation work, but those are the things we do to try to lift all the boats.
+
+Colin Payne: I would say that the aggregated impact is definitely being felt globally. In my position in GFIN I can see the comparison. I have certainly sat next to members of other regulators around the world who have been very complimentary, let us put it that way, about the work that we are doing. It is a good aggregation.
+
+Lord Smith of Kelvin: Do you go even further than just reaching out? Do you ever approach individual firms and invite them or persuade them specifically to come into a sandbox?
+
+Colin Payne: No, that is not how we do it. We will have conversations, but part of the engagement is to understand what the market is doing. We will have open conversations, but when we publish for a cohort or we publish our normal criteria for entrance, it is an open door.
+
+The Chair: I have a final question for Ms Howard. Right at the beginning we said we would come back to look at the provisional licensing regime that is in the current Financial Services and Markets Bill. I was interested to find out what the FCA intends to do with it, assuming that Parliament completes its processes on the Bill.
+
+Sheree Howard: Thank you. It is a great question and an important one. One of the feedbacks—and I am sure Colin would verify this—is that to test in our regulatory sandbox they need to have permission. We have said that today. We are not seeking to change that, but when we assess a firm against regulatory permissions we have to do full threshold conditions and so on. We might limit it because it is going in with a novel idea and we want to see how that business works because it is innovation. The issue we have is that we are looking at whether it is viable and whether it can go for ever under the threshold conditions. We need to meet a series of tests within legislation.
+
+The idea of the provisional licences regime is that it will reduce that timeline. We are looking forward to an 18-month period. They will still be segregated. They will be subject to similar restrictions and so on, but it will enable us to get them through.
+
+The Chair: Is this to help people to get into sandboxes or does it have a life apart from that?
+
+Sheree Howard: Well, it is also helping people to get live and start to trade, but with very limited business, not necessarily in—
+
+Jessica Rusu: It is an alternative to a sandbox.
+
+Sheree Howard: Yes. Some will go in the sandbox because they want to access the sandbox and the great services that come through the sandbox. Some people will say, coming back to the point that Colin made earlier, that they do not need the sandbox because they think they have what they need. To get through the authorisations process, despite the fact that we have massively enhanced and sped up that process through investment in technology and various other things, they still want to get to market faster. This is part of building the growth and competitiveness regime so that they can get to market faster. They will still be subject to very close supervision. They will have limited ability to do business, and then they can work through the multitude of other things that perhaps they do not necessarily need on day one but we would force them to have on day one if we were giving them a full authorisation.
+
+The Chair: Thank you very much. I think that you have answered all our questions very comprehensively. Thank you to the three of you for coming along this morning. That ends the session.

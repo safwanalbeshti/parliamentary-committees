@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18492,
+  "activity_id": 39921,
+  "document_id": 317847,
+  "meeting_date": "2026-12-09",
+  "meeting_date_display": "9 December 2026",
+  "publication_date": "2026-12-15T10:26:41",
+  "title": "The violence against women and girls strategy",
+  "committee": "Women and Equalities Committee",
+  "committees": [
+    {
+      "id": 328,
+      "name": "Women and Equalities Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10124,
+      "title": "The violence against women and girls strategy",
+      "type": "Non-inquiry session"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Chief Executive Officer",
+      "organisation": "Rape Crisis"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Policy and Public Affairs Manager",
+      "organisation": "Refuge"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Head of Support Services, South West Grid for Learning (SWGfL)",
+      "organisation": "Revenge Porn Helpline"
+    }
+  ],
+  "speaker_candidates": [
+    "Justice Committee member present",
+    "Chair",
+    "Alex Brewer",
+    "Sophie Mortimer",
+    "Bo Bottomley",
+    "Ciara Bergman",
+    "Shivani Raja",
+    "Dame Nia Griffith",
+    "Christine Jardine",
+    "Rachel Taylor",
+    "Catherine Atkinson",
+    "Nadia Whittome",
+    "Kevin McKenna"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18492/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18492",
+  "source_sha256": "c584d7116c85c6a356e141681db5c5129a4e622985397b20fc00b2bd80a5bf50",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

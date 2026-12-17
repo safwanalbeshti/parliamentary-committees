@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18470,
+  "activity_id": 39630,
+  "document_id": 317513,
+  "meeting_date": "2026-12-08",
+  "meeting_date_display": "8 December 2026",
+  "publication_date": "2026-12-10T17:23:57",
+  "title": "Electronic border management systems",
+  "committee": "Justice and Home Affairs Committee",
+  "committees": [
+    {
+      "id": 519,
+      "name": "Justice and Home Affairs Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 8256,
+      "title": "Electronic border management systems",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Chief External Affairs Officer",
+      "organisation": "Logistics UK"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Policy Lead - Trade",
+      "organisation": "Road Haulage Association"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "Ben Garratt",
+    "Alastair Gunn",
+    "Baroness Bertin",
+    "Baroness Hughes of Stretford",
+    "Lord Hogan-Howe",
+    "Lord Moraes",
+    "Lord Tope",
+    "Lord Anderson of Ipswich",
+    "Lord Bach",
+    "Baroness Berridge",
+    "Lord Empey"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18470/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18470",
+  "source_sha256": "97a6d570975136d851ce85e03a1a071c9d22f434b5a14f2ea8e79184e0bc4c40",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

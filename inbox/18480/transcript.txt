@@ -1,0 +1,340 @@
+﻿
+
+
+
+
+
+
+Oral evidence - 08 Dec 2026
+
+Science and Technology Committee
+
+Uncorrected oral evidence: Future of UK compute in the age of AI
+
+Tuesday 8 December 2026
+
+11.25 am
+
+Watch the meeting
+
+Members present: Lord Mair (The Chair); Lord Duncan of Springbank; Baroness Jones of Whitchurch; Baroness Nicholson of Winterbourne; Lord Patel; Lord Ranger of Northwood; Lord Stern of Brentford; Lord Verjee; Lord Winston.
+
+Evidence Session No. 6 Heard in Public Questions 60 - 65
+
+Witnesses
+
+Dr Richard Bailey, Head of UKRI DRI Compute Services, UK Research and Innovation; Professor Peter Coveney, Director of the Centre for Computational Science, University College London; Dr Paul Calleja, Director of the Cambridge Open Zettascale Lab, and Director of Research Computing Services, University of Cambridge.
+
+USE OF THE TRANSCRIPT
+
+This is an uncorrected transcript of evidence taken in public and webcast on www.parliamentlive.tv.
+
+Any public use of, or reference to, the contents should make clear that neither Members nor witnesses have had the opportunity to correct the record. If in doubt as to the propriety of using the transcript, please contact the Clerk of the Committee.
+
+Members and witnesses are asked to send corrections to the Clerk of the Committee within 14 days of receipt.
+
+Examination of witnesses
+
+Dr Richard Bailey, Professor Peter Coveney and Dr Paul Calleja.
+
+The Chair: Welcome to the second session of this morning’s inquiry. We are very pleased to have three witnesses: Dr Richard Bailey, who is head of UKRI DRI compute services; Professor Peter Coveney, director of the Centre for Computational Science at UCL; and Dr Paul Calleja, director of the Cambridge Open Zettascale Lab and research computing services, University of Cambridge. You are all very welcome.
+
+I would like to start by asking about the AI Research Resource, which has been set up over the last few years. It has been a real success story, as we understand things. Could you give us some insight into what has been learned from it, what has worked well and what the Government, including bodies such as UKRI, could have done more effectively? Dr Calleja, would you like to start?
+
+Dr Paul Calleja: Thank you for inviting me today. I run the research computing service at the University of Cambridge. We were recently involved in the AIRR service, but Cambridge has been providing research computing at the national level for 20 years. That is quite a long time.
+
+The AI Research Resource was given a task to quickly stand up large-scale GPU resource because we had significant underinvestment for some time in the UK and the Government rightly decided to follow one of the recommendations of the future of compute review, which was to stand up a large number of GPUs as quickly as possible.
+
+Simon and I were tasked to do that. Simon stood his up within 18 months of getting the money. A lot of that time was spent building the data centre. That was phenomenally quick, to build a data centre of that size. We already had a data centre that was available, so we put ours up in nine months. The first task was mobilising: going from government policy to equipment on the ground. That can often take quite a long time. Going from government policy to equipment being deployed in nine and 18 months was a phenomenal achievement.
+
+Since the equipment has been installed, we have both attracted a very large and diverse set of users on the system, and the systems have rapidly become saturated. Again, that is quite uncommon. Large-scale HPC systems normally take some time to get to full utilisation. These systems became fully utilised very quickly and demand is outstripping supply.
+
+When we look at the impact—I can talk only about the Cambridge systems—we have had some really significant impact in three areas. First, in clinical medicine, we have focused on how to make large-scale compute resources available to clinical medicine workloads, primarily in cancer. We have been working with King’s College and the effort there to bring on a large number of NHS trusts, which should be coming online shortly. We have proven that sovereign AI can be made available to the NHS, which is a huge benefit.
+
+We have also worked extensively with the UK Atomic Energy Agency in designing a subsequent system. We have already done a second generation of systems. Our first system was called Dawn. We have already put in a new AIRR called Zenith in partnership with UKRI and its NCR programme. That machine also created a system in UKAEA called Sunrise, which is the world’s largest AI system for fusion research.
+
+We are already seeing the spillover benefits of co-design in other areas, which we would not have been able to do without that system.
+
+The Chair: You have been very positive. What could have been done more effectively?
+
+Dr Paul Calleja: The focus of government policy was to stand up large GPUs quickly and get them into service. With hindsight—this is common in the UK—there was a large focus on capital spend.
+
+Again, this spend was not programmed. This was not current spending review money. It was money left over from the last spending review. Most of my career has been spent supping up unused money. I have never spent programmed money. I get very busy at this time of year spending underspend. My whole business process has developed to spend underspend. You cannot buy people with underspend. In the UK, because this is not programmed or planned, as my colleagues were saying, it is underspend; it is capital. We do not have the people resources to go with it. My main focus would be the people.
+
+The Chair: Dr Bailey, would you like to comment?
+
+Dr Richard Bailey: Thank you for inviting me to give evidence. I am the head of UKRI DRI compute services, which means that my day job is leading and co-ordinating our interaction with the host sites, with Bristol and Cambridge, and with BIST, to try to make the whole system run smoothly. Were also do quite a lot of the allocation of projects on to the system. I have been in this role for about two years now. Before that, I was doing a similar role looking after ARCHER2.
+
+I am pleased that the AIRR system has been regarded as a success. That is testament to a lot of work from the host sites, from BIST, and from us and the team, in getting this into a well-oiled system. The amount of impact that has been got out of it is clear from the variety of research that has been supported by it. Paul mentioned some. We have real variety, such as looking into the vocalisations of grey seals in harbours to see whether interactions are affecting them in the marine world, the design of optics for satellites or AI decision-support systems for care homes. We have seen a wide variety of demand for the system, which has vastly outstripped the capacity of the system.
+
+We have also learned—we have seen how stark this is—how user behaviour is different. The more traditional HPC modelling has much more steady usage, whereas the AI workload is much harder to manage. It is quite peaky. People need a lot of computing in one particular short time, and then there are long times when they are planning. This makes the whole planning and allocation business a bit trickier.
+
+In terms of what we might have done differently, echoing Paul’s point, there could have been more focus on providing support for the people who provide training and user support for the system. BIST has had to put in some extra money to support that. That is one area that required a bit more focus.
+
+The Chair: Professor Coveney, would you like to introduce yourself and comment on what you have heard?
+
+Professor Peter Coveney: Thank you very much. I am delighted to be here. My angle on this will radically differ from the other voices that you are hearing. I am interested in using computing resources at the ultra-high end. I am going to tell you about my experiences with them.
+
+I run the Centre for Computational Science, as you rightly said. Its catchphrase is: “Advancing science through computers”. That means we have the express right, by our existence, to explore all new forms of innovation that come along, which mainly in this area add to the capabilities that have been around in high-performance computing for a long time; namely, how best to run artificial intelligence-based algorithms, but also something that is really not part of this discussion but probably should be, which is quantum computing and how we deal with that. I am active in all those areas.
+
+First, I want to point out the adage, “Those who fail to remember history are condemned to repeat it”. I have been in this position before after the failure of the banks in 2008. When I was sitting on the EPSRC high-end computing strategy committee in 2010, we were told to prepare for a period when the UK did not have a national supercomputer. At that point there was a grass-roots revolt and we ended up, through an interaction with David Willetts, getting £600 million to £700 million, which led to a sustained injection of funding into high-performance computing all over the UK.
+
+I find myself today in a position where we will not have a supercomputer for two years. We have just gone into that era. I depend on that technology for my research. It is a very serious development.
+
+The next point about this is that we are talking initially about the AIRR systems. I can tell you yesterday that I was awarded an EPSRC grant with the title of disciplined AI—it is in the domain of drug discovery with AstraZeneca—experimental and simulation. For that project, we depend on access to what people would call AI-style GPUs, but we do not have any available on the systems that I am told I can use.
+
+The Isambard-AI system, which has been around for a while, as you may have heard, is somehow supposed to be only for people doing AI but not high-performance computing. Conversely, as Mark Parsons mentioned, when we eventually get the replacement for ARCHER2, that is supposed to be only for HPC.
+
+I do not accept this dichotomy. I have to do both of those things. In the workflows that we run, we need to be running AI programmes interacting with physics-based predictions. The meaning of the term “disciplined AI” is nothing less than making sure that we can rely on the output of AI. We all realise that it suffers from a high degree of lack of trust, and uncertainty. The interfacing of those two things is essential.
+
+We are now in a position, for example, with that grant that I am not sure where I am going to get the resources to do that work. It is a very serious problem. In my own case, I resolve it by going outside the UK. People in this Room may or may not be aware that I have access to the world’s biggest and fastest machines, which sit in the Department of Energy in the USA, the first two exascale machines: Frontier and Aurora.
+
+Those machines are configured with plenty of GPUs and CPUs on them, and they are intended for both AI and HPC as well as their conjoined activity. That is where I work with them. In Europe, for example, we do a lot of activities in the Leibniz Supercomputing Centre in Munich, where they have interfaced AI and quantum computing integrated on their HPC devices. This gives us maximal flexibility to do the work that we do.
+
+Many of my publications are in world-leading journals, as you can see, but I am not able to use UK facilities to achieve those outputs. Therefore, in my case, I am very worried about the current situation.
+
+The Chair: That is a most interesting start to this session. Thank you very much.
+
+Lord Stern of Brentford: This is really pursuing the set of AIRR issues and the apparent success in that moving very quickly over the last few years. That has led to the target of a very big scale-up by 2030, a factor of 20, and £1 billion of funding to pursue that. You said earlier that you were rather satisfied with the pace of, as you called it, stand-up. Is this scale-up with that kind of resource likely to work? Which of you would like to come in?
+
+Dr Paul Calleja: I will start on that one. Actually, 20x is not particularly large when compared with our international colleagues. Within Europe, we are going to see 10 to 15 times more performance deployed across Europe in that timescale. In the States, it will be 100x.
+
+It is 20x what? The devil is in the detail. Is that training performance? Is that inference performance? To get to 20, we have had to drop down in the register space to quite low-precision inference. This is not the same as training. The devil is in the detail.
+
+I think 20x is a good number. It is for inference. It is not for training. Comparatively, it is still small. It is a good target. It comes within the budget that was allocated, but it is nowhere near enough. It can be deployed as long as you have enough data centre space available, and we can talk about that. I believe that that machine in particular is an inference machine. It is not for training and it is far too small.
+
+Lord Stern of Brentford: It is feasible but not ambitious.
+
+Dr Paul Calleja: It is feasible, but it is not ambitious if you look at international comparators. It is for inference. It is not for training.
+
+Lord Stern of Brentford: If I could just add to that before your colleagues come in, we are going to go on to ask, if there are barriers there, whether they are on the chip side or the power side.
+
+Dr Paul Calleja: The main barrier is money because it is getting more and more expensive by the day. Currently, £1 billion is just enough, if we buy chips in the future. If we buy them now, they will not be fast enough. We have to wait until 2030 because the chips will be faster, but the price will probably have gone up by another 50% or 60%. Price is the biggest barrier.
+
+The data centres can be built. There is powered land available in the UK. The problem with data centres is that, normally, by the time policy gets into implementation, we have a very short time to buy and implement the systems. Data centres take much longer. We need to be buying and laying those down two to three years ahead of need. We never think two to three years ahead of need.
+
+We always have the money to buy a supercomputer but nowhere to put it because we have not planned the data centres. It is just a planning lack. There is the data centre space and there is the data centre power. We just do not plan ahead enough.
+
+Lord Stern of Brentford: The money side is really for the chips and the power side is looking ahead on the planning.
+
+Dr Paul Calleja: It is just planning. I have found seven sites in the UK with 30 megawatts and planning permission. I could build seven data centres tomorrow. You just have to plan ahead of time. I cannot deliver a data centre when BIST wants it, in 12 months’ time, because it is impossible. If we start early enough, we can build them in time. We just have to think ahead of need, which we do not do because we do not have a long-term plan.
+
+Dr Richard Bailey: You mentioned the money and the chips, but it is also about providing the rest of the support around the chips. It is about the people to support the systems and the technical operations. What is the absorptive capacity of the area around it to suddenly have these new people? It is not about pinching them from another centre. It is about being able to grow the capacity within the UK to support all these extra centres.
+
+They are not just AN Other data centre. They are bespoke tools. You need very particular training and software understanding to be able to buy them as actual research tools.
+
+Professor Peter Coveney: I would first point out that Isambard-AI is a very small version of a big machine in Lugano in Switzerland called Alps. It is a classic case of a modern supercomputer that is capable of supporting the supercomputing users as well as AI. It has Grace Hopper nodes on it. Our codes scale very well on that machine, but it has just been assigned for AI here.
+
+Earlier, I heard Mark Wilkinson saying—I sign up to this view completely— that what we need is an infrastructure that is fit for purpose to do world-leading science, engineering and technology. That needs all these things to be together. AI is a new capability that is useful inside the broad range of scientific methodologies. As I mentioned earlier, it is by no means plain sailing and suffers from some shortcomings that can be remedied by interacting with methods that we have more faith in the reliability of.
+
+My agenda here is very firmly to see the integration of these capabilities such that all users can use them in some generalised way. Ultimately, it is the things such as memory, FLOP rates, memory bandwidth and the speed of the interconnects that are going to matter, but they can be adjusted to fit a whole variety of workloads, some of which, at one extreme, you would call conventional AI and, at the other, you would call conventional HPC. I am definitely in the middle of this, and I do not want these barriers. That will go a fortiori to the problem with quantum computing that is now having to be looked at as well.
+
+Lord Stern of Brentford: You have made a very powerful case about the damage done by the barrier. What was the logic in establishing the barrier?
+
+Professor Peter Coveney: I am not behind that. As I indicated, 12 or more years ago, I was doing a lot to try to stave off a period where we would not have a supercomputer for two years. After that, I naively assumed that we would learn from this. As other people have been saying, we have to regard this capability as part of the furniture for us in the sense of being able to do world-leading science.
+
+What has happened is that AI has come along from left field. It is really best thought of as a technology because, in many respects, it lacks the scientific underpinnings that need to be justified when you apply it to scientific systems. You cannot assume that the algorithms that are being used are working correctly. It has just come out of left field.
+
+Power, politics and profit are the words that I use to help explain why this has arrived in the way it has. None of those three words is part of the scientific lexicon. That is the problem that we have here. We need to find a way of getting a better integration between these things.
+
+Do you understand what I mean? It is the difference between trying to get science done with scientists involved and listening to other people who will tell you that they know a better way of doing things.
+
+Dr Paul Calleja: It is policy. It is what the business case was made against. The AIRR is a policy instantiation funded to do AI. That is how government works. I completely agree with Peter. It is the wrong way to do it.
+
+In Peter’s field and in many of my colleagues’ fields, the only way that we are going to do more with less is by combining AI with simulation because then it is possible to get huge speed-ups. We are talking 100x or 1,000x, if you combine those things. My colleagues at UKAEA, with the machine I bought there for fusion research, are doing exactly this. It is marrying simulation with AI. When you do that, the speed-ups can be on the order of 1000x.
+
+This is purely a policy decision. We do not have enough AI resource anyway. We need more AI resource, so why water that down and do simulation on it? It is a reasonable decision, but Peter is completely right: you need simulation coupled with AI. We need to build those systems as well.
+
+Lord Stern of Brentford: If I understand what you are saying about how it happened, you had the old system, which was looking after HPC, research and so on; along came AI, and they said, “We will need a separate system to look after that” when it should have been integrated from the beginning.
+
+Professor Peter Coveney: The real problem is this idea that GPUs have come out of thin air and are useful only for AI. How wrong can you be? They accelerate regular HPC simulations as well in a tremendous way.
+
+That is why, for example, those big machines in the DOE from the get-go, for 12 years or more—I have been developing codes to run on these type of machines to do simulation and AI in the USA—have been able to serve both communities.
+
+Here, for whatever reason, ARCHER2 has never seen a GPU on it. I may be exaggerating slightly. It was a CPU-only machine. That was driven by the people who were involved in taking the decision, who probably did not want to spend their time porting legacy codes that have been used for decades into a new environment. That would have accelerated their calculations, but for them it was better to keep doing the original work.
+
+If you get something disruptive such as a GPU programming model, it is really important to get everyone buying into it and not just saying, “This is only for AI capabilities”.
+
+Baroness Jones of Whitchurch: Can I just follow up on that very briefly? I am fascinated, Professor Coveney, by you saying that AI technology does not have a scientific underpinning. As someone who is not a scientist, I think, “It can’t be that difficult to get to an answer”. If you apply the right computing technology to it, you could make all scientific understanding AI-proficient or comparable with it. Am I wrong in thinking that? It sounds to me like a simple answer.
+
+Professor Peter Coveney: Science is an objective discipline that ultimately has observation and evidence as its arbiter. You make predictions and you judge them against the real world. It has had a few centuries of doing that behind it. AI is attempting to manage data and find correlations between input and output. You can say, “Hey, wait a minute. That scenario applies everywhere, so we can use it everywhere”.
+
+Yes, but wait a minute. What are the assumptions in the algorithms that are being used to train these AI systems? Typically, they are neural network models, all of them, which have been around since the 1980s and 1990s, but we were not allowed to call it AI then. It was some other form of machine learning. Then AI suddenly became a word we were allowed to use again, and we are led to believe that all is now unbelievably powerful.
+
+I am sorry, but there are assumptions that are used when you use a neural network, and one of them, if I may not be too technical, is an assumption of continuity, which means you have a set of data points from all the data that there might be from a supermarket, a pharmaceutical company or something like that, and you assume that the relations between the inputs and the outputs depend very smoothly on varying those data sets.
+
+Technically, it is an assumption of smoothness, continuity or differentiability. If you assume that, which is very convenient, you can use various forms of linear algebra packages that run fast on GPUs, and then you are away, but that does not mean it is actually true. A good example of this is in the pharma industry. The Financial Times wrote a big report asking, “Where are all the drugs?”, based on the claims that AI was going to solve the drug discovery problem, whereas it has not produced a single drug that has passed regulatory approvals.
+
+One problem is that, if you are looking for a very small molecule that binds into a protein to be your drug, it is embarrassing to recognise that very small changes in the structure of that molecule can lead to massive differences in the potency of the drug. If you do not think about it at that scale and you have coarse-grained data, you will expect everything to behave very smoothly, but the reality of the complex world is that that is not the case.
+
+We have a situation where AI codes are sometimes being applied to systems to which they are not actually applicable. These things need to be thrashed out between the people who write the programs and the scientists who know a bit more about the data sets that they are working on. That is encouraged by people working together in common, not taking different positions for different pieces of hardware.
+
+Baroness Jones of Whitchurch: I wanted to ask Dr Calleja and Dr Bailey about resource allocations at AIRR. As we have been hearing, it is oversubscribed; there is lots of demand. At some point, somebody has to say, “We will run this piece of research but not that piece of research”. I am just trying to get under the skin of how you do those allocations. To what extent is it in your gift? To what extent are the Government trying to drive that? What are the rules about allocations? You are in a very powerful position, potentially. How do you exercise that power?
+
+Dr Richard Bailey: As has already been mentioned, this was a BIST machine. BIST bought it to deliver its policy objectives. As part of this, there was a balance of more blue skies-type research with those areas that were national focus priorities and some much more strategic priorities.
+
+There are three broad strands of allocation. The third one was what they call strategic AI functions. This was very much government-directed. It included support for sovereign AI initiatives, support for the AI Security Institute and a couple of other areas, such as the AI labs that have been recently supported. That was BIST or various bits saying, “This is the amount of the machine that these initiatives will get”. It was very much directed by government, from that point of view.
+
+That is roughly 40%. None of this is absolutely set in stone because BIST wanted to create some flexibility for when things come along that it wants to be able to make space for.
+
+Another 40% is for very specific calls that get put out probably every six months or so. These are for large chunks of compute resource, in the order of about 1 million GPU hours. These have a number of objectives that each call wants to make that sometimes have been aligned with the AI for science research areas. We have consortia that bid for compute time. They put in proposals to us and we manage the process on behalf of BIST. They make their case against a number of criteria that are published.
+
+Those cases are then assessed by peer review. They are sent to a number of other people who are experts in the area, who give their advice and their assessment. From that, we make a ranked order list, with the ones that get the most support at the top. We then have to go down the list in terms of how far the allocation that is put to that particular call can go. As has already been mentioned, there is always more quality stuff that we are unable to give an allocation to.
+
+Dr Paul Calleja: In Bristol and Cambridge, for example, we just get given users that come down through this process. We have no bearing at all on what projects get run on the machine.
+
+As an observer—I witness this—one thing that I should say is that the process seems to run very smoothly. It is very fast. One of BIST’s key objectives was fast turnaround for rapid access. That is working really well. Simon and I have created a software layer that fits on top of the machine called the AIRRFED portal that makes access much smoother and quicker. We really wanted to streamline that process and give Richard the tools to see what is going on on the machine. We have a very rich interface that allows allocations to be put on the machine and usage to be monitored by stakeholders. We have a much faster- and smoother-running allocation process.
+
+The last change that I have seen, which is really exciting, is a lot more small businesses and companies getting on. If you have a limited company in the UK and you want to get access to AI systems to develop a product pre seed funding, you now have a place to go. I have witnessed many of these companies come into events that we have held. The excitement has been quite phenomenal. Many of these directors are young people in their 20s with an idea that would have had nowhere to go. That, for me, has been the biggest change, apart from what we are doing in the NHS. Those two things are quite marked.
+
+Dr Richard Bailey: There is one more route. Those were two of the three routes. The third route is the one Paul just referenced: the rapid access and gateway proposals. These are small amounts of compute time, around 10,000 GPU hours, that are very rapid. We turn around decisions for rapid access within one or two weeks. That is for SMEs coming in that want to basically trial a product in some way, shape or form.
+
+The gateway is open to anyone in the UK who is eligible for UKRI funding, so any SMEs registered in the UK. There have been 800 projects, off the top of my head, that have gone through this process that have been awarded. The focus is on new entrants to the area. People who have not used the system before get priority.
+
+Baroness Jones of Whitchurch: From what you are saying, this is something that the Government have got right. They have set those broad parameters that you are operating within. The 40/40/20 break feels about right to you in terms of priorities.
+
+Dr Richard Bailey: Yes. There is not a huge case to change that broad allocation. As I say, it is very much designed by BIST, in consultation with us, to deliver what its priorities were. BIST was very keen that the priorities were around supporting SovAI and the AI Security Institute, and supporting SMEs to develop products.
+
+This is still very much research and development. It is not about production usage or offering services externally. It is about people developing their products. It is also looking at novel AI research. It is not just using AI as part of the research workflow, it is looking at how we create new AI models and what is actually going on under the hood. As Peter says, it is trying to get a bit more about how these models operate.
+
+Lord Patel: Good afternoon. I am sorry I am not there in person. I am grateful for your answers. Much of my question has already been answered, but I would like to specifically focus on the key demands of an end user working on and using resource for AI research. Where does the conflict lie in compute power being used for AI, which is then not available for other applications, such as physics or chemistry simulations? I would like to hear from all three of you in this context, please.
+
+Professor Peter Coveney: I was talking about that earlier. In my case, in the set-ups that I use internationally, meaning outside the UK, I have no reason to complain. I am running on these exascale machines, which, let me tell you, have in the order of, in one instance, 70,000 GPUs and, in another, over 100,000. That is a colossal number compared with what we are talking about on the AIRR system.
+
+The model is to encourage users that can run substantial fractions of that machine for jobs that they submit. Those jobs are very variable. In my case, I have several applications of this sort. One is a whole human vasculature that will run a single instance on the entire production partition, around 70,000 GPUs, of Frontier. It will run a blood flow simulation rather nicely with that code.
+
+There is a second one that underpins the funding that I mentioned we received yesterday for a code called IMPECCABLE. That is a workflow of monstrous complexity, which represents the entire preclinical drug discovery pipeline. It has lots of different things going on in it. Some of them are AI-based; there are other bits with physics-based simulations; and then there is a merry dance between AI and the physics-based methods to discipline the AI when it does generative calculations of which molecules it might want to create that will be good binders to a given protein.
+
+Without the physics guiding it, the projections from the AI are often totally unreliable, but you can get a virtuous circle between both of those running concurrently with GPUs and CPUs on that machine, such that ultimately the generative AI learns to find molecules that not only look possible but are synthesisable and have the degree of potency we want. This, frankly, is taking us beyond what most AI people do. I mentioned earlier that AI alone has not been successful in drug discovery. We are really making it disciplined and making its outputs reliable.
+
+The system can run many other types of jobs as well, pure AI and pure physics-based simulations. I have not heard anyone really complaining about that service at all. I would certainly have no complaints about it. You understand that I have quite a few in the UK.
+
+Lord Patel: Is the system in Switzerland public or private?
+
+Professor Peter Coveney: The Lugano system is technically part of EuroHPC these days. Switzerland is sometimes in the EuroHPC, and has been out of it.
+
+It is interesting because the scale of the machine allows them to partition it into three bits. They are roughly the same size—a third, a third, a third. One of them is for doing HPC applications; another third does AI; and the final third is for the Swiss meteorological office to do its weather forecasts. There are people in this Room who realise weather forecasting is now a classic case of a combination of physics-based methods and AI. They are vying with each other to figure out which is better.
+
+That is a platform that allows you to do all these things. I certainly subscribe to that model very strongly.
+
+Lord Patel: But 100,000 GPUs is a large capacity.
+
+Professor Peter Coveney: It is enormous, but that is what it takes to get you an exascale machine. Europe has at least one machine that is at the exascale. It is called JUPITER, in Jülich. There are several other machines getting close to it. China came in at No. 1 in June with its own machine, which has no GPUs on it whatever. It is good to have diversity. We need to be in this game somehow because otherwise AI and supercomputing are going to lose out.
+
+Lord Patel: Thank you. Can I hear from the others, please?
+
+Dr Paul Calleja: Peter has said it all.
+
+Dr Richard Bailey: Yes, I was going to make the point about having diversity in the system.
+
+Lord Ranger of Northwood: Thank you very much for your time today. I have a sense of what you might say to the first part of this question, where we are looking at the UK’s national compute strategy as a whole. Is it coherent?
+
+Professor Peter Coveney: No, it is not. I think I have given you enough evidence for that. I want to emphasise that, although we are not talking about it, quantum computing is lurking there. We absolutely need it to be integrated with these other things in order to leverage all parts of the system to make the whole greater than the sum of the parts.
+
+Today, quantum computing is still having trouble showing it can actually do something useful. If it were brought into play with HPC and AI systems, it could do things that it could not do on its own and—I can show you—do better than AI or HPC on their own.
+
+There are interesting combinations. We need diversity and the ability for scientists to explore things rather than being told, “You have this infrastructure. You can use only that. You cannot touch this”. To me, that does not make sense.
+
+Lord Ranger of Northwood: Just before you come in, I was going to say that I can understand your frustrations to a certain degree as someone who worked for a strategic technology supplier to government for the best part of 10 years, worked in government and worked with government to look at the procurement of technology. Considering all the elements that you have been highlighting, whether it is the expertise, the people who understand the technology or the procurement processes, and what we have heard from other speakers earlier today, I get it.
+
+I am hearing, “Let the technology people proceed with getting what they need to get”. There is still a need for a governance model on how we procure these things. That is where the problem seems to be, among others. They do not maybe understand what they are procuring or the outcomes that they are trying to procure for. How can you help fix that gap, if that is the gap?
+
+Dr Paul Calleja: The recommendations were all in the future of compute review. All we had to do was implement them. This was all in that report. We need a 10-year plan; we need a governance structure; and we need to start with academic need, not a government policy objective. Once you have the academic or business need, you then need a body of experts from a broad church to determine how that need is met by technology.
+
+If we are not careful, that could be a relatively small group of civil servants and their consultants, which might not be the best way to do it. Having a broad-church governance panel that takes need and turns it into a system, starting with need and not with a policy objective, might be the best way to do it.
+
+After the time it takes for the wheels of government to move, to say, “Yes, now you can go”, the time that you have left to implement it is so short that those processes are suboptimal. Not enough time has been left from when they say go to when it has to be implemented because of in-year spending targets.
+
+It all leads back to a plan, determining the need and having the right governance structures in place, with experts. In the States, this is done by the centre directors, as Mark pointed out. The centre directors, you would imagine—people like me and Mark, who have been doing this for 20 years—might know a thing or two. It is quite simple. How to do it is well known. We just need to do it.
+
+Dr Richard Bailey: The compute road map did help provide a clearer vision. From my point of view, co-ordination between us, those sites and BIST has improved, but we could always do better.
+
+Not everyone has all the jigsaw pieces on this. Working together is how we can push forward. For the Next National Supercomputing Service, one thing that we have been trying to do to is engage with users. What is needed? What is the actual mix of capability that is needed in the next service? We have long been doing this job of engaging with the community and with experts in the area to make sure that what we specify is going to deliver in terms of outputs.
+
+Dr Paul Calleja: There is something else, is there not? In a national strategy, it is not just about delivering the performance to the user communities. This is something that BIST has picked up on well. It is about stimulating indigenous UK technologies. How can we deliver the compute resource and, at the same time, encourage UK silicon providers and system integrators? How can we encourage public-private partnerships to get private equity investment in UK compute resources? The public purse cannot sustain it, so that cannot be the answer. How can we crowd in? How can government policy encourage co-investment by neoclouds into the UK? How can we aggregate public sector need to make a marketplace?
+
+It is not just about providing the compute. It is about supporting the UK supply chain and supporting investment in UK neoclouds. We can do a lot with this spend. We are going to be spending billions and billions of pounds on providing Peter his compute. Why do we not, at the same time, stimulate the UK supply chain? BIST is working on that, which is quite encouraging.
+
+Lord Ranger of Northwood: Dr Calleja, that is looking at bringing more government policy into the discussion. You were just saying—
+
+Dr Paul Calleja: It is a balance.
+
+Lord Ranger of Northwood: It is.
+
+Dr Paul Calleja: The current colleagues who I work with in BIST are doing well on that area. It is then how, once we have that direction, the decisions are tensioned against a broader technical church to help make sure that the technology that is deployed gets the best of both worlds? Everything in life is a tension. It is getting that healthy balance.
+
+Lord Ranger of Northwood: You have all mentioned international comparisons. You have mentioned the US and we heard about Japan earlier. You mention them as anecdotal references, but are we actually learning from them in terms of how we are procuring?
+
+Dr Paul Calleja: We all mix internationally. Peter is a star. We work with these colleagues. We understand how it is done, but, of course, every nation has its own policy restraints in treasury, business cases and procurement policy. Those things move quite slowly. Necessity is driving change in procurement because of the current climate that we are in. We are seeing procurement adapt, as Mark pointed out.
+
+Lord Ranger of Northwood: Is there anything else that you would want to say on the international comparison? I have one more question otherwise.
+
+Dr Richard Bailey: As Paul mentioned, we interact internationally. As part of AIRR governance, we have an oversight committee. We have a couple of international members from the EuroHPC world and the American Science Cloud world. We try to do those things where we can in order to see what we can learn from them and get their advice.
+
+Lord Ranger of Northwood: You are looking at that. Are government departments looking at that? Are BIST and others looking at the international comparisons?
+
+Dr Paul Calleja: Yes.
+
+Dr Richard Bailey: Yes. A contingent from BIST went to the Supercomputing conference a few weeks ago to try to learn what is going on.
+
+Dr Paul Calleja: The people who I work with in BIST understand, obviously, but everyone is constrained by government policy. You can look at how things are done overseas, but we have to operate within the rulebook that we have.
+
+Lord Stern of Brentford: On the point about wiggle room, the National Wealth Fund is, in essence, the British infrastructure bank. This is infrastructure—as we have all been arguing, that should be obvious. I have not checked it out, but has the National Wealth Fund come up with policies to invest in this kind of activity?
+
+Dr Paul Calleja: I am aware that that bank in particular has underwritten debt for the data centre build-out in the UK. It is helping at that stage. I do not think it has come up to the quickly depreciating equipment that we deploy. Because the asset depreciates quite quickly, it would be tricky for a bank to invest. There is a lot more that can be done in terms of crowding in private equity with that investment. That would be a good idea.
+
+Lord Ranger of Northwood: We have been touching on this, but the 2026 AI hardware plan commits £750 million to a new mixed-chip AI supercomputer for 2030. That is separate from the £750 million for Edinburgh. Is that the right approach?
+
+Professor Peter Coveney: I do not believe it is. I have already told you why I do not think it is.
+
+Lord Ranger of Northwood: I know, but what should be done, then, if that is not the right approach?
+
+Professor Peter Coveney: You want a general resource that provides access across the patch. In some instances, people will want to make use of the entire machine doing complicated workflows of the sort that I described earlier. They can run one application that uses all of it. There will other people at different times who want to do something with mixed‑precision chips and things like that, and there will be AI and HPC for some other people.
+
+If you start making the system distributed and then invent reasons or barriers for use, you just run up against the sands, and dissipation and wastage of effort is the final result.
+
+Lord Ranger of Northwood: Why have we taken this decision?
+
+Professor Peter Coveney: That question came up earlier, if you remember. From what I know from insiders in DSIT and elsewhere, there is a disconnect between people with a technical understanding of what is going on with these capabilities and the message sent at political levels. It has been much easier to listen to—I do not want to call them “siren voices”—the voices saying, “AI has become transformational and we must do that” and to look at the HPC bit as a poor partner. The reality is that we need both of them working together to deliver AI as well as other bits and pieces.
+
+With the experience that I mentioned earlier, even if we semi get it right trying to do what we are now doing with the sequel to ARCHER2, I worry that we will just go on having these stops and starts. It was Mark Parsons earlier who said, “Let’s get this stuff into the furniture for the country because that is what we need as underpinning technology to make leaps and bounds”. Ultimately, it is the outcomes, in scientific terms, that we are actually trying to get to in this way.
+
+Dr Paul Calleja: As I see it, Hettie, as it is commonly called, the heterogeneous supercomputer, will be focused on inference in particular. It will be focused on novel inference silicon, not GPUs, from a UK supply chain. We have a large demand for inference. When people use AI for a business process, they are inferring. When the health service wants to use AI, it is inferring. We have a large need for inference. These chips will be very efficient, cost-effective and power efficient, for inference.
+
+We have two other machines in the UK, which will be Mark’s GPU machine and Simon’s GPU machine, that could as a policy decision—it is policy only—do what our friend Peter wants to do. How those machines can be used is not hard-coded; it is just policy.
+
+When we look at it in the main, we will have an inference-focused machine and we will have two large GPU machines that can do simulation training and anything you want.
+
+Lord Ranger of Northwood: We do have some flexibility.
+
+Dr Paul Calleja: Yes. Ultimately, what runs on Mark’s machine is just a policy decision. Mark could run simulation and AI, if he were told to. So could Simon. We have the architecture; we have the capabilities. It is just how we use them and how allocations are done.
+
+Lord Duncan of Springbank: We hope that the report that we write will be read by and, ideally, acted upon by government. If each of you were to give one recommendation that you would want to see featured strongly in the report, and understood and heeded by government, what would it be?
+
+Professor Peter Coveney: I was waiting to be asked for three at the end, but I am going to give you one of them.
+
+Lord Duncan of Springbank: I was just thinking in the interests of time, but, if you have three, my goodness, go on.
+
+The Chair: Give us three.
+
+Professor Peter Coveney: Very briefly, we have become well known for producing reports on things such as AI and HPC and unfortunately not delivering anything. There have been too many reports that are inconsequential.
+
+I really want is to see this inquiry, for example, producing outcomes, not just plans. I want it to find a way of getting an action plan in place, dare I say, by the end of January and implemented within a year. I do not mean finished. This is a 10-year plan that ensures that we do not keep having these conversations to justify the very fabric and basis of what we are trying to deliver.
+
+The central objective for me in all this is—it has been said by others before—that we end up producing world-leading, high-quality scientific, engineering and technological results. AI has to be regarded as a major application and methodology within the broad panoply of scientific computing infrastructure. Please let us not separate them into silos.
+
+Lastly, AI can do lots of things for the conventional HPC-er that are becoming more and more clear. At Supercomputing in Chicago in November, it was very interesting to hear how many scientists are talking about improving the efficiency of their code writing, porting and indeed outcomes through so-called agentic AI methods, et cetera, which enable you to assemble rather complicated workflows. It needs to be accessible for scientists as well as the AI community. I rest my case.
+
+Dr Richard Bailey: As many people have mentioned before, the first one would be having long-term predictable planning and funding routes through a multi-year life cycle. If they could be decoupled from the spending review process, that would give us greater certainty.
+
+From our point of view, we need to make sure that it is clear how that interacts with the UKRI baseline so that we do not have to make trade-offs in terms of what else we might support. We should also make sure that our new capabilities are adequately and sustainably funded in terms of both people support and software support. It is not just about buying the chips.
+
+The last one is, again, the point about the diversity of capabilities across the UK ecosystem. We have the NCR machines. They have various different chips. We have to make sure there is diversity and look at testbeds for new technologies. Different software codes perform better on different architectures. It is finding out what are the best areas for the UK to support in that.
+
+Dr Paul Calleja: First, it is about governance and decision-making. We are now in a good position. We have the UKRI DRI team, who have had 20 or 30 years’ experience doing this. We have a new BIST team in government who have government policy. We need to work out how we get both of those providing the right tension between government policy and scientific need. If we could create a structure around those, the decision-making would be good. That decision-making should then feed into a 10-year plan. We have the tensioning between government policy and scientific need. Getting those two tribes to work together productively would be great.
+
+We then need to enact a 10-year plan that has 10 times the funding that we are putting in now. To get the UK to be competitive with our international peers, we need 10x the spend. That money comes back with a return on investment of seven, eight or 10, as in those London Economics reports. We are not spending money; we are making money. That is the primary thing.
+
+The second thing that I would look at is how to have public-private partnerships, where we can deploy private equity in partnership. Government can crowd in significant private investment to this space because the public purse cannot sustain it all itself.
+
+The Chair: Thank you very much, Professor Coveney, Dr Bailey and Dr Calleja. This has been a very informative session. We are very grateful to you for having come to speak to us. Thank you very much. We are now closing the session.

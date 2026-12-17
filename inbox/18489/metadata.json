@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18489,
+  "activity_id": 39763,
+  "document_id": 317749,
+  "meeting_date": "2026-12-08",
+  "meeting_date_display": "8 December 2026",
+  "publication_date": "2026-12-14T13:32:27",
+  "title": "Children and Young People's Mental Health",
+  "committee": "Health and Social Care Committee / Education Committee",
+  "committees": [
+    {
+      "id": 81,
+      "name": "Health and Social Care Committee",
+      "house": "Commons"
+    },
+    {
+      "id": 203,
+      "name": "Education Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9627,
+      "title": "Children and Young People's Mental Health",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Minister for Early Education",
+      "organisation": "Department for Education"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Minister for Social Care and Mental Health",
+      "organisation": "Department of Health and Social Care"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Director for Mental Health & Learning Disabilities",
+      "organisation": "Department of Health and Social Care"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Deputy Director, Pupil Engagement, Activity and Enrichment Division",
+      "organisation": "Department for Education"
+    }
+  ],
+  "speaker_candidates": [
+    "Education Committee Members present",
+    "Health and Social Care Committee Members present",
+    "Chair",
+    "Paul Waugh",
+    "Alison McGovern",
+    "Matthew Hopkinson",
+    "Dr Broughton",
+    "Sureena Brackenridge",
+    "Caroline Voaden",
+    "Breakfast clubs have a key role, but so does wider enrichment",
+    "Layla Moran",
+    "Josh Fenton-Glynn",
+    "Manuela Perteghella",
+    "Joe Robertson",
+    "Dr Gardner",
+    "I would come back to the point I made earlier",
+    "Darren Paffey",
+    "Peter Swallow",
+    "Greg Smith"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18489/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18489",
+  "source_sha256": "6bbe2d0a691c301a38dc8bd1f595ca2f597bc76833f1375bfc8c2f6768f2bf44",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

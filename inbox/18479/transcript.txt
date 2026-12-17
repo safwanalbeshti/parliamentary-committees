@@ -1,0 +1,326 @@
+﻿
+
+
+
+
+
+
+Oral evidence - 08 Dec 2026
+
+Science and Technology Committee
+
+Uncorrected oral evidence: Future of UK compute in the age of AI
+
+Tuesday 8 December 2026
+
+10.15 am
+
+Watch the meeting
+
+Members present: Lord Mair (The Chair); Lord Duncan of Springbank; Baroness Jones of Whitchurch; Baroness Nicholson of Winterbourne; Lord Patel; Lord Ranger of Northwood; Lord Stern of Brentford; Lord Verjee; Lord Winston.
+
+Evidence Session No. 5 Heard in Public Questions 53 - 59
+
+Witnesses
+
+Professor Mark Parsons, Director of EPCC and Dean of Research Computing, University of Edinburgh; Professor Mark Wilkinson, Professor of Astrophysics and Director of DiRAC High-Performance Computing Facility, University of Leicester.
+
+USE OF THE TRANSCRIPT
+
+This is an uncorrected transcript of evidence taken in public and webcast on www.parliamentlive.tv.
+
+Any public use of, or reference to, the contents should make clear that neither Members nor witnesses have had the opportunity to correct the record. If in doubt as to the propriety of using the transcript, please contact the Clerk of the Committee.
+
+Members and witnesses are asked to send corrections to the Clerk of the Committee within 14 days of receipt.
+
+Examination of witnesses
+
+Professor Mark Parsons and Professor Mark Wilkinson.
+
+The Chair: Welcome to this morning’s session of the Science and Technology Committee, where we are conducting an inquiry on the future of UK compute in the age of AI. We are very pleased to have for this first session our two witnesses: Professor Mark Parsons, director of EPCC and dean of research computing at the University of Edinburgh; and Professor Mark Wilkinson, professor of astrophysics and director of the DiRAC high‑performance computing facility at the University of Leicester. You are both very welcome.
+
+I start by asking you both the same question, which you can perhaps answer when you introduce yourselves. You have both served as directors of large public sector high-performance computing facilities for a significant period. How have you seen the sector evolve over the last few years in particular? How is supply and demand for public compute changing? Professor Wilkinson, would you like to start?
+
+Professor Mark Wilkinson: Good morning, everyone. Thank you very much for the opportunity to speak to you today. I am director of the DiRAC HPC facility. We provide the computing and software engineering and training resources for the STFC theory community, which is astrophysics, cosmology and particle physics. I have been director of DiRAC since 2017. Prior to that, since the late 1990s, I have been a user of large-scale computing. I was a founding member of the IRIS consortium, another major computing facility, within STFC.
+
+Along with Mark, I led the UKRI supercomputing White Paper development in 2018 and 2019, and was lead editor of the UKRI science case for supercomputing in 2019 and 2020. I am currently a member of the UK advisory group for DRI—digital research infrastructure. Last year, I was the international chair of the National Astronomical Observatory of Japan when it did a review of its computing.
+
+To the question of how the sector has changed, demand has always been extremely high and has always exceeded supply in computational areas. Computing now underpins, in essence, all areas of research in all branches across UKRI and beyond. In order to maintain international leadership, we have to be leading in computing as well. At the moment, the unmet demand is far outstripping supply, and the rate at which the demand is increasing is outstripping the rate at which supply is increasing or will increase.
+
+The reason why we need more compute is, as I say, not a new thing. It is driven by wanting to do bigger and more precise calculations, either high resolution or including new processes to understand things better, or uncertainty quantification in order to make the outcomes of the simulations, and the calculations, actionable, so that you can get information that can be used to inform policy.
+
+We have always had a case where we plan in advance. The DiRAC HPC facility will work out what we need, and then we try to get the compute to match that. The key thing is that we cannot always get as much compute as we need, but we can innovate in order to use what compute we have as effectively as possible.
+
+As I say, demand has always been high. AI is interesting. It is driving a lot of extra demand in many ways, because there are new areas seeing the value of using large-scale computing. It is also helping us because it can make us more efficient in certain aspects of our calculations but, overall, the net effect is certainly that it is increasing the scale of what is required.
+
+AI gives us a big opportunity. As we will come on to later, it does not replace everything. It adds to everything and gives us huge opportunities, but it should not be seen as a replacement of everything that has gone before. There are opportunities to look at how best to use compute for both AI and the rest of science.
+
+The last thing that I would note is that price increases over the last few years have made everything harder, because we need more compute precisely at a time when compute is becoming increasingly expensive.
+
+Professor Mark Parsons: Hello, everyone. I am the director of EPCC and a professor of high-performance computing at the University of Edinburgh. I have been at EPCC since 1994. I was a programmer initially, and then commercial director for 15 years. I have been the director fully since 2015. EPCC is a large organisation with 150 staff and 160 postgraduate students. A year ago now, we were formally named the national supercomputing centre by the UK Government.
+
+I very much agree with what Mark has just said. We all see increased demand. Coupled with that, in EPCC, we have seen increased industry use, particularly over the last five or so years. There is a greater appreciation, in the key areas of both science and industry, of the value of modelling and simulation. Particularly in industry, it has always been used on a small scale. Industry is now trying to deal with much larger problems, but cannot do that in-house, so it has to come and use national research infrastructure to do it. Most of it is research rather than production-type uses, so understanding core problems.
+
+In terms of where we are and how things are changing, the UK has really been declining for at least the last 15 years. ARCHER1 ran for nine years from 2013, nearly all the way through to 2021. In reality, it should have been replaced in 2018; it was already an old system then. ARCHER2 came on board in 2021 and was always viewed as an interim system, but it has had to take a huge amount of load. As we know, it was shut down on 20 November. In fact, by this Wednesday, it will no longer be in the data centre. It has been fully removed by the supplier.
+
+Where we are in terms of supercomputing is that there is vast demand. Most of us view AI as an application of supercomputing, but with specific characteristics around data and usage patterns. We are also lucky that some research has been done around the economic impacts of supercomputing. There is a very good London Economics report that came out last year on the social, scientific and economic impacts of ARCHER2, which showed that it had £4.3 billion of benefits, including spillover impacts. If ARCHER2 had continued for another year, we would have had £853 million of economic benefits in the UK at a cost of £10.7 million, so I do not know why it was turned off a year early, I have to admit.
+
+The Chair: Thank you. Before we go on to the questions being asked by my colleagues on this committee, you have just been describing ARCHER2. Who took the decision to close it down?
+
+Professor Mark Parsons: That was a UKRI decision. It will, I presume, have been led by the senior responsible owner, and then have gone up into UKRI’s executive committee.
+
+The Chair: Are there any risks of that cliff-edge problem occurring again?
+
+Professor Mark Parsons: I hope that, in this session, we are going to come to ways that we can avoid that. If we proceed in the way that we are today, it will happen again and again, as it has done over the last 20 years, to be quite honest. This time is particularly bad. In the past, we have always kept systems running. We have not had a period without a national service before.
+
+Lord Duncan of Springbank: I have a suite of questions, but I just follow that up, as it segues into what I will ask. You have just described what is clearly a problem of intermittency. How is it possible that clever people in those organisations did not see the risks that you have just identified?
+
+Professor Mark Parsons: I think that they do. What we have fought, for many years, is a view within UKRI that supercomputing is very costly and an imposition rather than an opportunity for science. That is not held by the whole organisation at all, but it is viewed as a very expensive thing to do. That mindset does not exist in other countries such as Germany, France or Italy. We have a problem in the UK in that we do not value supercomputing enough.
+
+Lord Duncan of Springbank: It sounds like those in UKRI are not the right people to manage this. If that is a mindset that exists in the very body tasked with doing so, perhaps it is not the right body for doing so.
+
+Professor Mark Parsons: That was possibly the position in the past. I rather hope that the new chair, Ian Chapman, has a different view.
+
+Lord Duncan of Springbank: That is helpful. That allows me to segue into the questions that I really want to look at.
+
+Lord Stern of Brentford: Can I just follow up on that? There is a difference between buying a new one, which is very expensive, and keeping an existing one running for another year or two, which is not. As it happens, I am an economist, but I do not think that you need fantastic training in economics to know that it is doing a lot of productive activity and will not cost much to keep it going for another year. It is nice to have the numbers, but it is probably a no-brainer. To follow on from Lord Duncan’s question, if it was a no-brainer, how come it happened?
+
+Professor Mark Parsons: I honestly do not know. I tried very hard to keep it going. I raised £3.5 million from industry and ourselves, and I was hoping that that could be matched and that we would get close to the £10 million, but it was not wanted.
+
+Lord Duncan of Springbank: What did this cancellation really cost in terms of not only financial loss but missed opportunities? Can you quantify it exactly? Picking up on your earlier point, what lessons can we learn to avoid doing something that appears to be remarkably short-sighted again?
+
+Professor Mark Parsons: There are two sides to this discussion. Yes, you can run systems for longer, but what we always see is a sawtooth in performance. You buy a system, the performance is at a certain level, the technology moves on and the next system you buy will be significantly more powerful.
+
+If we had kept ARCHER2 going, as I said, the economic benefits would have been about £850 million, according to the London Economics work, at a cost of £10.7 million. The new system will have much higher economic benefits but, as you say, it costs much more to run. London Economics has now done a report for ARCHER1 and ARCHER2, and we should definitely continue to do this to understand the benefits of these infrastructures, because they are big investments for the country.
+
+Lord Duncan of Springbank: The cancellation would have had implications beyond the cost, for research and for academics. Can you give us your perspective on what that interruption would have meant for their work, whether their planned work or, indeed, the future scanning that they may have been unable to perform because it was not available?
+
+Professor Mark Parsons: Within UKRI there is the digital research and infrastructure team. It is at the top of UKRI rather than an individual research council. It has invested in six national compute resource systems. Those systems are picking up a considerable amount of the load of ARCHER2. If you sum up their numerical performance, it is about the same as ARCHER2 in aggregate, but you cannot run science across those systems; it has to be on a single system.
+
+The largest of those is my system, Cirrus. While it has 50% of the calculation power, it has only one-third of the memory, so the largest piece of science that we can run in the UK today, computationally, is one-third smaller than when we had ARCHER2. That is not good. It constrains our science and means that we are not computing properly.
+
+Lord Duncan of Springbank: Was that anticipated in the way that this was approached? Did somebody recognise that the memory would be such a limiting factor but none the less felt that this was the right way forward?
+
+Professor Mark Parsons: Yes, clearly.
+
+Professor Mark Wilkinson: We have a gap at the moment following the end of ARCHER2. ARCHER2 was for some of the research councils. There is also DiRAC, which supports the STFC community. STFC appreciates the importance of compute, so we have been keeping DiRAC going. We keep the systems running for as long as we need to. We would like to replace them a little bit more frequently, but the DiRAC systems are continuing. This is a case where the joining-up of the discussion would have been more valuable, because it could have been planned. We have large memory systems. We have four types of compute within DiRAC, designed around the types of workflows that we are supporting, and there are opportunities to do more joined-up working together.
+
+On your question about the impact on researchers, the big difficulty is that many of the projects that ARCHER and DiRAC support are long-term, multi-year projects, often with international collaborators. If you do not know whether there will be enough compute to do your research in a year’s time, the uncertainty means that it is difficult to plan the research and also makes the UK less attractive for the people involved.
+
+We are already seeing evidence of that. Why would you come to the UK when we stop and start projects and we have gaps? That is a huge risk for the future, because, while you can turn the compute on and off, once you have lost the people, that takes a generation to rebuild. In terms of the people who support ARCHER2, you cannot just say, “We don’t need you for a year. We will bring you on again in a year’s time”. We will also lose technical capability during these gaps.
+
+The last thing that I add is that there is another gap coming up. We have the end of ARCHER2, but the DiRAC systems are also old. We will be using UKRI services over the coming years. DiRAC has four systems that, together, are about the same size as ARCHER2, which means that there needs to be more capacity in the next two to three years, or else we will be facing this again almost immediately.
+
+Lord Duncan of Springbank: You are both here as experts in this area, and the consensus view from you is very clear. It sounds like your expert view was not taken when these decisions were made by the relevant authorities, or were they taking contrary positions that were equally valid but supersede your own views? I cannot work out how somebody in receipt of what you have just said could possibly have done what has been done.
+
+Professor Mark Parsons: I find the decision that was taken on ARCHER2 impossible to understand. As Mark said, 15 of my staff provided the ARCHER2 service. Their salaries from UKRI ended on 21 November. I have found other money to keep them on, ready for the next service in a year’s time, but there is no long-term planning. I am lucky that I have a big organisation and can find other projects for people to do over this year, but it shows a complete disregard for long-term investment in supercomputing in the UK.
+
+Lord Duncan of Springbank: I have a couple more questions—I am not going to hog the whole time here. You have already broadly outlined ARCHER2, but what did it do well? What should the next phase be to build upon the strengths that it revealed?
+
+Professor Mark Parsons: From the beginning of trying to bring an exascale system to the UK—in fact, this work predated ARCHER2 arriving—ARCHER2 has been an incredibly strong workhorse. It has had many users on it. It has had many projects. The challenge of having a very strong workhorse with many users is that it gets salami-sliced. The number of very large jobs in ARCHER2 has been quite small. The majority of the work has been medium-sized workloads using the performance of an area of the system, with maybe 10 jobs running on it at the same time.
+
+What we have lacked in the UK is a system of significant scale that can tackle problems that are not possible on smaller systems. We see programmes in the US, in Europe nowadays and in Japan that focus on these large-scale challenges. That is what we planned the exascale system to do from the beginning. We can do some small work, yes, but have a much greater focus on grand challenges, with these smaller NCR systems picking up more of the general workload that scientists have.
+
+Professor Mark Wilkinson: I would make two points. The first is greater investment in people as part of the project. We have had investment in ExCALIBUR, which was at the scale of about £50 million over five years. That was a software project. For the community centres of excellence that are coming in now, it is about £20 million over three years. The US was investing at the scale of billions in the people and software side of large-scale computing, six years ahead of when it deployed its exascale systems. In the UK, we have not invested enough in the people to be ready for these systems and to enable us to make the best use of them.
+
+The other thing is planning. We need much more long-term planning. We need stability in budgets. On the planning side, Japan deployed its big system in 2020, which will run for 10 years until 2030. Japan has already had the procurement to pick the vendor to deliver the 2030 one, and they now have five years to co-design it, so that it fits their purposes. We should be doing that in the UK, in my view.
+
+Lord Duncan of Springbank: Focusing again on the exascale question, concerns have been raised that the increased price of hardware means that it is unlikely to be exascale. Is that fair?
+
+Professor Mark Parsons: I will pick my words carefully, because we are in the middle of the procurement, with the final bids coming in in early January. I am very familiar with what has been happening in Europe, having done a lot of procurements as an adviser to EuroHPC. If you look back to 2024, we expected to get a system that was 1.2 to 1.3 exaflops. Given what has happened over the last two and a bit years, we will be lucky to get 50% of that within the budget that we have.
+
+The Chair: What is the reason for the increased price of the hardware?
+
+Professor Mark Parsons: Two things are happening. AI has driven a market that is different from anything that any of us who work in this area have seen before. The last time we went through a cycle of new memory technologies, far too many fabrication plants were built in Asia. Some of those plants never made money. This time, with the DDR5 memory, as it is called, a decision was made in Asia to more carefully plan the fabrication plants and, unfortunately, it did not take into account the explosion of AI. As a result, the world has ended up with too little memory supply.
+
+The memory providers are having a great time and are making vast profits, but those of us who are trying to do scientific computing, along with anybody who is trying to even deploy AI, be it commercial or academic, are suffering from these massive increases in the price, largely, of memory. We always see an increase in processor price from one generation to the next, because they are just more complex to make, take more time and are more difficult devices to manufacture, but this is something that we have never seen before, at all.
+
+Lord Stern of Brentford: Investment in supply is very much on the way, is it not?
+
+Professor Mark Parsons: Yes. Apparently, the first new memory fabs will come into supply in late 2027, with things improving through 2028.
+
+Lord Stern of Brentford: So there are real timing issues there about when you buy.
+
+Professor Mark Parsons: In truth, I do not think that the market will go down a lot until 2029 or 2030. When you speak to people in the industry, that is what they think.
+
+Lord Duncan of Springbank: This may sound like a strange question, but does it matter whether it is exascale? Are there other metrics that we should think about that would allow us to appreciate this in a different way?
+
+Professor Mark Parsons: Mark and I disagree on this.
+
+Lord Duncan of Springbank: That is even better.
+
+Professor Mark Wilkinson: I would argue that it does not. What matters is that it is as productive as it can be. The important thing is to decide what you want to achieve with the compute, and then do the best that you can within the available budget to deliver that. That may be having an exaflop of compute, but it may not be. It may be that, if your goal involves large datasets, you want to spend money on the data ecosystem around it. You may want to spend more money on the interconnect joining the compute together.
+
+To give one example, we have one of our DiRAC systems, Tursa, within Mark’s data centre at EPCC. It was deployed in 2021 for theoretical particle physics. It has 2021 GPUs, so A100s from Nvidia. The JUPITER system in Germany, which is an exaflop of compute, has brand new GPUs, so a lot more flops, but the same network, so the same amount of communication around the computer. For the workloads that we are supporting, you will get the same performance on both. You can do more of the jobs on JUPITER because it has more nodes, but you have nodes that are five or six times more expensive delivering the same science.
+
+I think we should be innovating on what we want to do and how we deliver it with the compute, rather than just consuming what is being offered on the exascale side. That is a big opportunity for the UK. Certainly in DiRAC, we have never had enough compute budget to buy the size of systems that we would like, so we have had to innovate as well. We buy the biggest that we can afford and then invest in people to get the extra uplift. It is possible to do that.
+
+Lord Duncan of Springbank: Professor Parsons, you might disagree with that.
+
+Professor Mark Parsons: While it is true that exascale itself is an arbitrary target, we want to live in a country that has scientific ambition. That target has led the US to have three exascale systems. China, we now know, has over 10, Germany has one, France has one and Japan will get one. It was almost an exaflop with the last system that it had. I have always pushed for exascale for the UK because we should have scientific ambition.
+
+The other key point, as I said earlier, is that supercomputing is not just about the number of sums and how quickly you can do them. It is about the size of the models that you can run. The system that we get as a result of our procurement may have the same size of total memory as ARCHER2. That means that, over a period of more than 10 years, we will not be able to do any bigger science in the UK, which is a disaster for our computational science.
+
+Lord Duncan of Springbank: I will merely observe that you are definitely a big draw today—you have the biggest audience that we have ever seen in this particular room.
+
+This question is a bit more technical, but one change happening in public sector compute is that older systems such as ARCHER2, which were built on CPUs, have been migrated to GPUs such as Isambard-AI and the Next National Supercomputing Service. What will it take to move users across from CPU to GPU-based facilities? Is this problem being taken seriously enough?
+
+Professor Mark Parsons: One thing that is helping us here is delay. There have been big GPU systems in Europe, small systems such as Tursa in the UK, and others. From an application point of view, we are in a much better position than we were five or six years ago. That is true. However, we still need proper investment in software and help to take those very specialist codes and move them so that they can use GPUs.
+
+Professor Mark Wilkinson: The problem has been recognised, but I do not think that this challenge has been taken seriously enough, because we need more investment in people to do this work. As well as the delay, AI is going to help, because you can use AI tools, but is not a magic wand. You still need skilled people to be able to take advantage of all the new compute.
+
+GPUs are not the only requirement. It is not the only type of compute, and there are always going to continue to be CPU and other types of compute. It is interesting that, at Supercomputing a couple of weeks ago, everyone was discussing the fact that it is not just GPUs any more, whereas, two years ago, everybody was saying, “GPUs are the only thing you will need”. That is because it is recognised that different types of compute suit different types of workloads. Now, because agentic AI is starting to demand CPUs, people are starting to say that CPUs are important again. We were politely pointing out that DiRAC has been saying that for the last 15 years.
+
+It is mixed. You need to work out what you are trying to achieve and then find the technology that supports it. The key thing is that we need to invest in the people and the software in order to exploit whatever is available, and, ideally, design the systems to reflect what we are trying to achieve.
+
+Professor Mark Parsons: The original announced exascale budget was just over £1 billion, £200 million of which was for a software programme, so we had a budget of very slightly over £800 million for the hardware. When the system was paused and then restarted, the revised budget was £750 million. I thought, “That’s great. We’ll be able to get a system identical to or better than what we originally planned”, but, in reality, because £70 million of that £750 million was put into a software programme, the £800 million budget is in fact £680 million, so we always knew that we were going to be a bit tight for budget. That takes in the hardware, the electricity, the people, et cetera.
+
+I have argued all along that, if UKRI recognised supercomputing as being central to its mission, it would simply fund this work through standard grant allocations. It should recognise the need to fund more computational science projects generally, not by adding specific budgets to what are, in effect, capital budgets.
+
+Lord Duncan of Springbank: Why do you think that it is doing that?
+
+Professor Mark Parsons: I still think that UKRI struggles to understand the importance of public compute to science in Britain today.
+
+Lord Duncan of Springbank: That is very helpful. Thank you. I will give somebody else a turn.
+
+Baroness Jones of Whitchurch: I want to carry on the theme of procurement with you both, because we are finding now that public sector organisations are competing internationally in one of the fiercest races in the world to gain those chips. Does the public sector have the skills and market experience to compete in that territory internationally? Are the business case processes that we have in the UK, and that you are bound by, as rapid and well-resourced as they need to be to keep pace? Are we losing out because we are public sector and do not have the agility that we would otherwise have?
+
+Professor Mark Parsons: I wrote the first exascale business case—Mark was involved in it as well—in 2019. We have been through many revisions of that case. In truth, the delays are not so much in writing a case. You can write a case quite quickly. You can do the economic, business and technical case quickly. It is the process after that to sign it off that slows things down. It can easily take you six months to get to the point where it has been signed off by the Cabinet Office or Treasury.
+
+The challenge that we have in the UK, to my mind, is that experts write a document, which is then reviewed by multiple and more important layers of government. Each of those layers knows less and less about the subject that it is reviewing. As a result, a whole load of delay is injected in as questions come back down the tree. I am sure that you must hear this in many ways.
+
+In truth, once the business case was signed off for the exascale system, we have moved relatively quickly to get the procurement running. One key challenge that we face, though, is that when we get to the point at which we are going to buy the system or go to the winning bidder and say, “You have won. Let’s sign the contract. Let’s order the system”, if we were to follow the normal process for that, it would take between four and six months to get approval.
+
+I know that the DRI programme director has been working really hard with procurement and someone from the complex transactions team in the Cabinet Office to squish that to 30 days. We know that, if we can achieve that, the vendors will be able to hold on to their pricing for 30 days. If we do not do that, we lose our pricing and will have to go through the whole game again. It is really complicated at the moment. Certainly, inside the procurement that we are running at the moment, it is understood. Whether we can pull it off is unclear.
+
+Lord Stern of Brentford: The Government’s 10-year plan will be published before Christmas. These are probably the last few hours to make a difference. Arguably, this should be a core element in a 10-year plan. Have you made that case?
+
+Professor Mark Parsons: I understand that BIST has made a case for a 10-year rolling investment in public compute. I have not seen that case; it is private to BIST, but this has gone into that plan, as I understand it.
+
+Lord Stern of Brentford: Did you contribute to that?
+
+Professor Mark Parsons: I did, yes. I did not see or edit the text, but I spoke to them at length about it.
+
+Lord Stern of Brentford: Do you live in hope?
+
+Professor Mark Parsons: I do live in hope, partly because it has been part of the original large-scale compute report, the compute review and its outcome, and all the work. It has now appeared three times in major public compute reports. You would hope that that means it gets put into the 10-year plan.
+
+Professor Mark Wilkinson: To go back to your question, we do have the experience and expertise to do good procurements, because many of us, including me and Mark, have been doing these for decades, so we know how to do this. We know how to do it quickly and efficiently.
+
+The challenges are, as Mark said, delays with business cases taking too long to be approved, plus arbitrary spending deadlines. The complete lack of flexibility on having to spend money by the end of March just complicates every process. It would be much better if we could get away from that to a long-term spending plan, which is gated and reviewed. You do not just give the money and walk away; there should be a long-term vision of where funding will be so that you can plan ahead and align procurements with markets and the technology that you are looking for. The rush to spend money at the end of March every year distorts things. On projects that are decadal, it just does not make any sense to have these deadlines. There needs to be some flexibility.
+
+To provide some evidence that we do have this expertise, even though the UK has not invested sufficiently in computing over the last decade, industry partners are still working with us. DiRAC has many industry partners. There are people in the audience from the industry sector here as well. Industry people still engage with the UK community because we have good people to work with. That is testament to how strong the community is, as well as how vital it is, because it is built not on the investment in computers but on the people who have supported it.
+
+Baroness Jones of Whitchurch: The chips market is, as I say, an international race. Do you see that other nations or companies are able to undercut you because we are a bit slow?
+
+Professor Mark Parsons: No, quite the opposite. In Europe, there are tremendous problems, where systems have been ordered, but the money has not been forthcoming on time and contracts have been cancelled. Everybody is in the same boat. At Supercomputing in Chicago two weeks ago, we were all discussing the huge difficulties in managing things.
+
+One thing to say is that, if you can place an order within 30 days of getting a quote for a price, the GPU manufacturers will stand by their price. They will not then change the price. The difficulty is that the memory people have been refusing to honour orders and selling the memory that they had allocated to you to somebody who wants to pay three times more. That is where the real difficulties lie at the moment.
+
+The vendors that we deal with are very open and will discuss with you the challenges that they have. You get the same story from all of them; it is not like they are colluding. They are having to operate in an extremely difficult commercial environment themselves.
+
+Lord Verjee: We have an unprecedented demand for compute. The price of chips often undergoes a boom-bust cycle. Is public procurement flexible enough to time these purchases? Do we have enough time to do so or have we missed the boat?
+
+As a follow-up to that, how valuable are international partnerships such as EuroHPC? Should we be pursuing these international partnerships much more closely? What would deeper association internationally give us, and should we be pursuing this?
+
+Professor Mark Wilkinson: On the question of whether public procurement is flexible enough to time the purchases, I would say that the answer is no. That has been a problem for a very long time, because we have not known when funding will come. What we would like to say is, “We have this requirement for compute. We know that the technology will be available in two years’ time, so we spend two years getting ready, and we know that we will have funding then to do the procurement”. But we have never been in that position. The longest that DiRAC has ever had to spend its money is 100 days, and we have done it in fewer, but we have never had more than a couple of months to do a full procurement. We have to do the planning in advance and have everything ready to go in the hope that money will arrive. Then you still have an end-of-year spending deadline, which gives you no flexibility if anything goes wrong.
+
+The issue for DiRAC—it was the same for ARCHER2, I think, and certainly is for the new system—is that the money is always extra money dropped in on top of the standing budgets. It really needs to be part of the core UKRI budget, but that needs to grow in order to accommodate this. If it was in a core budget, you would have an ability to move between financial years in a strategic way and therefore get around some of these issues.
+
+Professor Mark Parsons: The key is that we need to go to models that are employed elsewhere, in Europe, the US, et cetera, where there is this idea of a 10-year rolling plan and there is budget allocated in each year. You probably have two or three national supercomputing centres. There are three in Germany, for example, and each of them is at a different stage. One of them has a new system, one has a system that has been running for a while, and one has a system that is going to be replaced that year. There is just this continuous spend of money and investment, and cases do not need to be continuously remade.
+
+The case that we have to make each time for a computer in the UK asks the basic question, “What is that computer for, and why do we need it?” We need to get to a position where it is understood that this is an underpinning technology for science in the UK, so that we can continue.
+
+We need to think about how we fit into EuroHPC. I was really pleased when the UK became a participating country in EuroHPC. I was involved in setting it up with the sherpas. It has spent €10 billion over the last seven years and the last multiannual framework, and is now planning what it will do for the next seven years. I am on the INFRAG committee of EuroHPC, helping it think about that. That gives us access to resources that we do not have in the UK. I would like our national service to become part of the EuroHPC systems so that we are part of that community of systems, sharing knowledge, experience and resource. That would be a very powerful thing. I do not know whether that is on the cards, but it would be a very positive step forward for Britain’s relationship with Europe.
+
+Lord Stern of Brentford: As a follow-up on the boom and bust question, if you think of wheat markets, gas markets or just ordinary stocks, there are forward markets where you can buy. I understand that this market is quite complicated, but are there any forward markets?
+
+Professor Mark Parsons: There are certainly forward markets for electricity. We pre-buy electricity.
+
+Lord Stern of Brentford: I was thinking about the chips. I know about the electricity.
+
+Professor Mark Parsons: No, not at the moment. It is just too difficult. People will contact the big vendors and the big system integrators, place an order for 60,000 GPUs, but not ask what the price is. They just want the GPUs. That is the market that is operating at the moment.
+
+Professor Mark Wilkinson: On EuroHPC and international partnerships, they are very important and valuable—having access to the EuroHPC systems is excellent—but they are not a panacea and are not a replacement for UK investment in computing here, because what you want is to be able to offer something credible in collaborations internationally. If all we do is go to big international collaborations and say, “We don’t have enough compute in the UK; could we use your much bigger computers?” that is not a partnership. That is just us leveraging our connections. We want the UK to have credible compute, which we can then use in collaboration with others and say, “We have this kind of compute. You have that”, so that we can swap and both get more out of it.
+
+On the example of EuroHPC, I have talked to a lot of people across the community and, for some, it is extremely valuable. Many within the communities and within DiRAC do make use of it. Some of the ARCHER2 people have described it to me as “life-saving”. For other projects, it is not ideal. Not all EuroHPC systems are set up for projects that have a lot of data requirements. That is where no one system is ideal. It is a very important complement to what we have, but we still need greater investment here.
+
+We also need a national strategy. I know that we have a lot of strategies, but we should have a discussion about how best to engage with EuroHPC. What are we trying to achieve through the engagement so that we maximise target-specific areas that we want to invest in, which will complement what is happening in EuroHPC? In the context of a UKRI national plan on compute, we should look at where EuroHPC fits in and how we engage with it in the most strategically constructive way.
+
+Lord Verjee: Can we go to data centres in particular? To what extent do public compute facilities struggle with the same issues of getting grid connections and planning permissions that private companies do? What more could the Government do to join up the policy in this space?
+
+Professor Mark Parsons: EPCC operates its own data centre called the advanced computing facility, near Penicuik near Edinburgh. We created that facility in around 2003 and have gradually extended it from two computer rooms to three and, currently, to a fourth one. I was very lucky that EPCC was successful in bidding for city deal money in 2018, and I got money to build computer room 4.
+
+The university kindly funded—after I begged—a new 30-megawatt MVA power supply, in the knowledge that we were going to need that and I thought that it would take three or four years to get it in place. We had that in place from late 2023, but that was university-funded, not funded by anybody externally at all.
+
+I am lucky that I had the support of the University of Edinburgh in that, but it does not seem correct that it is me working with my vice-chancellor to say that we should do this, rather than having long-term UKRI and government-driven strategy and planning around where we need the power, when we need it and what sites we should be extending. The number of large research data centre sites in the UK is really small; there has never been any long-term planning around that at all.
+
+Lord Patel: Good morning and thank you for your assistance today. I am sorry that I am not there in person, but I value your comments. As usually happens, much of the discussion that has been going on covers some of my questions. You started with Lord Stern asking about a long-term strategy. Does the UK have a credible—I emphasise the word “credible”—compute strategy for the public sector?
+
+Professor Mark Wilkinson: When the future of compute review and the UK compute road map were published, a lot of us were very optimistic because they were both very well-thought-out documents. They talk about a lot of the things that we have talked about today, such as designing the services around what we need to deliver and what outcomes we are looking for, rather than just arbitrarily spending.
+
+We were optimistic. We need to see that happen in practice, and that would give me some reassurance that it is not just going to be a repetition of what has happened before. We need systematic planning and to look at what has been done in the initial investments in the DRI and where the gaps are. We need to look at the requirements and outcomes that we are trying to deliver, and see what is missing. That work has not yet started, and it really is long overdue.
+
+Lord Patel: You do not sound that confident.
+
+Professor Mark Wilkinson: If the road map were implemented as written, it would be very good. The challenge is that, without a long-term budget associated with it, it is always going to be done in fits and starts, and everything is taking longer to kick off than we would have hoped. As I say, data is now absolutely central for AI, and has always been central for compute and simulation. That is not yet part of the DRI in any real way. That investment is coming. The investment in people is about to start but, as we have said, in other countries, you invest in the people five or six years ahead of time. We cannot go back in time and do that, but we should really be ramping that up very significantly and quickly.
+
+I am always optimistic. We are at the point where we can still fix this. If the problems in terms of funding and gaps in provision that we have discussed today mean that we lose the technical staff and the researchers, it is over and we are done for a decade at least. It will be very hard to repair that. DiRAC has been running for 15 years, and it has taken us a long time to build up that community. The community is very strong right across the UK, but I would say that it is also fragile. With so many contracts that end in March, and no further funding being available for possibly another year, there is a lot of uncertainty in the community. That is a real risk.
+
+Professor Mark Parsons: We have a strategy, but it has not been implemented. Bits of it have had announcements and things moving forward, but we have not moved to this 10-year rolling strategy. In the UK, we continuously muddle the ideas of process and progress. Process is important, but does not equal progress. As far as I can see, what has been happening recently inside government is that we have gone back to another round of the Treasury asking, “Do we need to do this?”, but all these reports have said repeatedly, “Yes, we do”. At some point, BIST must be given the opportunity to properly implement the plans that have been put in each of these three key documents over the last five or six years.
+
+Lord Patel: How have other countries approached public sector compute?
+
+Professor Mark Parsons: It varies. There are three national supercomputing centres in Germany. The Government made them form a single organisation a few years ago, because they were sick and tired of them bickering. That single organisation goes to the Government and asks for money. A multiannual plan is put together for when each of them is going to get its next big system. It runs very smoothly. The money is given to the centres. They procure their systems with governance from the Government. It just seems to work. There is a similar model in the US, but it can be more up and down. It tends to be more focused on very large investments in the US.
+
+The mode of procurement that we use in the UK in particular is just very unusual, where UKRI quite often procures the very largest systems. That does not happen anywhere else in the world.
+
+Professor Mark Wilkinson: Another example, as I gave earlier, is the case of Japan. The way that it has structured its large-scale procurement is that, very well in advance of when it is going to deploy, it starts a funded co-design process. All the co-design work that has been done in the UK is, in essence, the community coming together and working in the hope that funding will become available.
+
+Japan put hundreds of millions into the process that led up to the procurement last year, and there is now a five-year programme, working with industry partners to develop the system. That gives a level of security, because, with five years’ warning about what the new system will look like, people can start preparing their software ahead of time, and it makes everything much more planned. There are still gateways on the way; if they take a completely wrong turn, there are opportunities to bring them back on track, but there is a way to get from A to B and the funding is already there.
+
+I pick up on one thing that Mark said that is really worth emphasising. The concern with both the road map and the future compute review was that there were many recommendations, including a couple that we thought were the ones that would be focused on, and that is what has happened.
+
+The large investments in large compute are the things that have been focused on. What you need is a body that will deliver the whole programme, because a whole programme is what is needed. It is not just about the big computers. It is about the people, the software, and the intermediate-scale systems, as well as the larger ones. All of that is what works together to deliver a vibrant research ecosystem. If you focus just on a couple of large things, you will not get as much out.
+
+Lord Patel: The points that both of you just made were those made by the 2023 independent review of compute. Did we not learn anything from that review?
+
+Professor Mark Parsons: No. I do not think that we have learned anything over the last 20 years, to be quite honest. Where we are today has happened on many occasions before.
+
+Lord Stern of Brentford: We will have to be efficient on this because we are running out of time, but my question is about the allocation of what we have. Could you comment on what you see as appropriate criteria for allocating between different kinds of researchers, projects and start-ups? At the same time, could you give your view on how far AI, with all its importance, might be squeezing out other things, such physics and chemistry, which are also very important? What are the criteria and how are they working?
+
+Professor Mark Parsons: We are very good at allocation in the UK. It is done very fairly. If you are a scientist, when you put in a research grant application, you can tick a box to say that you will need national supercomputing time. You are then allocated time based on your needs. There is as a technical assessment of how much you want and how much there is to give. It is a precious and limited resource, so people never get all that they ask for. You can also apply separately and just say, “I have a good idea. I would like the time to do this”. Again, that is done on scientific merit.
+
+I have always hoped that we would support British industry more in these systems, but not for production use. Industry does a huge amount of industrial research. If industry can propose and argue at the same level of scientific quality for its research, it should be allowed to use a certain proportion of the system for the good of our economy. I have always hoped that the next national service would have 20% ring-fenced for industry, not for production use, but to do industrial research. I do not know whether that will happen.
+
+Professor Mark Wilkinson: I agree. We are very good at this in the UK. Excellence, whether in research or innovation, should be the criterion by which it is decided whether people get the time. The big challenge is that, when the systems are heavily oversubscribed, there needs to be a lot of thought given to how you will allocate.
+
+My concern is that, while some of the approaches that we used for ARCHER2 will translate on to the new system, some will not. Opening it up to all of UKRI and allowing anybody to ask for time in any grant is great, but you need a way to manage demand. There is not enough and users will be asking for an awful lot more than is available. Without any gatekeeping to manage that, which can be done through a more controlled process, it can be very difficult.
+
+On AIRR, the Government want to be able to have access on demand. There are technical solutions that we need to explore, where you do not need to have a ring-fenced bit sitting idle and waiting for somebody to come along. You can have users that are running but have been told, “You run but, if the Government want to do something important today, your job will be killed”. Everyone would accept that, and it is technically possible. It is just about having these discussions.
+
+For me, it is all about asking, “How much demand are you expecting and what are you trying to achieve with the system?” We have many ways of allocating that we have tried and tested in different communities. You pick the set of allocation processes that will give you the outcomes that you want. You build in a little bit of flexibility because things change.
+
+To come to your second question, that is where AI is changing things. For me, there is a concern that AI is taking all the funding or means that there is not enough money in compute for others. As we said earlier in the discussion, AI is just another tool that we can use as part of the science research that is done on large-scale computing. It is an extremely powerful tool; none the less, it is just another way of delivering the outcomes that we want. The risk of AI pushing other things out is a policy risk. AI is becoming and will be part of everything, but does not replace anything. We just need to make sure that the policies allow all the bits that we need to keep science going in the AI age to be supported.
+
+For example, the AIRR systems are exclusively for AI, which means simulation workloads cannot run on them. To me, that is a distinction that a number of countries have made, and most countries are now moving away from. We need an ecosystem where, if the AIRR system is the right thing for a simulation, and that simulation is valuable, it should be possible to use the AIRR system. It is not that AI somehow has a particular form of compute that only AI can use, so it all comes down to policy.
+
+Lord Stern of Brentford: I take the point that AI is an instrument that has applications everywhere, but research in AI itself is an important activity.
+
+Professor Mark Parsons: There is a clear distinction in the UK. The next national supercomputer specifically has always said that it will not focus on AI. People may use AI in some AI for science-type applications on it, but it is focused on modelling and simulation, with AI perhaps assisting. The AIRR systems, such as those at Bristol and Cambridge, are focused specifically on AI, so, if you are going to do research into AI, you should be going on to those systems.
+
+The Chair: I have a final question for both of you. As you know, our inquiries ultimately make conclusions and recommendations to the Government. What would each of you rank as your top three recommendations to the Government to improve their policies in so far as they relate to publicly available compute?
+
+Professor Mark Parsons: Fundamentally, we in the UK need to recognise that public, large-scale compute is an opportunity for science and innovation, not an imposition on somebody’s budget. It is fundamental to a key part of our science that we do, and we should be world-leading. We are the UK; we do world-leading science and we need to give our scientists world-leading tools.
+
+Secondly, we need to rethink the business case process. My favourite slogan, “Process does not equal progress”, is true. We need to think about how a process of business cases and approvals has come to block so many things and does not fit with the speed at which we need to move here.
+
+Finally, as we have discussed many times this morning, we need this 10-year rolling plan. We need an annual allocation. We need people who understand this area to be allowed, with governance, to spend it for the benefit of science and industry in the UK.
+
+Professor Mark Wilkinson: My top one would be that we make sure that we have the road map and delivery under the control of a body that can deliver not just some but all parts of it, so that that body has stable and long-term funding, as Professor Parsons said. That means having a budget that reflects the importance of compute and the whole ecosystem for UK science and innovation.
+
+The prioritisation of investment in people is really key. Rather than always focusing on large compute and then investing in people when you have done that, it is about planning it carefully and remembering that the people and the data are where the real value sits within the ecosystem. The compute is the tool that you use to get the outputs.
+
+Lastly, we have an opportunity. We will not have the biggest budgets unless they want to provide them, which is fine. Without the biggest budgets, we should innovate, and investing in that innovation so that we can deliver as much as we can within the available budgets is where there is a real opportunity. We should innovate rather than just being consumers of what is out there.
+
+The Chair: Thank you both, Professor Parsons and Professor Wilkinson. You have been very helpful to us in this session. We appreciate it very much. Thank you.

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18465,
+  "activity_id": 39854,
+  "document_id": 317455,
+  "meeting_date": "2026-12-07",
+  "meeting_date_display": "7 December 2026",
+  "publication_date": "2026-12-10T14:50:14",
+  "title": "Scrutiny of the draft National Policy Statement for Data Centres",
+  "committee": "National Policy Statement for Data Centres Committee",
+  "committees": [
+    {
+      "id": 862,
+      "name": "National Policy Statement for Data Centres Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10161,
+      "title": "Scrutiny of the draft National Policy Statement for Data Centres",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [],
+  "speaker_candidates": [
+    "Chair",
+    "Sam Robinson",
+    "Steen Stewart",
+    "Matthew Evans",
+    "Helena Dollimore",
+    "Dan Aldridge",
+    "Ruth Jones",
+    "The other bit is",
+    "Ben Goldsborough",
+    "Mike Reader",
+    "Henry Tufnell",
+    "Lizzi Collinge",
+    "Blake Stephenson",
+    "Andrew Cooper"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18465/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18465",
+  "source_sha256": "17c26facc4f0b47426341646d3a62d2d2a7d2a56cd91f6d7ef358e3e0e6027b6",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

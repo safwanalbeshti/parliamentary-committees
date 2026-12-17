@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18491,
+  "activity_id": 39949,
+  "document_id": 317787,
+  "meeting_date": "2026-12-09",
+  "meeting_date_display": "9 December 2026",
+  "publication_date": "2026-12-14T16:17:26",
+  "title": "Bank of England monetary policy independence at 30: Still fit for purpose?",
+  "committee": "Treasury Committee",
+  "committees": [
+    {
+      "id": 158,
+      "name": "Treasury Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10009,
+      "title": "Bank of England monetary policy independence at 30: Still fit for purpose?",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Dr David Aikman",
+      "role": "Director",
+      "organisation": "NIESR"
+    },
+    {
+      "name": "Professor Jo Michell",
+      "role": "Professor of Economics",
+      "organisation": "UWE Bristol"
+    },
+    {
+      "name": "Dr Katharine Neiss",
+      "role": "Deputy Head of Global Economics and Chief European Economist",
+      "organisation": "PGIM Credit"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Dr Neiss",
+    "John Glen",
+    "Professor Michell",
+    "Dr Aikman",
+    "Jim Dickson",
+    "Dame Harriett Baldwin",
+    "Catherine West",
+    "Seema Malhotra"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18491/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18491",
+  "source_sha256": "3ba2f6a7a63b0f9e142da2c370dae33f35eae07db50520ad3acd513b0a1e4a98",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

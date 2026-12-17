@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18476,
+  "activity_id": 39961,
+  "document_id": 317594,
+  "meeting_date": "",
+  "meeting_date_display": "",
+  "publication_date": "2026-12-11T14:53:58",
+  "title": "Regulatory sandboxes in financial services",
+  "committee": "Financial Services Regulation Committee",
+  "committees": [
+    {
+      "id": 697,
+      "name": "Financial Services Regulation Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10006,
+      "title": "Regulatory sandboxes in financial services",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Sarah Breeden",
+      "role": "Deputy Governor for Financial Stability",
+      "organisation": "Bank of England"
+    },
+    {
+      "name": "Sasha Mills",
+      "role": "Executive Director of Financial Market Infrastructure",
+      "organisation": "Bank of England"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "Sarah Breeden",
+    "Sasha Mills",
+    "Lord Hollick",
+    "Lord Eatwell",
+    "Baroness Bowles of Berkhamsted",
+    "Lord Turnbull",
+    "Lord Lilley",
+    "Lord Griffiths of Fforestfach",
+    "Lord Vaux of Harrowden",
+    "Baroness Donaghy",
+    "Lord Smith of Kelvin"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18476/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18476",
+  "source_sha256": "34a86301b25e530c8503d258951364b66c90c08f094435a0e9dac92626c07d74",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

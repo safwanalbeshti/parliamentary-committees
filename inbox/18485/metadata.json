@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18485,
+  "activity_id": 39890,
+  "document_id": 317616,
+  "meeting_date": "2026-12-08",
+  "meeting_date_display": "8 December 2026",
+  "publication_date": "2026-12-11T16:26:25",
+  "title": "UK export support services",
+  "committee": "Business, Innovation, Science and Trade Committee",
+  "committees": [
+    {
+      "id": 365,
+      "name": "Business, Innovation, Science and Trade Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10032,
+      "title": "UK export support services",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Minister for Trade",
+      "organisation": "Department for Business, Innovation, Science and Trade"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Chief Executive Officer",
+      "organisation": "UK Export Finance"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Director General, Domestic and International Markets and Exports",
+      "organisation": "Department for Business, Innovation, Science and Trade"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Lord Sarwar",
+    "Charlie Maynard",
+    "Isobel Stephen",
+    "Dan Aldridge",
+    "Saqib Bhatti",
+    "Mr Reynolds",
+    "Nesil Caliskan",
+    "Tim Reid"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18485/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18485",
+  "source_sha256": "2f20418ce4e5c16c6c446cb27ea4f2f8c2e9da4d266b3a6edfe9a9b2d6ed8652",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

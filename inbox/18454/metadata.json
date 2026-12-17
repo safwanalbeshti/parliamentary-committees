@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18454,
+  "activity_id": 39229,
+  "document_id": 317977,
+  "meeting_date": "2026-12-09",
+  "meeting_date_display": "9 December 2026",
+  "publication_date": "2026-12-10T09:21:29",
+  "title": "The work of the department",
+  "committee": "Scottish Affairs Committee",
+  "committees": [
+    {
+      "id": 136,
+      "name": "Scottish Affairs Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 8618,
+      "title": "The work of the department",
+      "type": "Non-inquiry session"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Secretary of State for Scotland",
+      "organisation": "Scotland Office"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Director",
+      "organisation": "Scotland Office"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Parliamentary Under-Secretary of State",
+      "organisation": "Scotland Office"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Fiona Mettam",
+    "Mr Alexander",
+    "Melanie Ward",
+    "John Cooper",
+    "Mr MacDonald",
+    "Douglas McAllister",
+    "Kirsteen Sullivan",
+    "Dave Doogan",
+    "Douglas Lumsden",
+    "In that sense, it is a genuine offer"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18454/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18454",
+  "source_sha256": "75ae23a8def04dfdf38bb437ce0b0f27a65bb64e315b2d44c3688637de0d1267",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

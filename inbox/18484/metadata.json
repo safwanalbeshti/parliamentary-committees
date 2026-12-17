@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18484,
+  "activity_id": 39889,
+  "document_id": 317614,
+  "meeting_date": "2026-12-08",
+  "meeting_date_display": "8 December 2026",
+  "publication_date": "2026-12-11T16:24:20",
+  "title": "UK export support services",
+  "committee": "Business, Innovation, Science and Trade Committee",
+  "committees": [
+    {
+      "id": 365,
+      "name": "Business, Innovation, Science and Trade Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10032,
+      "title": "UK export support services",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "His Majesty's Trade Commissioner for Asia Pacific",
+      "organisation": "Department for Business, Innovation, Science and Trade"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "His Majesty's Deputy Trade Commissioner for North America",
+      "organisation": "Department for Business, Innovation, Science and Trade"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "His Majesty's Deputy Trade Commissioner for South Asia",
+      "organisation": "Department for Business, Innovation, Science and Trade"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "His Majesty's Trade Commissioner for Europe",
+      "organisation": "Department for Business, Innovation, Science and Trade"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Martin Kent",
+    "Ceri Morgan",
+    "Alan Gogbashian",
+    "Jaya Choraria",
+    "Mr Reynolds",
+    "Charlie Maynard",
+    "Dan Aldridge",
+    "Saqib Bhatti"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18484/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18484",
+  "source_sha256": "c72c1844f081117d32acf659cd22e09351c234624fc621a9d52fd84cbd4d8c9c",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

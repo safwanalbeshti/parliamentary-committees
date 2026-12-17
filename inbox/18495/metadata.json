@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18495,
+  "activity_id": 39232,
+  "document_id": 317972,
+  "meeting_date": "2026-12-14",
+  "meeting_date_display": "14 December 2026",
+  "publication_date": "2026-12-15T14:40:23",
+  "title": "One-off: Edinburgh & Glasgow Fires",
+  "committee": "Scottish Affairs Committee",
+  "committees": [
+    {
+      "id": 136,
+      "name": "Scottish Affairs Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10057,
+      "title": "One-off: Edinburgh & Glasgow Fires",
+      "type": "Non-inquiry session"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Director",
+      "organisation": "Glasgow School of Art"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Director",
+      "organisation": "Edinburgh World Heritage"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Director",
+      "organisation": "Glasgow City Heritage Trust"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Niall Murphy",
+    "Professor Macbeth",
+    "Terry Levinthal",
+    "Douglas Lumsden",
+    "Maureen Burke",
+    "Susan Murray",
+    "Kenneth Stevenson",
+    "I have heard of other situations",
+    "The problem there is the class use"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18495/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18495",
+  "source_sha256": "c957a09bb24e26c5fd78f696aee52f655181dc3ff2507cf53db3ecb98914e588",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18455,
+  "activity_id": 40018,
+  "document_id": 317394,
+  "meeting_date": "2026-12-09",
+  "meeting_date_display": "9 December 2026",
+  "publication_date": "2026-12-10T09:22:16",
+  "title": "The dual role of the Lord Advocate",
+  "committee": "Scottish Affairs Committee",
+  "committees": [
+    {
+      "id": 136,
+      "name": "Scottish Affairs Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9993,
+      "title": "The dual role of the Lord Advocate",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Advocate General for Scotland",
+      "organisation": "Office of the Advocate General for Scotland"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Interim Director",
+      "organisation": "Office of the Advocate General for Scotland"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Jim Gaughan",
+    "Baroness Smith",
+    "Douglas Lumsden",
+    "Kirsteen Sullivan",
+    "Mr MacDonald",
+    "Douglas McAllister"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18455/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18455",
+  "source_sha256": "80cee31f19255b5307c6264587ded0f87af63e77bcb3a00892d53f6c8965e2b0",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18478,
+  "activity_id": 39470,
+  "document_id": 317600,
+  "meeting_date": "2026-12-09",
+  "meeting_date_display": "9 December 2026",
+  "publication_date": "2026-12-11T15:05:49",
+  "title": "Children’s social care",
+  "committee": "Public Services Committee",
+  "committees": [
+    {
+      "id": 430,
+      "name": "Public Services Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10001,
+      "title": "Children’s social care",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Director",
+      "organisation": "The Lighthouse Pedagogy Trust"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Chair",
+      "organisation": "British Association of Social Workers England"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Deputy Director",
+      "organisation": "Research in Practice"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "Emmanuel Akpan-Inwang",
+    "Shantel Thomas",
+    "Dr Susannah Bowyer",
+    "Baroness Watkins of Tavistock",
+    "Lord Mohammed of Tinsley",
+    "Lord Barber of Chittlehampton",
+    "Baroness Redfern",
+    "Baroness Nichols of Selby",
+    "There is a whole lot of evidence around learning transfer",
+    "Baroness Hollins",
+    "Susannah Bowyer",
+    "Baroness Shawcross-Wolfson",
+    "Lord Johnson of Marylebone"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18478/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18478",
+  "source_sha256": "a1957e5c7cce9276374c5f37ea7eaa1a8581bad246d6be3abff6bb6ac7caab92",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

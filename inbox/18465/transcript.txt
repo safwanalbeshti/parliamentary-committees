@@ -1,0 +1,342 @@
+﻿
+
+
+
+
+
+
+Oral evidence - 07 Dec 2026
+
+National Policy Statement for Data Centres Committee
+
+Oral evidence: Scrutiny of the draft National Policy Statement for Data Centres, HC 867
+
+Monday 7 December 2026
+
+Ordered by the House of Commons to be published on 7 December 2026.
+
+Watch the meeting
+
+Members present: Mr Toby Perkins (Chair); Dan Aldridge; Lizzi Collinge; Andrew Cooper; Helena Dollimore; Ben Goldsborough; Ruth Jones; Dame Chi Onwurah; Mike Reader; Blake Stephenson; Henry Tufnell.
+
+Questions 1 – 46
+
+Witnesses
+
+I: Matthew Evans, Chief Operating Officer, TechUK ; Sam Robinson, Head of AI, Social Market Foundation; and Steen Stewart, Senior Advisory Consultant, Crown Hosting Framework Authority.
+
+Examination of witnesses
+
+Witnesses: Matthew Evans, Sam Robinson and Steen Stewart.
+
+Chair: Welcome, everyone, to the very first meeting of this new National Policy Statement Committee. I am pleased to say that we will be looking at this issue as a cross-party panel, and we are also a cross-Select Committee panel—there are members of seven different Committees who are looking at the issue of the National Policy Statement for Data Centres.
+
+The Committee was set up by the House to scrutinise the Government’s draft policy on nationally significant hyperscale data centre infrastructure, and we will be exploring whether the proposed policy is fit for purpose and whether it balances economic, environmental and community considerations in the appropriate way. Alongside our oral evidence sessions, we have a live call for written evidence; it is on our website until 21 December, so anyone watching these sessions who would like to contribute to that would be welcome to do so. We will also be launching a survey to seek the general public’s views on the draft National Policy Statement.
+
+Today we will have an overview panel with our first set of witnesses and then move to a discussion on energy with our second panel. I will start by thanking our opening panel very much. I will invite you, starting with Mr Robinson, to introduce yourselves and your organisation. In doing so, please give a quick 30 to 60-second introduction to your sense of where this NPS has got to in general terms on the issues it is seeking to address; we will then get into more detail.
+
+Sam Robinson: Good afternoon, everyone. My name is Sam Robinson. I am the head of AI at the Social Market Foundation; we are an independent cross-party think-tank, and our work on AI and tech policy, which I lead, has included papers on powering data centres in the UK. We have also touched on issues around digital sovereignty and data.
+
+As to where we are on the NPS debate, in a nutshell, I would stress that data centres are a nationally significant issue. They are not just for AI but a backbone of the wider digital economy as well, whether that is online shopping, Oyster cards or social media—they are used beyond AI. I would be broadly supportive of the direction that the NPS is taking, but there are a few details that need ironing out around designations for strategic data centres and some other issues that I am sure we will touch on. I will leave it there for now.
+
+Chair: Thank you very much. Mr Stewart?
+
+Steen Stewart: Good afternoon, I am Steen Stewart, and I work for GCA. I am the senior technical adviser on the Crown Hosting framework, which supplies data centre environments to about 130 different public sector entities. My views on the NPS at the minute are that it has a purpose and is worth while; data centres, to echo Mr Robinson, are critical to modern life and they are not going away. I think that the NPS aids in hopefully enabling them in future.
+
+Chair: Thank you very much. Mr Evans?
+
+Matthew Evans: Thank you for having me. My name is Matt Evans, and I am the chief operating officer at TechUK, a trade association that represents the UK tech sector. We represent over 1,200 companies; about 650 to 700 of those are SMEs and the rest are mid-scaling or large multinational corporates. Within that membership we also represent nearly all of the colocation and data centre operators in the UK market.
+
+In terms of the NPS, to echo my fellow witnesses, data centres are critical to the way that we all live: they drive growth and are an engine for reindustrialisation. The NPS provides a lot of what the sector has been calling for, but there are certainly some details—including the strategic designation point and some of the subjective tests such as upward pressure on energy prices—and definitions that need to be worked out. But we think that this is broadly a positive step forward.
+
+Chair: From your perspective and the perspective of your members, is the general approach of having a national policy for something that is considered of national importance—rather than leaving that to be decided in local areas—an approach that you support?
+
+Matthew Evans: Is it, but we should be careful to delineate the appetite to go down the NSIP route and using the NPS. This is going to be a marginal route for data centres and most operators, some of which may qualify as strategic in the over 100 MW area, may still choose to go down the local planning route, because ultimately we know that we are going to be custodians in the community and present in the community for many decades, and the consultative process with the community is really important. While this is a good avenue and a positive route, we should not overplay the impact it will have.
+
+Chair: When you describe it as marginal, do you mean it will not be the route for the vast majority of data centres?
+
+Matthew Evans: Correct.
+
+Chair: I am glad I understood you on that. Mr Robinson, the draft NPS states that, “Data centres are critical infrastructure for the modern economy”, as you have already pointed out, and that, “their importance will only increase as AI adoption accelerates.” The Government describe the creation of sufficient domestic capacity as “an economic and a national security priority.” What do you make of the Government’s assessment of the need?
+
+Sam Robinson: I think that is broadly in line with my understanding. From a technical standpoint, it is possible to use data centre capacity abroad, unless you have a latency-sensitive workload, for example for finance or semi-autonomous vehicles. Having said that, there are several good economic and strategic reasons to host in the UK, one of which is the economic benefit, which we touched on at the start of the session. As AI capabilities advance, there is increasingly an angle around resilience and ensuring that we have sufficient capability to address the demands from AI workloads and the digital economy.
+
+We currently have about 2 GW of data centre capacity in the UK, not all of which is AI specialised—it is general purpose compute capacity. The Government reckon we need to get that up to about 6 GW of capacity by 2030. Based on my reading of the current pipeline and the evidence, we are not on track to achieve that, or it will at least be a stretch. For those reasons, there are good reasons to have data centres in the UK, and we have a challenge to keep pace with the targets that the Government are envisaging for that build-out.
+
+Chair: When you talk about that 6 GW need, many people might say, “Well, I appreciate what I have got so far, but do we need more?” Is that 6 GW going to radically expand what we have got, or is that just keeping pace with current demands?
+
+Sam Robinson: Demand for digital services has been increasing for some time. I do not have precise numbers to hand, but the amount of digital information being created has been rising, even before you account for AI inference or AI services. You have a tight market, where data centres are racing to address that digital demand. Based on trends we are seeing with AI, we can expect that to continue.
+
+Chair: Mr Evans, you mentioned a moment ago that this NPS is looking around the margins in terms of all the data centre applications we are likely to get. How big is an in-excess-of 100 MW data centre in comparison with most of what we have in the UK at the moment?
+
+Matthew Evans: A 100 MW data centre is significant. As Sam has just said, we currently have 2 GW. A 100 MW data centre would be a decimal point on that, so you would be talking about a significant facility, which is why I think the Government have probably decided that that is the threshold for strategic. I think there are also other NPS frameworks around solar and some onshore wind farms that come in at that threshold, which is why there is some comparison between the two.
+
+On the demand point that Sam talked about just now, there are a couple of statistics worth bearing in mind. At the moment, the London cloud market has vacancy rates of around 5% to 8%. Those are pretty much historic lows in terms of the capacity that exists. London is quite a good barometer. It is where most of the UK data centre market is at the moment. That will change over time, but for the moment that is the case.
+
+Essentially, that means that as data centres are coming online, their capacity is being taken. We need data centres because we, as users in the economy, and ultimately our public sector, are using more and more of that capacity.
+
+The Government’s own announcement a couple of weeks ago around the national cloud infrastructure programme stated that only 60% of Government services are cloud-enabled. The other 40% is often legacy, so it is harder to shift. But that is ultimately an indicator of where we are going, and that is without overlaying AI on to that. That is purely on the cloud market rather than AI enablement.
+
+For us, 6 GW is a good target to aim for. It is concerning that we agree with Sam that we are off beam at the moment to meet 6 GW.
+
+Helena Dollimore: Welcome to our panellists. I want to ask about the domestic capability and the national security side of this national policy framework. There is a lot of discussion about the need for data centres, for data sovereignty and for having this infrastructure in the UK. Can each of you comment on that?
+
+Matthew Evans: Compute is fundamental to our sovereignty and security as a nation, as well as our growth. There are comparisons that you can make between power generation during the industrial revolution, and compute infrastructure and capacity during the digital revolution, and the revolution that we are now in, which is probably the AI revolution.
+
+Having that onshore in the UK gives you options that you do not have if it is not here. There is a reason that countries globally are competing to attract significant private sector investment into compute infrastructure. I should stress that nearly all of that is driven by private sector investment. It is not the case that this money can only be spent in the UK; it can be spent elsewhere. As Sam said, our demand can be serviced elsewhere, but that then removes options and ultimately removes some element of control, which for us sits at the heart of the sovereignty debate.
+
+Sam Robinson: To add some context to that, much of the 6 GW projection is based on data centre capacity in trusted research environments—essentially, data centre capacity with higher standards of data security. If you are a financial institution or are running business operations—with or without AI—in which data security is important, you do not want much data leakage. Lots of our projected demand growth in data centres is based on those kinds of operations, too.
+
+Steen Stewart: Just to add to that, for Crown Hosting’s public sector offering, the vast majority of our customers are concerned about data sovereignty, whether they be NHS customers, policing or MOD. It is a wide range of customers. The vast majority fall into that category.
+
+As AI develops, the requirements for AI or data centre space are only going to increase. They have datasets that no one would put in elsewhere other than on UK soil. Therefore, this NPS could be a big help.
+
+Helena Dollimore: Do any of you have a broad sense of the current capability and how much it needs to increase? How reliant are we on overseas data centres at present, and how much of a worry is that to you?
+
+Matthew Evans: I can come back with some specifics, but generally the UK is quite good at this. We have been building data centres for 20-plus years, and we still have one of the largest data centre markets globally. There has generally been enough to provision the UK market. Sometimes, we also service European markets as well, but mostly it is domestic. It has enough capacity for domestic demand at the moment.
+
+Helena Dollimore: But with the projected rise in demand, that needs to accelerate.
+
+Matthew Evans: It does, and that is where 6 GW is generally the accepted level of demand that we will see in 2030. That is why supply ultimately needs to match that.
+
+Helena Dollimore: Does anyone have anything to add to that?
+
+Sam Robinson indicated dissent.
+
+Steen Stewart indicated dissent.
+
+Helena Dollimore: Thinking about this in context, I am aware that there are reports—there was a piece in The New York Times—about the degree to which hostile states are spreading misinformation about data centres as a weapon and that they are encouraging people to channel broader concerns that they might have about AI in general into this debate about whether we need domestic centres domestically. Have you seen that misinformation at play by hostile states? Is it something that you are concerned about as an industry? I am looking at Matthew and TechUK in particular.
+
+Matthew Evans: We have seen some evidence of it in the US; we have not seen it in the UK. I would make a slight counterpoint to that. Although data centres have been prevalent and have existed in the UK for decades, in terms of the public eye and public awareness of them, we are only talking about the last two or three years. It is understandable that communities have concerns about what is ultimately a new economic infrastructure class. We need to address those concerns, but we have certainly not seen evidence in the UK of state-sponsored misinformation or disinformation campaigns.
+
+Helena Dollimore: Sam?
+
+Sam Robinson: I suppose I would start by saying that for data centre build-out to work in the UK, it will be essential to bring communities along with us and build trust. Part of that is not helped by the fact that we have no routinely collected central information on, for example, the data centre sector’s water use. Some of these provisions are in the NPS and the data centre covenant, and the Government are clearly looking at this around increasing the transparency of especially significant data centre developments. That will be important.
+
+There have been some overstated concerns around issues such as water. As I say, there is no central repository of information on this, but estimates have been made. It is thought that data centres as a sector use perhaps only 0.2% or so of the possible water supply. TechUK has also done some work on that. It found that a majority—nearly two thirds—of data centres with modern designs might use less water than a typical leisure centre. There is a bit of a mismatch between the facts around the energy and water usage of data centres and the public perception, which is not helped by the fact that at the moment some of this stuff is opaque and not as transparent in planning and the public domain as it could be.
+
+Helena Dollimore: I am conscious of time, so we have to be brief. I do not think I am straying into anyone else’s questions, Chair, but stop me if I am. Why do you think the water sector is increasingly speaking up about data centres? They have just put in an objection into the application in Norfolk. If water usage is not a concern, why do you think they are doing that?
+
+Matthew Evans: Data centres in the UK use in a year what the water sector loses in a day to leaks. I will let you draw your own conclusions as to why I think they are pointing at data centres.
+
+Helena Dollimore: Understood. That is helpful. Just one last question: be short and sharp, if you can. From the industry’s view, what do you think the offer from industry to communities that host a data centre should be? What do you think good looks like?
+
+Matthew Evans: I think the covenant gives us a great vehicle to go and engage communities, and I think the sector is really enthusiastic about working with Government to get the covenant right. That means everything from heat reuse and environmental standards to, where necessary, a local community benefit plan where they already are subject to section 106 benefit schemes. We are happy to look at that in a more structured way as well.
+
+Helena Dollimore: Do you think there is a case for charging data centres more per unit of water or electricity to make the case to communities that they are helping with the costs?
+
+Matthew Evans: I think data centres already pay quite a lot for power, particularly when you look at the cost of industrial energy in the UK. It is significantly higher compared with our international comparators. I would hesitate to add additional ongoing costs to that. Where the sector is much more open is with either a one-off or a structured local community plan. There are other things like heat reuse through district heating networks that we increasingly see being used, including in some of the west London deployments, that can bring real benefits. That is on top of the jobs that these bring to local communities.
+
+Dan Aldridge: Thanks, everybody, for being here. I will come to Matt first, if that is okay. The draft NPS proposes an indicative threshold of 100 MW for data centres to enter the nationally significant infrastructure projects regime. To what extent does the policy provide a clear framework for determining what constitutes a nationally significant data centre?
+
+Matthew Evans: It is clear in so much as it talks about the 100 MW. I think there is ultimately an asterisk on that 100 MW, which says that although the Secretary of State would not expect to receive applications of under 100 MW, if they did they would need to see clear reasoning. I think that flexibility is quite useful. We as a sector would quite like to understand what some of those reasons could be. It would make sense, for instance, if there was potentially a link to the offtake, to the customer, or to the different capabilities that that data centre was bringing into the UK.
+
+I can understand why 100 MW has been chosen, because there is a link across to other NPS regimes. Our membership is still curious as to exactly what that means and whether it is the IT load or the actual grid connection. There is a difference between the IT load and what your servers are running and what your entire campus generates. There is a bit of tidying up to be done there, but I can understand why they have settled on that threshold. There is a bit of detail to work through there as well.
+
+Steen Stewart: I do not have a great deal to add—Matthew has covered it.
+
+Dan Aldridge: That’s fine. Sam?
+
+Sam Robinson: I would largely echo what has gone before. There is a slight gap in the NPS at present. Exceptionally strategic designations have implications particularly for behind-the-meter power and how much support will be available for that. These are designations that will have a material policy impact on some of these developments. I think 100 MW is broadly sensible, but there is at the moment that lack of a framework, which creates some uncertainty.
+
+Dan Aldridge: Is there a question about entry levels for British suppliers and the 100 MW level? Maybe that flexibility is useful in that context. I don’t know whether any of you can answer that. We obviously know that the big hyperscalers are not necessarily British.
+
+Steen Stewart: Yes, there is. There obviously are some data centre providers out there that have a bespoke offering. Let’s take Government classifications, for argument’s sake. Instead of a plain vanilla “Store whatever you want in there”, these offer high-end Government classification data storage. You will never get—well, today you wouldn’t get 100 MW of storage required for that. It would be a lot smaller. Whether that falls into these criteria, we don’t know. Would an S—secret—facility, operating at a far smaller scale, be considered critical to the nation? I would suggest it is, but whether that would be accepted, obviously we do not have that detail. It would be handy to know what the criteria are to meet that below the threshold of 100 MW.
+
+Dan Aldridge: Is it too simplistic to think that we might want to be more flexible with British suppliers to get them to be able to deliver those bigger, 100 MW projects? It seems to me that something we would want in this country is that capacity—British capacity. Is that a realistic idea or have we gone past that point?
+
+Matthew Evans: It depends on where in the market you are looking. Hyperscalers tend to be integrated cloud and data centre operators. There is a vibrant co-location, which is ultimately where anyone can then access that capacity, including hyperscalers. Often, hyperscalers are customers within co-location operators.
+
+There is an argument about whether that threshold precludes significant co-location providers, just because of the scale of that build-out, but you will see significant co-location sites coming online over the next couple of years. So I wouldn’t say it absolutely rules this out, but I can understand the line of questioning.
+
+Sam Robinson: I suppose, with the caveat that I don’t necessarily have a settled view on that question, that there are obviously multiple policy levers that the Government are exploring for supporting British business and British AI capabilities, including advance market commitments and reforms to public procurement. My initial thought would be about whether planning is the best policy lever to support British firms, but as I say, I don’t have a settled view on that question.
+
+Ruth Jones: Thank you, gentlemen, for joining us in person today. We are very well aware that the Government’s position is that the UK needs to meet the demand, to maximise opportunities for economic growth and maintain competitiveness. You have all said, in previous answers, that you view data centres as critical to the growth agenda. A framework is set out within the NPS. How clear is that framework, and how deliverable is it? I shall start with Sam Robinson, please.
+
+Sam Robinson: I would say that—we have alluded to this in recent answers—I do not see a very clear framework at the moment for making the decisions around strategic and exceptionally strategic data centres in particular. I understand that more details on this are forthcoming. The main issue that I can see is that these designations involve, as part of the bargain that the data centre covenant set out, Government providing support to get data centre campuses set up more quickly. They also provide provisions on behind-the-meter power, where there are then questions around energy policy and grid connection. Combined with the addition of connection fees to secure a place in the grid queue and some of the proposals around contract transfer powers reallocating grid agreements, that is adding some commercial risk to data centres. Having a lack of a clear framework is something that at least needs to be addressed and be given more clarity.
+
+Ruth Jones: Today, we are obviously scrutinising only the NPS and its immediate effects. You have said it is not that clear, so how would you like it to be clearer? You mentioned some omissions; is there anything else that you want to be included?
+
+Sam Robinson: The 100 MW threshold is a starting point. There is a logic to that: the national route for planning will not be appropriate for everything, and we do not want to overwhelm that route with too much capacity. For most proposals for most data centres, it will still be appropriate to go through a local route. That should be a starting point, rather than a rigid test.
+
+There should be clear expectations or tests around things like using heat networks to give back to the community through potentially lowering heating bills or providing compute capacity to public services in the area. Those two examples are broadly under the buckets of: can it demonstrably play an active role in the energy system to help support or at least contribute to the cost of energy? Can it also support practical public services and local businesses through compute capacity?
+
+Ruth Jones: Thank you; that is helpful. Steen Stewart?
+
+Steen Stewart: I do not have a great deal to add. It is the detail that is missing. As mentioned in the previous questions, what are those special caveats that allow you to utilise it under 100 MW? That is a little grey at the minute, so I recommend that needs to be filled out.
+
+The other bit is: can it be delivered? Yes, but my only concern is that it should be reviewed every five years. Technology moves that quickly that five years seems excessive. I know there are caveats in there that say you can do it earlier, but everyone is busy; it will get dropped to the bottom of the pile and be done in five years. I would suggest two years is a better criterion to do it. Beyond that, it seems that the document is a very good start; it just needs filling out a bit more.
+
+Ruth Jones: Thank you. Matt Evans?
+
+Matthew Evans: As a framework, it sets the right direction. We have been calling for a simpler, more predictable planning process for a while. I think this helps in that regard. There are some points of detail. Sam has talked about strategic, as has Steen. The Secretary of State is not actually named—we would quite like it to be the Secretary of State for Business, Innovation, Science and Trade. We think that there is some subjective language in there around upward pressure on electricity bills that we should really bottom out. We want certainty; it is important to have certainty on both sides. There are things like that that we should really look to provide clarity on.
+
+There is also a slight fear that we might end up over-indexing on things like PUE, which is a measure of how effectively power is being used in data centres. We have talked a bit about waste heat and the ability to use district heating networks. It is probably more efficient overall to put those heat pumps on the data centre site. That increases your PUE ratio—most of the emphasis is on getting it down. Overall, it is probably more sustainable to do that. It is about making sure that we take a balanced approach in some of the measures that we are using as well. That is why the sector is really keen on working with Government on this, not just on the NPS but on the data centre covenant, which ultimately sit side by side.
+
+Ruth Jones: Thank you. That is helpful for our scrutiny.
+
+Ben Goldsborough: The draft NPS states that it should “support responsible investment across the country” and ensure that “more communities can share in the benefits of investment and the digital economy.” How confident are you, Sam, to start off with, that the framework will achieve that?
+
+Sam Robinson: To echo Matt, the broad direction is encouraging. There is definitely an expectation that data centres going through the national route will have more responsibility to provide local benefits. That comes through at the moment.
+
+There are two observations I might add to that. One is about making sure that local areas have a financial stake in data centres. In 2025, we wrote a paper on powering data centres and recommended devolving business rates to local authorities so that they share in the upside of hosting infrastructure. I believe the Government have accepted that in the case of growth zones, but growth zones will only be a small part of the overall capacity across England and the wider UK.
+
+The other observation is that it is right to be expecting strong local benefit plans. Those can, and should, be flexible and tailored to each local area. It might be beneficial to have some clarity on what happens if those expectations are not met for whatever reason, or if the operator falls short of providing that local benefit.
+
+Ben Goldsborough: Thank you. Steen, any extra points?
+
+Steen Stewart: Yes. The one that stood out for me is that the NPS mentions apprenticeships. Encouraging data centre builders to enable apprenticeships in the wide range of jobs required to run a data centre, which go up to very highly skilled engineers, can only benefit a local community. The NPS could certainly add value there.
+
+Ben Goldsborough: To take a slightly different avenue on this, you made a point earlier, Matt, that has stuck with me. You said that the majority of the data usage market at the moment is for the London market. Will the proposed NPS only benefit the capital and establish an extraction-based relationship on data with rural areas where a lot of these centres are going to be developed upon?
+
+Matthew Evans: I should clarify. If I did say that, what I intended to say was that most of the UK data centre market is based in and around London, not necessarily that it pulls that in.
+
+It is also changing. We are seeing data centres increasingly built—they tend to be built near urban areas. That is because physics still matters. Latency still matters, and it tends to be that the demand for the types of services and connectivity that they provide underpin why they are being built in particular areas. But it is not just going to be the capital that ultimately benefits from our data centre build-out. You are seeing it in other parts of the UK. AI growth zones have been announced across a variety of different areas, including Wales and Scotland.
+
+We should not necessarily see 100 MW data centres being built in rural areas. What you will see is more edge compute being built in towns and probably more rural areas, because that is the type of level of demand that those areas need, ultimately. It is about balancing up that demand and supply.
+
+I would also say that, with the types of compute that the UK runs, we do not see the huge AI training camps that are being built in the US. For a variety of reasons—not least the cost of power—that is not going to happen in the UK either. What you will see a little more of is AI inferencing, where the models are based here and it is again the demand going into those models and then coming back that needs to be hosted in the UK. Along with that, you will see some UK Government-owned supercompute coming online over the next couple of years.
+
+Ben Goldsborough: My final question is to everyone on the panel. Do you think the current framework, as proposed, will have a beneficial impact on the geographical distribution of the economic benefits? Is it going to continue down the line that you alluded to of fringe-based developments around semi-urban or urban areas, or will it see benefits spread across the UK?
+
+Steen Stewart: As it stands today, I do not think the NPS would change the spread of data centres. I think they would stay where they are. Although, to add to that, among our customer base there is an ask for geographic diversity; a lot of our customers are asking for data centre space outside of the M25/M4 corridor. There is a need, but I do not think the NPS as it stands today will change that spread; I expect that it will just increase where they are today.
+
+Matthew Evans: I agree with Steen. The NPS on its own will not. I think there are two things that will change the structure of the market. As I said, one is that, with the types of compute being run now, latency matters, but for some of those workflows—things like AI inferencing—you can actually probably have them a little further away. That means you can have them outside of urban areas, in particular. Power—access to power, in particular—and customer demand are the two greatest determinants of where data centres are built in the UK at the moment. Brownfield sites are particularly attractive because they tend to have the grid connection already present, but the customer demand piece becomes really important.
+
+As Steen said, the other thing is where that customer demand is coming from. Government has a big role to play. Government spends a lot on cloud services. It is forecast to spend a lot more, and it is looking at how you have autonomous cloud regions within the UK. That necessitates building the physical infrastructure outside of London and the south-east. You are seeing both the technology evolving and the demand—both where it is coming from and quite specific asks—coming into the market over the next couple of years. The sector will definitely change.
+
+Ben Goldsborough: Anything to add, Sam?
+
+Sam Robinson: To agree very succinctly, I think it will be driven first and foremost by where grid connections and power are available. Secondly, as Matt very eloquently explained, there are the market dynamics around edge computing and where we see the demand popping up.
+
+Mike Reader: I want to pick up a couple of things that you spoke about earlier. We are not on a path to achieve the 6 GW—I think that is what I have heard. Is the NPS radical enough to enable new schemes to come online quickly enough given the amount that we need to deliver to meet the Government’s target?
+
+Sam Robinson: As I have mentioned, grid connection is the real limiting factor. There are a few things I might suggest around flexible grid connections and behind-the-meter power. There is only so much that the NPS itself can do on those because a lot of that is relevant to other policy streams. I have mentioned before the “exceptionally strategic” data centres. As I understand it from reading the NPS, that is the main designation that deals with behind-the-meter power, where data centres bring their own generation, either to bypass the grid or to get online quicker.
+
+Mike Reader: Matthew, you said that not even all strategic data centres will go through the NPS process. If power is the key determinant of whether these schemes go forward, is this process actually needed or is it adding more complexity to a complex planning system?
+
+Matthew Evans: I think it does help give an alternative avenue. Where a data centre campus straddles multiple local authorities and the significance of what is being deployed in the data centre is so important that you really want to look at it through a national lens, it gives you an important alternative route. So we are quite supportive of the NPS itself, but I agree with Sam: if you are looking to get to 6 GW by 2030, we need to solve the constraints in the grid connection queue. That is, by a significant level, the No. 1 barrier to us doing that.
+
+Mike Reader: Do you have any feel for the cost difference for a developer weighing up traditional planning or going through the NSIP process? Which is easier and cheaper for a developer to do?
+
+Matthew Evans: I can follow up with a bit more evidence, but there is a bit of a burden of you, as the developer, doing some of the consultative work over going through the local planning process. I think there is also a feeling that there is a higher risk of judicial review going through the NSIP process, but I can confirm that in writing.
+
+Mike Reader: Is that even with the changes under the Planning and Infrastructure Act?
+
+Matthew Evans: That is certainly the feeling in the market, but, again, I can write to you.
+
+Mike Reader: I think someone said that data centres with modern design are low energy and low water, but does the NPS drive developers to create data centres that are very efficient in terms of water and energy use? Is that what the NPS achieves?
+
+Sam Robinson: I would probably concede, on energy, that data centres are energy intensive. A 100 MW data centre, at the upper end, would be comparable to a steelworks or chemical plant. These are, in terms of energy, quite hefty installations. On water, it is worth stressing that the technology has moved on quite a lot. We see much lower water-intense designs.
+
+On whether the NPS will incentivise this, my overall answer is yes, probably, with the caveat that—building on Steen’s point about regular reviews—it is set at 1.3 on the PUE metric, for example, which is quite good currently, but there are data centres already being fielded by some of the larger hyperscalers that surpass that, not uncommonly at below 1.2, so these technical benchmarks can change quite quickly. Building in mechanisms to review and respond to that quickly will help drive standards not just now, but into the future when the technology and the data centre design moves on, which it will do quickly.
+
+Mike Reader: Do you think the Government’s case for these large-scale data centres to exist outside of the planning system is well made, Matthew?
+
+Matthew Evans: As I think I said in my opening remarks, there will be strategically important data centres that continue to go through the normal planning process, and there will be perfectly good reasons for them to do so. This provides an alternative avenue, and the importance of compute to everything that we do in society, in our public sector, in our NHS, in our security services means that having an alternative route is really important. We do agree that there should be an alternative avenue. I do not think it is the avenue that will be used the most by any stretch, but it is key that we have it.
+
+Mike Reader: Do you have any comments, Steen, on anything I have asked?
+
+Steen Stewart: Not really, to be honest. I think you have covered it all.
+
+Henry Tufnell: Can I ask about the data centre covenant and the five tests? How well does the NPS define the relationship between the covenant and the planning framework?
+
+Matthew Evans: It gets quite close. I think there is some more work to be done on that. In response to the previous question as well, I think it will be the covenant that drives behaviour the most, because whether or not data centre operators are at the 100 MW threshold—the NPS itself talks about this—local planning authorities may want to pay attention to things set out in the NPS, so I think they will become some of the de facto asks across the planning system.
+
+On the covenant, again, it is just on some of the points of detail that the sector really wants to engage with Government, and it is doing so through BIST’s own consultation. But in terms of the relationship between the two, it works relatively well for us.
+
+Henry Tufnell: Sam?
+
+Sam Robinson: I do not have much more to add. My understanding is that the NPS is, essentially, operationalising the covenant. It broadly does that in setting out expectations more clearly. As I have mentioned, there are a few fuzzy edges—the 100 MW threshold with an asterisk, as we put it, and what is below that asterisk. It does get most of the way there, and now it is a matter of detail, as Matt said.
+
+Steen Stewart: Yes. Unfortunately, it is all about the detail.
+
+Henry Tufnell: May I ask, from a devolution perspective, how you see the roll-out of data centres in Wales and Scotland vis-à-vis the data covenant and how that impacts in respect of the NPS being an England-only framework?
+
+Matthew Evans: As a sector, we would probably quite like to see similar approaches taken in the devolved Administrations. We do see significant data centre build-out, particularly in south Wales at the moment. One of Europe’s largest campuses is in Newport, and there are ambitions to expand on that with the south Wales AI growth zone. In Scotland, the politics of data centres has become quite challenging. There are some misconceptions about data centres within that debate. I think that the covenant is a really useful vehicle for the sector to engage local communities. The sector has not always been its own best friend in terms of being able to tell a positive story about how effective it is in using resources. While this is challenging for the sector, it is ultimately beneficial for it as well, so we would quite like to see that approach adopted in Scotland and Wales in particular.
+
+Henry Tufnell: Does anyone else have anything to add?
+
+Sam Robinson: I don’t have anything substantive to add on top of that, so I will let Matt speak for me on that.
+
+Lizzi Collinge: I want to focus on public sector use of data centres. The Government says that one of the reasons for bringing large data centres under this covenant and a centralised planning regime is that there is a necessity for sovereign data and public sector use. You have mentioned some of the uses, but could you—Steen, I will go to you first—go into a bit more detail about what the public sector use for data centres is, how significant it is going to be and whether the NPS as it stands reflects that need and demand for public sector use?
+
+Steen Stewart: From our customer base, there is a growing trend: they do require more data and more compute—
+
+Lizzi Collinge: Could you explain the difference between data and compute, please?
+
+Steen Stewart: It is just the storage of information and the processing power. That is increasing all the time, inevitably. We have the likes of the NHS; we do not see what data is in there, but there are patient records and the like, which we obviously want to keep secure in the UK. We also have research institutes that use medical data to look for cures. They are all stored in there, and they are heavily reliant on AI, which is increasing their footprint considerably.
+
+Likewise, education is a growth area for us at the minute. We are seeing a lot of large universities and other education providers coming in and taking up more space. Again, they are heavily focused on AI and it is ever expanding. Whether that will meet the requirement for 100 MW I couldn’t say. Perhaps not today, but a few years down the line, by the target of 2030, perhaps it will.
+
+Lizzi Collinge: That brings me to the second part of my question, which is open to the whole panel. Do you think the NPS reflects that need properly, in that it focuses on the 100 MW level, or do you think the NPS should have some clarity on what the exceptions would be to that 100 MW threshold?
+
+Sam Robinson: The NPS is dealing with demand as an aggregate. I wouldn’t say that I get a real sense of there being a clear focus or clear provisions for the public sector specifically.
+
+Lizzi Collinge: Do you think there should be?
+
+Sam Robinson: As part of the details around the exceptions to the 100 MW threshold, there are certain exceptions you could make for critical infrastructure and critical public sector services. That might be grid operations, for example, if AI is being used for balancing or modelling energy demand, or high-security applications; there are potential military or intelligence applications where you would need the highest standards of secure compute and data security if a data centre was providing capacity for that. Things like that are essentially the first layer of sovereign compute we would need, and I can see those being a factor in any deviations or exceptions to the 100 MW rule.
+
+Lizzi Collinge: Steen, I saw you nodding.
+
+Steen Stewart: I completely agree that it is those details that are missing. If there was an anchor customer for a new build data centre, perhaps that should be the consideration for being allowed to fall below that 100 MW threshold.
+
+Lizzi Collinge: Thank you. I want to come briefly to Matt as the industry representative, because our next session is on energy use. Is there a conflict between where data centres need to be and where either the generation of the energy is or the connections are?
+
+Matthew Evans: There is certainly a challenge around connections. The whole of the UK faces a challenge around where our generation is and where demand is; that is not necessarily data centre specific. There is certainly a challenge around the grid connection system. Without going into that too much, we are seeing a queue system that is congested and should be cleared, and we are working with Ofgem and others on how we can start to bring out what is quite a bit of speculative demand in that queue system.
+
+Once that is clear, how do we get the connections in a timely and predictable manner? Unfortunately, we have seen timelines slip significantly without real penalty to the grid operator. That can be years of slippage. An operator has probably made a significant investment in the data centre, and has probably let the space by that point, and it is on the hook to provide that compute capacity to end users. We do need to try collectively to address the grid connection system.
+
+Blake Stephenson: Can I start with you, please, Mr Evans? I would like your comments on whether you think the right balance is being struck in relation to the presumption in favour of consent in the NPS. It says that, “in all but exceptional circumstances,” residual impacts are unlikely to outweigh the need for this type of data centre infrastructure. Do you think that the right balance is being struck?
+
+Matthew Evans: Ultimately, I do. I think you need to work through the mitigations hierarchy within the NPS and that application. We agree with that presumption of consent.
+
+Blake Stephenson: I think everyone is nodding. Do you all agree with that? Yes, okay. So you would not be recommending any changes to that presumption of consent? I think a lot of communities that might be looking to host data centres may instinctively disagree with you, because they would be looking at some of the concerns that might arise and the negative impacts of data centres being on their doorsteps. For those who might be watching, could you unpack why you think the balance should be in favour of consent?
+
+Matthew Evans: I think it comes back to the level of applications that are likely to go down this route. It is going to be for the strategically important data centres—however they are defined by Government—that we need in the UK. Therefore, I think that presumption of consent is right in that approach, but as I said earlier, it is not the only avenue. Even where data centres are of that level of strategic importance, there will be operators that choose to go down the local planning route because they think it is more predictable and value the ability to consult with the local community in a clear way. That gives them a greater social licence to operate and ultimately gives them a better relationship with that community going forward. That is what operators ultimately seek to do.
+
+Blake Stephenson: Did you want to add anything, Mr Robinson?
+
+Sam Robinson: With the caveat that we have discussed around the threshold and other strategic factors, when we are talking about 100 MW, we are talking about major sites that will significantly add to the compute capacity in the country. They will be few in number but do a significant amount to drive towards the 6 GW target to meet future demand. I think there is a clear national-level rationale for having that presumption in favour of consent for those reasons. The NPS is driving towards setting higher expectations and standards on delivering local benefits for those data centres, and I think that is appropriate. I note that the presumption of consent does not extend to green-belt land, which is an important caveat. The key point will be making sure that local benefit plans and some of those expectations placed on data centres going through this route are enforceable and that they have teeth.
+
+Blake Stephenson: Given that there are two routes, hypothetically speaking you could have an area where data centres are being considered by Government and the local authority. Of course, the impacts are cumulative if you were to have multiple data centres in one area, or just a couple of data centres but lots of other development going on. Given that there are two routes, do you see any risks to those communities from either Government or local authorities not properly considering the cumulative impacts of the development?
+
+Sam Robinson: There is an argument to be made there.
+
+Blake Stephenson: Do you think there is an opportunity for that to be covered in the NPS?
+
+Sam Robinson: I think that would look like considering clusters of data centres rather than individual sites. My understanding is that that would potentially be doable if it is the same operator or in the same application; I cannot speak to whether that would apply to a group of different operators.
+
+Blake Stephenson: Hypothetically, as an issue, do you agree that it is not covered adequately in the NPS and that it would be worth considering?
+
+Sam Robinson: Yes, is the short answer.
+
+Andrew Cooper: Thank you to the panel. This is clearly a fast-moving sector, driven partly by the move towards cloud-based managed services, but predominantly by the significant compute requirements of AI. The proposed review period for the National Policy Statement is five years. Mr Evans, if you were reviewing the National Policy Statement after five years, what would be the measure of success for you?
+
+Matthew Evans: I would look at it as part of a wider toolbox. I do not think we should view the NPS in absolute isolation—I appreciate that the Committee is scrutinising the NPS itself, so forgive me. In five years’ time, in 2031, I would hope that we had got to 6 GW and above. I think that is imperative in terms of the demand that we will likely see from the UK market for both cloud and AI services. Ultimately, I would want a better social licence between data centre operators and the local communities they are based in. That is the best measure that we could aim for, as well as making sure that we get to the level of compute capacity that we need.
+
+Andrew Cooper: That is interesting. You have talked a bit about whether data centre builders will choose to use a local planning regime or the NPS. If we get to 6 GW but not that many organisations have used the NPS to get there, can we say that the NPS has succeeded?
+
+Matthew Evans: I think so, because I think the NPS will have a filter-down effect on local authorities. Indeed, the NPS talks about local authorities being able to use some of the concepts contained within it, in particular the data centre covenant.
+
+Andrew Cooper: For example, local involvement through the covenant.
+
+Matthew Evans: Yes. Even if the NPS or NSIP route is not used by all 100 MW data centre applications, the two tests I would use to gauge the effectiveness of the NPS would be: do we get the compute that we need in this country and do we have the right relationship with the communities that infrastructure is built in?
+
+Andrew Cooper: Mr Robinson, do you want to come in on that?
+
+Sam Robinson: I have three quick things. Have we added capacity as a result? Have we managed to reach the 6 GW target we have set ourselves? I would also add a test on consenting timelines for the NSIP route, because they have moved around a bit over time, and that has been a subject of reform, to make sure that there are not so many data centres going through this route that the route itself is slowed down. Has it led to enduring economic benefits for the areas that have been touched by data centres going down this route? For example, we calculated that if business rates retention were applied to a site in Hillingdon, that could mean revenue worth about 6,000 band D homes. Are there other impacts on that scale? Are there enduring jobs that have come about from local benefit plans or other community engagement?
+
+Andrew Cooper: Are there emerging technologies, market developments or trends that the policy should anticipate more explicitly? For example, when the Chinese AI model came out, it was thought that it was much more efficient than the western models that were already out there. If that is replicated, assuming that AI continues to develop at its current pace, it might be that we do not need this much data centre capacity. Alternatively, we might find that there is far greater use of this technology than we first thought and we might need more. Does the policy properly account for those possible developments in one direction or the other?
+
+Sam Robinson: My understanding is that the 6 GW projection does not take into account future energy efficiency improvements in computer chips, for example. That is an active area of technology development, so in that case, I would underline again my point about the need for checkpoints for review. I expect that the technology will have moved on quite a bit in five years’ time. Anything related to AI demand and requirements is subject to a good deal of uncertainty, as we have seen with the rapid developments over the summer.
+
+Andrew Cooper: Mr Stewart, turning to resilience in particular, a reason for distributing data centres across the country is so that we can have a level of resilience, such that we can fail over from one data centre to another. In recent months, we have seen from outages—for example, in air traffic control—how important that redundancy can be. Do you think that the 6 GW estimate properly takes into account the kind of duplication or resilience that we need? Do you think that the proposed framework has enough to say about the need for resilience?
+
+Steen Stewart: On the resilience aspect, it is obviously required. As you pointed out, NATS had issues. If they had redundant sites, I am not sure it would solve that issue, but yes, it certainly solves many. I think the target probably does capture that, but again—this has just been mentioned by Sam—the technology evolves so quickly that checkpoints are needed sooner rather than later. Leaving it for five years, it would be a completely different picture, so as I said earlier in the meeting, I suggest that two years is a better timeframe, purely because of the fact that the technology will have evolved. The resilience may be less of a problem, or more of a problem, and the capacity may be required or not—it is very difficult to say today what tomorrow will look like—so I think that those checkpoints are the key aspect to make sure that we can keep functioning.
+
+Andrew Cooper: Thank you. I will give you the last word, Mr Evans.
+
+Matthew Evans: On the resilience point, again, I would not necessarily say that the NPS is the best vehicle to look at resilience of data centres through. Data centres have been designated as critical national infrastructure for the past two years. A lot of the resilience is actually driven by the customer—that can be the public sector, but it can be other avenues as well, such as banking and other regulated sectors. Generally, the sector works to the “five nines” principle, which is that your uptime needs to be 99.999%. This is a highly resilient sector and it has really cut its teeth on that resilience. We should not be complacent about it, and it increasingly works with things like the National Cyber Security Centre, as well as the NPSA on threats to that resilience, but there are other avenues outside the NPS to look at that.
+
+Chair: Thank you very much, Mr Robinson, Mr Stewart and Mr Evans, an excellent first panel. Thank you for the evidence that we have heard. We will have a brief suspension for a brief comfort break while we switch the two panels over.

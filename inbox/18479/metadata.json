@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18479,
+  "activity_id": 39923,
+  "document_id": 317601,
+  "meeting_date": "2026-12-08",
+  "meeting_date_display": "8 December 2026",
+  "publication_date": "2026-12-11T15:10:21",
+  "title": "Future of UK compute in the age of AI",
+  "committee": "Science and Technology Committee",
+  "committees": [
+    {
+      "id": 193,
+      "name": "Science and Technology Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10109,
+      "title": "Future of UK compute in the age of AI",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Professor Mark Parsons",
+      "role": "Director",
+      "organisation": "EPCC, University of Edinburgh"
+    },
+    {
+      "name": "Professor Mark Wilkinson",
+      "role": "Director",
+      "organisation": "STFC, DiRAC HPC Facility, University of Leicester"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "Professor Mark Wilkinson",
+    "Professor Mark Parsons",
+    "Lord Duncan of Springbank",
+    "Lord Stern of Brentford",
+    "Baroness Jones of Whitchurch",
+    "Lord Verjee",
+    "Lord Patel"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18479/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18479",
+  "source_sha256": "be7819ccb6cea67dcbc68152fe23ca85a4800cda00c02d847997b7955afa0cc8",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

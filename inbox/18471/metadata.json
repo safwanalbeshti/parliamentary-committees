@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18471,
+  "activity_id": 39769,
+  "document_id": 317514,
+  "meeting_date": "2026-12-08",
+  "meeting_date_display": "8 December 2026",
+  "publication_date": "2026-12-10T17:26:32",
+  "title": "Electronic border management systems",
+  "committee": "Justice and Home Affairs Committee",
+  "committees": [
+    {
+      "id": 519,
+      "name": "Justice and Home Affairs Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 8256,
+      "title": "Electronic border management systems",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Deputy Director for Passenger Policy and Border Transformation",
+      "organisation": "Home Office"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Deputy Director for Goods, Biosecurity and Border Fluidity",
+      "organisation": "Home Office"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "Rebecca Bradford",
+    "Nigel Farminer",
+    "Lord Hogan-Howe",
+    "Lord Empey",
+    "Baroness Hughes of Stretford",
+    "Lord Tope",
+    "Lord Moraes",
+    "Baroness Bertin",
+    "Baroness Berridge",
+    "Lord Dubs",
+    "Citizenship is a status in law"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18471/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18471",
+  "source_sha256": "4a1332332d52b4555e58edbdfe01955a150de4a9003f3efa50fee9827edcd0d7",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

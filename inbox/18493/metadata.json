@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18493,
+  "activity_id": 39859,
+  "document_id": 317883,
+  "meeting_date": "2026-12-14",
+  "meeting_date_display": "14 December 2026",
+  "publication_date": "2026-12-16T10:42:40",
+  "title": "Scrutiny of the draft National Policy Statement for Data Centres",
+  "committee": "National Policy Statement for Data Centres Committee",
+  "committees": [
+    {
+      "id": 862,
+      "name": "National Policy Statement for Data Centres Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10161,
+      "title": "Scrutiny of the draft National Policy Statement for Data Centres",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Professor Aoife Foley",
+      "role": "Chair in Net Zero Infrastructure",
+      "organisation": "The University of Manchester"
+    },
+    {
+      "name": "Richard Thompson",
+      "role": "Deputy Director for Water Resources",
+      "organisation": "Environment Agency"
+    },
+    {
+      "name": "Sunny Hundal",
+      "role": "Director",
+      "organisation": "Cheap Clean Energy Alliance"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Sunny Hundal",
+    "Professor Aoife Foley",
+    "Richard Thompson",
+    "Lizzi Collinge",
+    "Henry Tufnell",
+    "Helena Dollimore",
+    "Blake Stephenson",
+    "Andrew Cooper"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18493/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18493",
+  "source_sha256": "ab87b298cf57c2851ae9781ef9109ede5a7ed96a925dc9165841f992c876d84c",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

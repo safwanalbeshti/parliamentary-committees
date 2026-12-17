@@ -1,0 +1,310 @@
+﻿
+
+
+
+
+
+
+Oral evidence - 14 Dec 2026
+
+National Policy Statement for Data Centres Committee
+
+Oral evidence: Scrutiny of the draft National Policy Statement for Data Centres, HC 867
+
+Monday 14 December 2026
+
+Ordered by the House of Commons to be published on 14 December 2026.
+
+Watch the meeting
+
+Members present: Mr Toby Perkins (Chair); Julia Buckley; Lizzi Collinge; Andrew Cooper; Helena Dollimore; Dame Chi Onwurah; Mike Reader; Blake Stephenson; Henry Tufnell.
+
+Questions 157 - 194
+
+Witnesses
+
+I: Niamh Gallagher, Director, EMEA Infrastructure Public Policy, Amazon; Mark Lee, Chief Executive Officer, Deep Green Technologies; and Maurice Mortell, Chairperson, Digital Infrastructure Ireland.
+
+Examination of witnesses
+
+Witnesses: Niamh Gallagher, Mark Lee and Maurice Mortell.
+
+Chair: Welcome, everyone, to the second witness panel of today’s sitting of the National Policy Statement for Data Centres Committee. I am delighted to introduce our panel. Beginning with Mr Mortell, who is joining us from Digital Infrastructure Ireland, can each of you explain who you are, the organisation you represent and your involvement in data centres?
+
+Maurice Mortell: Good afternoon, everyone. My name is Maurice Mortell. I am currently the chairperson of Digital Infrastructure Ireland, a trade association that represents about 30% to 35% of the current data centre footprint in Ireland from an operator perspective, as well as a large part of the supply chain into the industry: general contractors, mechanical and electrical consultants, off-site manufacturers, architects and so on. I have been in that role for two years. I previously worked in the data centre industry on the operator side of the fence for nearly 30 years. I was a managing director for Equinix in Ireland for over 10 years. I was VP for emerging markets for a company called Telecity, which is a pan-European data centre operator. I also managed a local business in Ireland for 12 years, where I was CEO.
+
+Niamh Gallagher: My name is Niamh Gallagher. I am director of infrastructure and energy public policy for Amazon Web Services, covering the Europe, Middle East and Africa region. To introduce AWS in the UK—although I think you are familiar with it—this month we mark 10 years since we began serving UK customers from our UK infrastructure. Those customers range from SMEs right up to large commercial enterprises and the Government. In 2024 we announced an additional £8 billion in investment in our data centre infrastructure here in the UK. We are well on the way to delivering that—it was a 2024 to 2028 investment.
+
+Chair: Thank you very much. There is no shortage of Irish accents on the panels today. Over to you, Mr Lee.
+
+Mark Lee: With a light Scottish accent, I am Mark Lee, chief executive of Deep Green. We are a UK-based, UK-owned developer and operator of data centres, specifically focused on a mandate to build data centres exclusively reusing the heat we generate and giving it to the communities in which we sit.
+
+We have an operational site in Manchester. It is a relatively small site adjacent to the Urmston leisure centre. We provide heat from our data centre into the leisure centre next door to heat its swimming pool for free, saving them carbon and money. We are also in development on three other sites in the UK: one in Birmingham, one in Bradford and one just north of London. All three will focus on distributing heat either to district heat networks in the locality or to industrial users adjacent to us.
+
+Chair: Thank you. I should say for the sake of clarity that, as part of a separate review by the Environmental Audit Committee, we on that Committee recently visited Amazon in Ireland and had the opportunity to see Deep Green in Manchester. Thank you for your support of that Committee. That is an entirely different process to the one today, so you should both consider that this Committee has not heard any of what we heard then. Treat this as an entirely separate process.
+
+I will start with you, Ms Gallagher. From an industry perspective, what is your assessment of the National Policy Statement and the balance it strikes between giving the industry certainty and protecting the environment?
+
+Niamh Gallagher: First, we very much welcome the NPS. We think it is important to provide the public with confidence that, where data centres are being built, they are being built to a high standard, there is a focus on benefiting local communities and there is Government oversight. On that basis, we very much welcome the NPS and the direction it takes.
+
+On the balance, having the statement provides a level of certainty and clarity to investors. The ambition stated by the UK through the statement—the 6 GW of capacity—is a signal to investors that the UK is seeking to grow AI infrastructure and data centre footprint. In parallel, through the NPS, it is providing a clear plan for what is required across the various things that we as industry would look for.
+
+When we go to build anywhere in the world, the first thing we look for is a grid connection, as certainty of power is critical. I know that that is dealt with in the NPS and the covenant. The second thing is appropriate land and associated utilities, such as water, an environment where we can operate and so on. Following that, it is a skilled workforce. The NPS sets out each of these elements individually, which we welcome.
+
+Chair: Some of our previous panellists suggested there was not quite enough clarity or certainty on a number of things. Are there any areas where you would welcome greater clarity and specificity, or where you think the Government are being too demanding and should offer more flexibility?
+
+Niamh Gallagher: Yes—for example, with water. The NPS is very clear on power usage effectiveness, setting the metric at 1.3—we think that that is ambitious but achievable, and we welcome it—but it does not do the same for water usage effectiveness. We feel strongly about that. Where we operate, we talk about our investments in terms of outcomes-based metrics. I noted that, in the covenant, there is mention of a particular type of cooling called closed-loop cooling. That is an individual technology. Our sense is that the objective of the NPS or the covenant should be to achieve an outcome—that is, maximum energy and water efficiency—and that it should have metrics for achieving that. It does so for PUE, but not for water usage effectiveness.
+
+As it happens, we at Amazon report on our water usage effectiveness anyway: in the UK, we are at 0.14. That is very low water usage, and that is because of the nature of the cooling that we use: direct evaporative cooling, using air rather than water for 97% of the year. However, regardless of our preference as an operator, the NPS should be outcomes driven and specific.
+
+Chair: And agnostic on the technologies used.
+
+Niamh Gallagher: It should be agnostic on technology, certainly. That is also because technology is changing so quickly, so it could rule out something in future that could be very positive.
+
+Chair: Thank you. Mr Lee, what is your view on the extent to which the NPS strikes the right balance on hyperscale data centres?
+
+Mark Lee: First, let me commend the Government and the Committee on the data centre covenant, the National Policy Statement and the direction of travel. Those are very good steps forward for us as the UK, and they put us at an advantage compared with much of the rest of the world, from a policy perspective. That reinforces the opportunity to capture the AI industry and growth here in the UK, recognises the importance of sovereignty, the environment and community, and helps to provide clarity for planners, stakeholders and operators in the industry.
+
+When I think about the National Policy Statement, I have three asks. First, size should not be the only factor in determining national significance—the NPS is very clear on the 100 MW, which I believe is the only real test of national significance in it.
+
+The second one is about the measurability of economic, environmental and community benefits and impacts—there has been a lot of conversation about that, both from my fellow panellist, Ms Gallagher, and during previous panels.
+
+The third is about the opportunity for the statement to mandate developers to build and operate different types of data centre in the right way. To build on the comments that were just made, we need to appreciate that there are many different types of data centre, which operate with different workloads and therefore have different technologies within them from an operating and cooling perspective. It is about trying to navigate the path of mandating that developers and operators of data centres do each of those tasks in the right way.
+
+Chair: We heard from the previous panel that data centres below 100 MW are museum pieces destined for the past. Obviously, as you said, you run data centres on a much smaller scale than that. Did you recognise what was being said there, or would you have a different view?
+
+Mark Lee: I fundamentally disagree with that, to be honest with you, and I was saving myself from jumping in from the Public Gallery. I do not see it that way at all. When we get into discussion around density, workloads and use cases, we are definitely seeing a growth of packet size—of brief size—within those data centres, and that is being driven by the architecture coming out of Nvidia, AMD and other industry manufacturers and producers of technology. There is definitely a drift upwards in terms of size.
+
+When I think about what use cases there are, particularly around the AI side of the growth that we are experiencing at the moment, I see a pyramid of use cases. At the top, we have very large installations—very large pieces of infrastructure that are LLM-driven, so large language model-focused developments. Typically, we are not going to see those in the UK. The power price in the UK means that people will typically locate those in jurisdictions where there is an abundance of cheap electricity. For most of those pieces of infrastructure at the top of the pyramid, location is not that important. Latency and proximity to population are not that important.
+
+When you come down the pyramid into the next layer—small language models, regional language models, sovereign language models and other layers of language models—where those are becomes more important, and they are smaller in size. They are still very large installations, but smaller. Then you come down to the next layer, which is where we will experience exponential growth in the UK: agentic and inference AI. That is us using the various models daily, from a business perspective and from a personal perspective, and it is where industry in the UK will really start to use AI as a business tool. That bottom layer can be very devolved within the fabric of society, and it is usually quite important that it is proximate to population, to use cases and to industries.
+
+Chair: Mr Mortell, we are obviously conscious that Ireland has been through huge growth in data centres, had a moratorium while it considered its options, and has now come out with what I think is seen as among the more stringent restrictions on data centres in terms of future planning. From your perspective, do you think the approach that the UK Government are taking strikes the right balance? How does it compare with the landscape in Ireland, and which would you say is preferable?
+
+Maurice Mortell: The moratorium did some significant damage from an inward investment perspective. There have really been no new facilities built off the grid for the last four years, unless they were already in the pipeline. Obviously, Ireland has some different challenges from the UK, maybe, around some of its grid capacity, particularly in the metro areas.
+
+To the point that Mark mentioned earlier, if you look at the size and type of data centres, Ireland has a large footprint of hyperscalers—they are nearly 75% of Ireland’s total usage of 1.6 GW. The rest are, I would say, co-location and metro-specific sites that are built around network density and offer enterprise data centre services to lots of enterprise customers.
+
+Ireland’s large energy user policy is very specific around grid stability and future-proofing the grid’s ability to deliver at scale. There were lots of concerns around the metros and around the electricity that the industry was taking up. I think that, although it seems a little bit draconian in some respects, we understand the fact that the grid operators—the system operators—had concerns around future use in the metros and then, what do you do next with future capacity, and where does that capacity go?
+
+Chair: Just to clarify that I have understood you correctly, Mr Mortell, are you saying that the Irish approach is draconian or that the British National Policy Statement is draconian?
+
+Maurice Mortell: The Irish approach was quite draconian when it came to that moratorium. I think the large energy user policy, as it is now written, is quite conditional on getting new capacity off the grid. It is really looking to push the capacity outside of the metros into what they are now calling green energy parks. The Government have produced a large energy action plan called LEAP, and the Commission for Regulation of Utilities’ new connection policy is quite conditional on getting new capacity. New grid connections will have to be able to dispatch power back on to the grid with onsite power generation, which will most likely be gas, before they are allowed to get a grid connection. They also have to show a path to 80% renewable usage over a six-year period.
+
+Chair: Do you think that the UK Government’s approach is better? What is your assessment?
+
+Maurice Mortell: To the points that the other panellists made, the fact that they are looking at power usage efficiency and water usage efficiency is kind of regulating the environments in which they set up their facilities. From that point of view, it is not saying, “We’re not going to be able to do stuff.” It is saying, “We can, but here are the conditions on which you have to do it.” From that point of view, you are not stopping any investment; you are saying, “How do we do this? Is there a road map for us to be able to do this over a period of time so there’s at least some transition period for people to get their house in order when it comes to what new capacity looks like?”
+
+Chair: Would you prefer the approach that the UK Government are taking?
+
+Maurice Mortell: When you have a moratorium and you have no new capacity being built, that is essentially what happened to the industry, so it was stalled for that period of time.
+
+Lizzi Collinge: I want to come to Mark first to talk about heat recovery. My understanding is that your company has pioneered models that capture and reuse waste heat for local use. Can you explain a bit more how that works in practice and whether you think a similar approach could be applicable to the hyperscale data centre developments that the NPS deals with?
+
+Mark Lee: Can I just pick you up on one point? We tend not to call it waste heat, because that is a bit of a misnomer in the industry. This is actually heat that we can use in all sorts of other situations, so we tend to say reused heat rather than waste heat.
+
+I will talk specifically about the Manchester site and what that is. Obviously, I talked about the other sites; they are scaled-up versions, but let me talk you through Manchester. Manchester is specifically a high-density data centre. The higher the density we have, the better we are able to extract heat out of that compute. What I think you are looking at from a Committee perspective, and what your statement talks about, is the world of AI and the growth of AI, which is likely to be the growth of the UK data centre industry in its largest elements. That allows us to install high-density compute within the Manchester site. We run a closed loop, so there is a water-glycol cooling loop that runs from the rear-door coolers of our racks in that site straight through a heat exchanger in the plant room of the swimming pool, and they are able to heat the swimming pool off that heat exchanger. In a scaled-up version, from a district heat network perspective, that will feed a water-source heat pump rather than a heat exchanger, and they will be able to decarbonise their heat network and run that from an electrified perspective.
+
+Scaling that up, if you look at the three sites that I talked about being in development, the Birmingham site is a 30 MW site, so that is getting much larger. If you look at the Nordic region, where it is a very well-developed, well-established technology, there are many sites of that scale operating that are able to reuse the heat or a large amount of it. When we look at the hyperscalers, I can talk only about what we do, rather than represent the whole industry. There comes a size where the heat may exceed the off-take, but if I look at that 30 MW site in Birmingham, we will reuse all of that to provide heat to the local network for a large majority of the year. So, certainly within the hyperscalers that are focused around high density, there is very much an element of what is being operated there that it is possible for heat to be extracted from.
+
+Lizzi Collinge: You told us earlier about some of the benefits of reusing some of that heat—for example, the leisure centre example. Does the NPS currently exploit that possibility sufficiently or mandate for its use?
+
+Mark Lee: The short answer would be no. It could go much further. We do not just think about the environmental side of things and the heat reuse and the water usage efficiency and the PUE and the benefits that that gives us; we also think very clearly about this being a community asset as well.
+
+We talk about our data centres being community assets. We try to live by that, which means that we will engage with the community. We will try to work with them around how we can bring benefits to the local community, not just from an environmental, decarbonisation and cost-saving perspective, but in terms of the impact that we can have.
+
+There is a small example of that in Manchester where we are providing a whole number of swimming lessons—swim hours—to an underprivileged part of the community. That is something that is very important to Trafford Leisure, which is our partner there.
+
+There are very clear and demonstrable examples of where we can do that. I would like to see the NPS going further, not just in the power-efficiency side of things, but in thinking about how we can measure some of the other aspects of, not just the “E”, but the “S” of ESG.
+
+Lizzi Collinge: Are there any barriers, such as technical or regulatory, to wider adoption of this technology, or is it simply a choice by the businesses involved?
+
+Mark Lee: That is a great question. I will not speak for other people on the panel or the wider industry, but I will perhaps go back to the point that it is really important to understand the use case of those data centres and the type of compute that is going in those.
+
+I talk about high density because at much lower densities, which is the majority of the installed stock in the UK at the moment, the ability to extract heat is much less. But when I look forward to AI and the workloads that that is being used for, I see no reason why we would not be going down this road from a technical perspective.
+
+To talk about PUE for a second, our Manchester site will operate at 1.17. Our Birmingham site and beyond will operate below 1.1, so 1.3 is not a difficult target for people to hit.
+
+Lizzi Collinge: Do the rest of the panel have any comments on heat recovery?
+
+Niamh Gallagher: I would like to say something about it. It is interesting to listen to Mark from the smaller operator perspective because we are in the larger operator perspective. We have one active—to use your language—heat reuse site in Tallaght in Dublin. But we have now designed our UK sites to be able to do waste heat recovery across our new builds. We are doing that in our new design.
+
+Lizzi Collinge: They are designed to be, but will they be?
+
+Niamh Gallagher: You asked the question about barriers, and it is really important to understand, because we get asked to do this all the time in lots of different countries, and we are willing to and we can. The reason why in some cases we do not, is because certain things do not exist.
+
+For this to be successful, multiple elements are outside of the operator’s control. What we can do is provide the heat and the space for a building to be constructed—a heat exchange—on our land within our boundary. Outside of that there needs to be an obvious offtaker and a district heating network on to which they can go.
+
+There needs to be public funding for that network—for the pipes, the running of the system and the interconnection of the system, and so on. In some cases that has to be built, or it certainly has to be maintained. For example, in the Tallaght case in Dublin, there was a combination of EU and Irish Government funding for that to happen.
+
+Then there needs to be an energy company that actually runs it. That is because it is going to run for many years alongside the data centre. In Tallaght, a non-profit energy company was set up as part of the undertaking by the local authority called Heat Works. That works to provide that heat to the apartments and to the local council building, and so on, that are the beneficiaries of that.
+
+Finally, there is a more technical energy company involved in this instance, which was Fortum. How would I describe their exact role? They run the downstream network.
+
+Heat Works is more involved with the local authority, but Fortum are one of the building and technical operators of the system. To get all those bits right in every place is not always straightforward. It requires a lot of people to be very joined up. I think what’s happening with the NPS and increasingly in other countries is that it is very clear that there is a desire that data centres give back in this way. There is the example of the swimming pool. There is some kind of infrastructure. Whether it is straightforward like a sports campus or a swimming pool, a large offtaker close by is ideal. It indicates, for example, that a data centre exists in an isolated, rural area. There is not an offtaker, so it does not work. You asked the question—or perhaps it was you, Mark—about whether it should maybe be mandated. The circumstances should be considered, but certainly from an operator point of view, it is very possible, and in our case it is something we plan to undertake.
+
+Lizzi Collinge: Thank you. Maurice, do you have any comments to add?
+
+Maurice Mortell: Maybe I will just add to Niamh’s point there. There are a couple of other projects in Dublin that probably haven’t got the maturity of the Amazon one, where the intention was there and the challenges that she mentioned still exist. The operator built the infrastructure on the data centre to connect into what would have been a district heating system, but the challenges around getting the work done still exist, I suppose. If you think about that, there is a challenge there, in that there are countries where district heating is part of the infrastructure. A lot of the countries up in the north have district heating systems already in place: you just connect into them and they are being used as part of the wider infrastructure for delivering heating to the cities or the locale around them. In countries where that is not the case, they are being built from scratch, so I suppose if you are future-proofing this, you would be looking at where you are building new facilities or large facilities that will have the capacity to offload significant district heating or alternate heating. That is a decision you have to look at at the very beginning of the process, rather than afterwards looking at trying to retrofit maybe a 100 MW or 200 MW site with a district heating system into a location where that infrastructure is not there, and you have to go through all the planning to put it in place. Although the ability is there to do it, I think it is something that has to be done at a very early stage in the process of building the site.
+
+Chair: Do you want to quickly come in on that point, Mark?
+
+Mark Lee: Just one quick point: when we look forward to the future, I think it is worth noting that chips will get hotter, and the ability to extract heat from them will become more and more prevalent. When we look forward from the statement perspective, there will be more and more opportunities to take higher grades of heat off data centres.
+
+Henry Tufnell: Just on biodiversity net gain, the draft NPS encourages applicants to go beyond the statutory 10%, but stops short of requiring higher standards. Niamh, based on your experience, is encouragement alone likely to deliver those meaningful biodiversity benefits or are there more effective ways to incentivise developers?
+
+Niamh Gallagher: I can speak from the Amazon perspective. I think the biodiversity net gain and the 10% is certainly something that provides encouragement, but in fact it is the company philosophy and ethos at the larger scale that drives some of the activity that we have done over many years in this space. We have a fund, as it happens, called the Right Now Climate Fund, which is about nature restoration and replenishment. I suppose what biodiversity net gain did in our instance in the UK is enable us to go back to our global HQ and be very clear: we are going to undertake biodiversity work. We would always do this as standard, but we have a goal here: what can we do to do some more? We have been able to use that to release £2.8 million to the UK to run a number of projects that are very focused on this.
+
+Among them are one in west London to rehabilitate certain populations of species—beavers, water voles and harvest mice in an area where they were reducing in population. We also have two water replenishment projects, one around restoring a floodplain and another around a wetland. They would fit in that biodiversity space, but water is also very important to us. We have a goal to be water positive by 2030, which drives a lot of the activity in that area.
+
+Speaking from the perspective of a company that over many years has been very active in that space, I do not think that we as an operator need to be mandated, but I cannot speak for others on that. I really welcomed seeing such a focus on biodiversity in the NPS, and that it was specifically called out and described. That is important.
+
+Henry Tufnell: Maurice, do you have anything to add on that question?
+
+Maurice Mortell: To take an industry-wide view, most of the operators have signed up to the climate neutral data centre pact, which has a lot of biodiversity targets in it. Mandating it may assist; I am not sure. To put my Equinix hat on, when I was there we had very clear goals, including to be net zero by 2030. We also made improvements on energy efficiency with renewable fuel usage, transferring out from fossils, and all the retrofits of the sites. There is a huge desire to try to do the right thing in the right time with the investment required to do it. Everyone is on that track already. Would you like to do it faster? Yes, of course, but I think that is front and centre in everyone’s mind.
+
+Henry Tufnell: Mark, do you think there are any changes that could be made to the NPS to help those biodiversity enhancements to become more of a consistent feature?
+
+Mark Lee: I do not think it really is about biodiversity net gains. I welcome what is said in the NPS. I think it is more about ensuring that data centre operators develop with the best possible design and the most energy-efficient design rather than about BNG, which is a very important aspect of the impact, from an environmental perspective and in the local area. I would rather that the NPS focuses on the design aspects and the design efficiency of data centres, rather than the BNG aspects specifically.
+
+Chair: I would like a couple of pointers for clarification. First, Mr Lee, this approach is envisaged for 100 MW data centres. You talked about our continuing need for data centres that are below that level. Were you suggesting that there should be an NPS-style approach for data centres smaller than 100 MW? You said that size is not everything; is that what you were suggesting?
+
+Mark Lee: Absolutely, yes. I do not see why power consumption should be the deciding factor for determining what is a nationally significant piece of infrastructure.
+
+Chair: Can you think of a better metric?
+
+Mark Lee: This goes back to the use case side of things. When we talk about what is nationally significant, we stray into the areas of the sovereignty of users and what the actual function of the data centre is. It is a very complex thing to put a finger on and a law around. From my perspective, just being large does not make something nationally significant. It is much more about what the actual use case of the data centre is.
+
+Chair: The NPS, as it is written currently, says that there may be circumstances under which a data centre smaller than 100 MW might want to pursue this approach. There would need to be a particular reason, such as sovereign capability, why its operators think that. Is that adequate? You can understand why the Government would not want to strip councils of every opportunity to hear about local applications. If there is not specific clarity, how will people know? Do you think that sort of get-out, which the Government have put in place, is adequate or would you like something more specific there?
+
+Mark Lee: I still think 100 MW is very high. Others will have a view, I am sure, but the industry tends to work on, give or take, £10 million a megawatt in terms of build cost, which is quite a lot, and then three to five times that with the kit that goes within that data centre, so at 100 MW you are talking about—plus or minus—a £1 billion asset from an infrastructure perspective. What goes in that is probably another £3 billion to £5 billion. If we start looking at that kind of number, there are clearly very critical and significant assets that are a lot smaller than that in size.
+
+It is very difficult to talk about every different use case, but I think as you rightly talk about, sovereignty is important. It is right that you talk about who the end user is of that and what the workload is that sits within that. I encourage the Committee to have as much latitude as there can be built into that test to ensure that those critical infrastructure assets are able to apply to be under that.
+
+To provide as much guidance as possible to planners, stakeholders and developers across the UK, I think there is an opportunity to bring in many more than would be brought in by just a simple power size test.
+
+Chair: Ms Gallagher, we heard on the previous panel the suggestion that the industry was moving inexorably towards these giant data centres. There was effectively the suggestion that, in due course, there would be no role for data centres of a smaller size. Mr Lee rejected that suggestion earlier. What do you see in terms of the future? Do you think there will continue to be a role long into the future for data centres much smaller than 100 MW?
+
+Niamh Gallagher: I can only speak from an Amazon operator perspective, and from our point of view, a threshold has to be set somewhere. We have experience of these kinds of initiatives in other countries. For example, there is a project for special infrastructure in Italy where we qualify on the basis of the scale of investment, which must be over €1 billion. In Spain, there is something called the PIGA, which we access in the region of Aragon. That has a set of criteria that includes GDP impact, jobs impact and size. On that basis, the Government had to come up with a number, and I think the number is sensible. In terms of our developments, that number certainly makes sense.
+
+Chair: Do you see there being a future for smaller data centres? Notwithstanding the NPS process, do you think there will carry on being large numbers of smaller data centres into the future?
+
+Niamh Gallagher: It is difficult for me to answer, because I am not familiar with that part of the sector in the same way.
+
+Chair: Fair enough.
+
+Andrew Cooper: Ms Gallagher, clearly hyperscale data centres are big users of electricity and water, particularly for cooling. Do you think there is a case for open-sourcing data centre design and providing much more transparency to the wider sector? We are going to see a huge increase in data centre development over the next few years. We know that we are trying to get up to 6 GW—if I have got giga and mega the right way around—by 2030. Given the scale of data centre development, it is important, surely, that every operator is developing to the highest standards of efficiency, both on electricity and water. Do you think there is a case for open-sourcing that and sharing best practice across the sector?
+
+Niamh Gallagher: To an extent, a lot of best practice is shared. There are probably elements of design that are competitive. How the building is designed, structured, built, heated, cooled and so on is to make sure that it achieves the maximum for the customers using the servers within it. That is, in essence, the nature of the business. Total transparency on design is probably too far. That is my assessment. However, one of the things that I have seen, certainly in recent years, is a lot of exchange among operators on best practice, for example in relation to water use effectiveness, cooling technologies and heating technology efficiency. You also see much more visibility of suppliers—those that are building, operating and maintaining large equipment in data centres are telling their story about the quality or the impact of the equipment that they are using for heating and cooling and so on.
+
+The other change I have seen in the sector from an Amazon point of view is that every year, Amazon runs a large tech conference called re:Invent, which traditionally has been about sharing our services with our customers.
+
+Two years ago, for the first time, there was almost an entire day on infrastructure; the first day of that was about setting out our new design, and it did so in great detail.
+
+I am being conservative in saying that I do not think that commercial secrets were shared, but in fact it was the most open that I have seen our companies—and I have subsequently seen others in that context sharing information about design.
+
+Andrew Cooper: Thank you. Mark?
+
+Mark Lee: I do not think that this is necessarily about open-source design. As Niamh rightly said, I think the industry is quite good about operating as efficiently as it possibly can.
+
+I was listening to the previous panel, and I think they hit the nail very well on the head in terms of there perhaps being an information problem as an industry. It may not be about open-source design, but—I speak for the wider industry—I think that the industry needs to be much more transparent from an information perspective.
+
+I would like to see the National Policy Statement mandating—“forcing” may be a strong word—operators to produce information around power usage, or PUE, and water usage efficiency. We have two others: we think about energy re-use being a factor as well as the renewable energy factor. We are thinking about a variety of different information points that operators should be providing into the market.
+
+Andrew Cooper: Thank you. That was going to be my next question—if not transparency in design, then transparency in usage. We heard a number of calls for that in the evidence we have had so far. If you have not already done so, do you think you would be able to provide written evidence to the Committee about what metrics you think should be provided?
+
+Mark Lee: Absolutely. I will be glad to do so.
+
+Andrew Cooper: Ms Gallagher, do you think Amazon would be prepared to sign up to a sector-wide standard on the levels of transparency of the data that you provide on operations, such as water usage or electricity usage?
+
+Niamh Gallagher: We are—separate to this, obviously—in a process in European countries where the EU is creating a data centre rating scheme. As part of that, it is going through the set of metrics that operators would disclose, how those would be collected, at what level they would be disclosed and then how they would be aggregated for public use. Through both the energy efficiency directive, which exists already, and the rating scheme, we are involved in sharing a volume of that detail. Of course, the same would apply here.
+
+Andrew Cooper: Perhaps it is an opportunity for harmonisation of standards.
+
+Niamh Gallagher: I won’t make a political point.
+
+Julia Buckley: It has been really interesting hearing about the different approaches you have around the sustainability questions and how, in most answers, we hear about some constraints and barriers that prevent the full ambitions being fulfilled.
+
+I wondered whether, starting with Maurice Mortell and then coming to Niamh Gallagher, you could give us an example from an international project that you would consider to be an exemplar of environmentally sustainable development? What do you think would be the best possible example, so that we can start to put those case studies into the NPS?
+
+Maurice Mortell: I will take it from the Irish perspective; that is the market I am most familiar with. If you think about it, the industry has been built up over 20 or 25 years, so you have a real range of facilities that probably started off not thinking too much about their sustainability credentials.
+
+I go back to the point I made a bit earlier. I ran Equinix’s sustainability programme in Europe for two years before I left. The big issue with new builds is to really look at where you want to build something—look at the land, the community around it, the impact that the build is going to have, the source of the energy, whether there is going to be a distribution or some investment around the site, whether there are people there and who is going to be impacted, and how you work symbiotically with the communities in which you develop your sites.
+
+If you look at the range of facilities now, going back to the Chair’s point from earlier, and if you look at how hyperscale our AI requirements are—we are in the hundreds of megawatts, possibly up to gigawatts of capacity—that is a huge amount of land and energy. That is going to have an impact no matter where you go. Then you go down to your metro facilities, which are a little bit smaller. I agree with Mark’s point that they will always be needed. You then go even further down to digital edge, where you are looking at collecting data from smaller reservoirs of populations where you are delivering or capturing AI information. They are all part of the digital infrastructure ecosystem, and they will be now and into the future as far as I see it—we certainly see it here in Ireland.
+
+Is there one example of a site in Ireland at the moment? I cannot think of one off the top of my head, but when it comes to doing new ones—and people have gone back into existing sites and tried to do all sorts of stuff around the edges, to be as sustainable as they can—if you are looking at new infrastructure and you have the opportunity to do that now, you need to lay down the criteria of which these sites should be built. That gives the operators the opportunity to do that rather than it trying to figure it out itself.
+
+Julia Buckley: That is really helpful. We certainly saw that with the LEAP programme—it starts with the location, which brings you closer to the energy source, and then you can put those criteria in. That is an interesting example.
+
+What about you Niamh Gallagher? If you could give us the best possible example from Amazon, what is your class A star environmentally sustainable project? Where is that in the world?
+
+Niamh Gallagher: No matter what I say, it is going to be the wrong answer given that we operate in so many places. What I will say from an Amazon perspective—and I will describe the location—is that it is not about an individual location but a set of principles.
+
+The fact that we operate at scale and we bring an approach wherever we go means it is actually difficult to differentiate a region because everywhere we go we will be very focused on a set of things around the environment. One is renewables; we have a commitment to match our use with carbon-free energy. Another is water, and the third is design, in terms of what we use in embodied carbon, and then there is the biodiversity, which we talked about.
+
+Let me take the example of Aragon in Spain, with no prejudice to anywhere else. I choose that because locationally it has some issues that make some of those environmental issues more challenging and we have had to adapt our approach to deal with them.
+
+The first thing about that location is that it was very desirable from a renewable energy point of view because the region of Aragon produces twice as much renewable energy than it needs. In fact, it was seeking data centre investment in order to have a steady demand customer at scale over time so that those projects could be used locally. I could speak about the renewable use in the UK, but I will stick with the Aragon example because consume a lot of renewables there to power data centres.
+
+Turning to water, it is a hot, dry part of Spain and water is both a physical constraint in Aragon but also an emotional issue. It is very important to the local community, so we spent quite considerable time with the water utilities, water NGOs and the local community working out what good looks like in terms of water there.
+
+There are a lot of industries in Aragon that use a lot more water than us, such as paper mills and irrigation for farming. It turned out that they were still very concerned about data centre water use, so we did a couple of things there. We built water infrastructure on our sites, such as reservoirs, which we only need to use on the dryest days of the year and at other times the community can draw on that water if necessary. We have also reirrigated a local canal and run multiple replenishment projects around the area. One of our most important stakeholders in Aragon is the water utility and the water regulatory body because of the amount of work we need to do there to make sure that we are contributing, as we should, so that the region is water positive.
+
+The third thing is design, which is more straightforward. We are just thinking about those sites because they are very new and they use our most up-to-date design, which is always improving efficiency. For example, there is 35% less emissions from embodied carbon because of the kind of concrete that we use in the building and so on.
+
+We also have a set of local biodiversity projects, including on a particular type of bird in one of the areas where we build, and other things around nature. Again, Aragon is somewhere where we are making a big investment. I could tell you the same story about the economic investment, jobs and community, but that is the renewables piece.
+
+Julia Buckley: It would be really helpful if you could send some more details of that Aragon example. That is fascinating. Both case studies are next to somewhere where renewable energy is plentiful, but the west coast of Ireland one is a lot wetter than the one you have chosen in Spain, so you have made things a bit harder for yourself.
+
+To conclude, Mark Lee, is there anything that you would like to add? We have talked about the Trafford example, which the EAC has actually visited, but are there any other examples that you think have good learning points to help us consider which criteria should go into the NPS?
+
+Mark Lee: Let me talk about the Bradford site, as an example. This is a site under development. It is a 5.6 MW data centre, based in central Bradford. It has received planning permission within Bradford’s clean air zone, which is quite an achievement for a data centre from that perspective. That will operate with a PUE of less than 1.1. It will use less than 100,000 litres of water a year, which, for reference, is less than an average three-bed house. That faces a district heat network zone operator in 1Energy, which is a privately developed heat network within central Bradford.
+
+To take a slightly different direction for a second, there are a couple of other good examples to refer to. I am sure the Committee is aware of Germany’s heat reuse policies and their approach from a planning perspective. There are also the restrictions and requirements that Denmark and Norway put on operators about the way that they approach planning and permissioning, and requiring operators to develop and operate in a certain way.
+
+Julia Buckley: That is really helpful.
+
+Dame Chi Onwurah: The Government have said that the NPS is set to be reviewed after five years. Depending on how you measure it, that could be 20 or 30 generations of frontier AI. There is also quantum computing, and my Science and Technology Committee is looking at neuromorphic computing and the potential impact of low-energy computing.
+
+It is no surprise that witnesses in our last session mentioned that, due to the fast-moving nature of the sector, five years would be too long and things would change too much over the review period. What is your view on that length of time and the level of change? How else should the Government consider future-proofing the NPS for future hyperscale data centre development?
+
+Niamh Gallagher: I agree that technology is moving at a rapid pace—no question—but I think the NPS provides a framework across multiple issues that are required to build big infrastructure. I am not sure it is responding to those changes in compute in the same way. I am thinking about how long it takes from the moment that you decide to build a data centre to when that data centre is complete. If you are building larger campuses, that could take over a year from beginning to end. Five years does not seem so outrageous to me.
+
+I listened to the Committee session last week and I saw that discussion, but I think it is maybe about having a level of flexibility. I am not sure if you have to decide now that this must be reviewed within, say, two years; perhaps it is about spending a year implementing the NPS to see, “How is this working? Are we making progress? Is there a need to react immediately or can we let it play out and see the impact that it is having?” I do not have a very strong view on the idea that five years is too long. I think it is too early to say, so that would be my answer on that.
+
+In terms of how to future-proof it, I talked at the start about it being more uniform in the outcomes metrics that are included. If a document like this includes a PUE metric, which it does, I think it should also include a WUE metric. It has the 10% biodiversity net gain built in, obviously, from existing legislation, but I think the NPS should be very outcomes driven to ensure that the 6 GW that are delivered, are delivered to the highest standard and with the best environmental impact for citizens of the UK. That water metric would certainly round out the energy and biodiversity piece.
+
+Dame Chi Onwurah: Thank you. Mr Lee?
+
+Mark Lee: Five years is a really, really long time in tech given the pace at the moment; I completely agree with you about that. But I also agree with Niamh: although the underlying technology continues to accelerate and change, I do not think that the requirements of a data centre—power, connectivity, and good design around water and the environment—will change.
+
+Although five years is a very long time, I think that the principles that the NPS is setting out will endure through that period and beyond. You are absolutely right, Niamh, about the development time—not just from a permissioning or grid transmission availability perspective, but when it comes to the build period as well. There is a long gestation period before any data centre starts operation.
+
+Dame Chi Onwurah: Ms Gallagher, you were talking about being flexible in the potential review period. Would you agree with that, Mr Lee?
+
+Mark Lee: A degree of flexibility is important in that review.
+
+Dame Chi Onwurah: Is there not a possibility that the technology will change so much that much stronger environmental targets become possible?
+
+Mark Lee: I absolutely hope that will be the case—that would be a great position for us to be in.
+
+Dame Chi Onwurah: Mr Mortell?
+
+Maurice Mortell: I do not want to repeat anything that has been said already. If the growth trajectories in a European context are to be believed, 30 or 40 GW capacity is needed for digital infrastructure growth—not only from a digitisation perspective, but supporting organic growth around cloud environments, capacity growth and the huge growth we have seen in AI. That trend seems to have left the station and is moving at pace. There might be some slowdowns around getting it right, but it is certainly up and running.
+
+To Mark’s point about five years: from inception to delivery, a site can take over three years. Five years might seem long, but given that we would want to see how things were going before any review, I do not think it is unreasonable to review after five years. But so much can happen and change in that timeframe when it comes to what can be delivered and what is expected. However, at this present moment in time, it is fairly evident that data and energy in particular are inextricably linked; you can’t do one without the other. The industry is currently outpacing a lot of countries’ ability to deliver energy at scale.
+
+Chair: Finally, Ms Gallagher, may I ask you about energy? In our previous panel, one of the panellists suggested that this NPS should be sort of ruling out gas and the centres should always be connected to the grid.
+
+A moment ago, you were suggesting that in some circumstances you might power them in a different way but provide an equivalent amount of renewable energy to offset. Would you therefore recommend that the NPS should carry on somewhat leaving things open to question or do you suggest that it should be prescriptive—by ruling out the use of gas to power data centres, for example?
+
+Niamh Gallagher: The NPS has set a clear ambition about the delivery of 6 GW of power. In some parts of the UK, there may be a requirement for some interim gas power; I can speak only for Amazon. Our preference is to be connected to the grid—all our sites and sites in planning are grid connected.
+
+But naturally, at any given time the grid uses a mix of power. To take the UK as an example, we have more than 50 renewable energy projects with more than 1 GW of energy. At Moray West in Scotland, we are contributing nearly 500 MW back on to the grid. Our approach to clean power is to clean the power at system level and contribute it back into the grid mix, so that the grid we are drawing on has that mix. But that grid will also draw on gas at certain moments because we cannot guarantee clean power 24/7 at present.
+
+Chair: So you would caution this Committee against being too prescriptive as long as those targets were effectively achieved?
+
+Niamh Gallagher: I think so.
+
+Chair: Ms Gallagher, Mr Mortell and Mr Lee, thank you very much indeed your evidence today.

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18461,
+  "activity_id": 39012,
+  "document_id": 317443,
+  "meeting_date": "2026-12-09",
+  "meeting_date_display": "9 December 2026",
+  "publication_date": "2026-12-10T13:25:18",
+  "title": "Working towards ending child poverty in Wales",
+  "committee": "Welsh Affairs Committee",
+  "committees": [
+    {
+      "id": 162,
+      "name": "Welsh Affairs Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9681,
+      "title": "Working towards ending child poverty in Wales",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Kirrin Spiby-Davidson",
+      "role": "Policy and Public Affairs Manager (Wales)",
+      "organisation": "Trussell Trust"
+    },
+    {
+      "name": "Professor Dan Bristow",
+      "role": "Director",
+      "organisation": "Wales Centre for Public Policy"
+    },
+    {
+      "name": "Rowanne Willett",
+      "role": "Client Services Manager",
+      "organisation": "Policy in Practice"
+    },
+    {
+      "name": "Jayne O'Hara",
+      "role": "Chief Executive Officer",
+      "organisation": "Citizens Advice Pembrokeshire"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Rowanne Willett",
+    "Professor Bristow",
+    "Jayne O’Hara",
+    "Kirrin Spiby-Davidson",
+    "The response rate is a lot higher with that targeted intervention",
+    "Andrew Ranger",
+    "David Chadwick",
+    "Llinos Medi",
+    "Ben Lake",
+    "Henry Tufnell",
+    "This is not answering your question but it goes back to the previous one",
+    "Ann Davies",
+    "Steve Witherden"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18461/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18461",
+  "source_sha256": "155984d35a8c2135bf518bf8284f634e06d8cf3f6eed113d480666f174f436a5",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

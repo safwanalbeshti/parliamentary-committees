@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18496,
+  "activity_id": 40066,
+  "document_id": 318006,
+  "meeting_date": "2026-12-15",
+  "meeting_date_display": "15 December 2026",
+  "publication_date": "2026-12-15T15:50:44",
+  "title": "Appointment of Daniel E. Pinto to the Bank of England's Financial Policy Committee",
+  "committee": "Treasury Committee",
+  "committees": [
+    {
+      "id": 158,
+      "name": "Treasury Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10191,
+      "title": "Appointment of Daniel E. Pinto to the Bank of England's Financial Policy Committee",
+      "type": "Pre-appointment hearing"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Daniel E. Pinto",
+      "role": "Appointee",
+      "organisation": "Financial Policy Committee, Bank of England"
+    }
+  ],
+  "speaker_candidates": [
+    "Witness",
+    "Chair",
+    "Daniel E. Pinto",
+    "Chris Coghlan",
+    "Ms Minns",
+    "John Glen",
+    "It is all about fine tuning",
+    "Andrew Lewin",
+    "Bobby Dean",
+    "Catherine West",
+    "Jim Dickson"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18496/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18496",
+  "source_sha256": "9233f3f0aa3aaf49e5fa46426dca842fff57e76cff4ea35758cd1df06523f623",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

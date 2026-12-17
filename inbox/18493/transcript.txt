@@ -1,0 +1,426 @@
+﻿
+
+
+
+
+
+
+Oral evidence - 14 Dec 2026
+
+National Policy Statement for Data Centres Committee
+
+Oral evidence: Scrutiny of the draft National Policy Statement for Data Centres, HC 867
+
+Monday 14 December 2026
+
+Ordered by the House of Commons to be published on 14 December 2026.
+
+Watch the meeting
+
+Members present: Mr Toby Perkins (Chair); Julia Buckley; Lizzi Collinge; Andrew Cooper; Helena Dollimore; Dame Chi Onwurah; Blake Stephenson; Henry Tufnell.
+
+Questions 92 – 156
+
+Witnesses
+
+I: Professor Aoife Foley, Chair in Net Zero Infrastructure, University of Manchester; Richard Thompson, Deputy Director, Water Resources, Environment Agency; and Sunny Hundal, Director, Cheap Clean Energy Alliance.
+
+Examination of witnesses
+
+Witnesses: Professor Aoife Foley, Richard Thompson and Sunny Hundal.
+
+Chair: Welcome, everyone, to the second session of the National Policy Statement for Data Centres Committee. Today, we are going to be talking about the environmental impacts of hyperscale data centres and whether the provisions in the Government’s draft policy statement go far enough to mitigate them or encourage innovation in this space. During the course of our inquiry, we will explore whether the proposed policy is fit for purpose and whether it balances economic, environmental and community considerations in the appropriate way.
+
+I am delighted to say that we have an excellent panel with us to look at those questions today. I invite the panel members, starting with Mr Hundal, to introduce themselves and the organisation that they represent and to say what involvement if any their organisation has with data centres.
+
+Sunny Hundal: Afternoon; thanks for inviting me today. I am Sunny Hundal. I have been a climate campaigner and a journalist for most of my life, and I am director of the Cheap Clean Energy Alliance.
+
+Professor Aoife Foley: Hello, my name is Aoife Foley. I am professor and chair in net zero at the University of Manchester. I have a bachelor’s in civil and environmental engineering, which is the equivalent to an MEng in the UK, from University College Cork. I have a master’s in transportation engineering from Trinity College Dublin and a PhD in electrical engineering. I spent 15 years in industry, where I worked for ESB International and Siemens, where I was the UK and Ireland infrastructure manager. I also worked in development, from pharmaceuticals to waste to energy projects, and for two local authorities in Ireland, where I dealt with planning consent, or planning permission, as we call it in Ireland. I have worked across the UK in mobile telephony, fibre, wind farms, battery storage, pumped hydro storage and a plethora of other infrastructure developments.
+
+Chair: You are making me wonder what the hell I have been doing with my life. You sound like you have been tremendously productive.
+
+Professor Aoife Foley: I should say I will be reaching retirement in another few years.
+
+Chair: Excellent. Beat that, Mr Thompson.
+
+Richard Thompson: I will definitely not beat that. My name is Richard Thompson. I am deputy director of water resources at the Environment Agency. My portfolio covers long-term water resources planning, all the way through to abstraction licensing and drought management. Of course, the Environment Agency also has an interest in data centres in terms of their impacts on air quality, any emissions to land or water that may arise, their water use and flood risk management.
+
+Chair: Excellent; thank you. Let us start with you, Mr Hundal. What is your overall assessment of the Government’s approach to hyperscale data centres through the National Policy Statement?
+
+Sunny Hundal: I have five short points to make. First, I agree that data centres are critically important national infrastructure. Secondly, we need AI, and I do not think the public realise that we also need it for things like making good use of renewable energy, as well as driving costs down for renewable energy. There are good uses, and what I would call bad uses, and I think we should obviously focus on the good ones.
+
+Thirdly, I wish the NPS had more of a focus on energy, because that is going to be by far the biggest constraint on data centres as well as AI. When I say “constraint”, I mean the extremely high price of electricity as well as the bungled process around grid connections. I hope the Government consider bolder actions to reform energy markets in order to move this queue forward and get us building.
+
+Fourthly, I wish the NPS also ruled out the use of gas in behind-the-meter energy generation, because I do not think it is going to happen and it worries local populations unnecessarily that they are going to have pollution in their local area. Finally, it is fine if data centres use a lot of electricity: we have the capacity. Done correctly, this can bring down electricity prices. That is good for our climate targets because cheap, clean electricity is the fastest way for us to move off fossil fuels. They can definitely contribute towards our climate ambitions.
+
+Chair: Thank you. We will come back on to a couple of those matters in a moment, but I will first give the other panellists the same opportunity. Professor Foley, what is your overall assessment of the approach the Government are taking?
+
+Professor Aoife Foley: I agree with Mr Hundal. In relation to AI, it is important that the UK has its own AI capacity, and it needs to be very secure from an economic and security viewpoint. In relation to energy, we have been conflating a lot of issues in the energy sector with AI and data at large. In terms of the environment and the carbon budget, we need to look at data centres and AI within the framework of the carbon budget moving forward. In terms of water—I think Richard will talk far more about this—we need clearer guidelines on data centres, not on a project-by-project basis, but on a region or area basis. We also need to look at how we tie them into the constraints in the energy and telecommunications systems and look at their emissions.
+
+They are a valuable, controllable load into the future. Across the UK, we have a number of brownfield sites that have large grid capacity, connections with high-voltage powerlines and already existing substations. They would be the right locations. Greenfield sites, in certain locations, need to be considered, but we need clear guidance—like we had historically for local government—for all these criteria so that we can assess them. Indeed, that is also critical for the Environment Agency, Ofgem, Ofwat and the telecommunications regulator.
+
+Chair: Professor Foley, could you lean a bit more towards you mic? I think a couple of people are struggling to catch you.
+
+Richard Thompson: We broadly welcome the direction of travel through the NPS, and we are happy to see the progress that has been made in this area. My inbox is equally full of people protesting about the water use of data centres as it is about golf courses. Those seem to be the most provocative two things that people are either concerned about or think are inequitable or unfair as we have 39 million people living under a hosepipe ban in the country at the minute.
+
+We welcome the direction of travel and we will be submitting written evidence to say that we are keen to make sure that it is strengthened to make sure the environment protections work in practice. It is important that site-specific criteria are taken into account because the trade-off, which I am sure we will explore through your sessions, is between using energy, water or a mix of both for cooling. There may be different circumstances that are appropriate depending on the location. The east of England or the south-east of England may require different standards or criteria around water efficiency than other parts of the country.
+
+We are hopeful to see that the NPS is well defined and strong enough to be able to offer those site-level assessments and an appropriate design of data centres to make sure that they reflect the water scarcity and where they operate from our point of view, but also finding the right balance. It does not seem appropriate to be using highly energy intensive practices in places where water may be less of an issue for cooling. That local element is really important to us.
+
+From a planning point of view, we consider it appropriate to make sure that the appropriate flood risk assessments are undertaken. If they are talking about combustion on site to generate energy, they will need to secure the appropriate permissions from the Environment Agency as well, so making sure that early engagement is embedded is going to be really important.
+
+Chair: Before you move on, taking the points you have just raised, the approach the Government have taken is to set out effectively what good looks like and what they would expect to see within an application without being prescriptive and saying, “It must have this.” Broadly, what you are suggesting about site specific suggests that that might be the right approach. A blanket NPS that says, “Every system must be a closed loop,” or, “Every system must have renewable energy,” or whatever, might actually be limiting. Do you support that broad approach that the Government are taking, or would you like it to be more specific in any areas?
+
+Richard Thompson: I would like there to be flexibility for the highest standards around water use to be utilised in the places where water is scarcest. That would be the best approach for us. However, we would not like to see that approach being diluted down to a level that is appropriate for everyone, which might be a lower level. In those places where some of the issues around peak demand are really acute, I would like to see the opportunity to have the best possible technology around water efficiency and water use.
+
+Chair: But from what you said, that wouldn’t necessarily mean that every site should look to have, for example, a closed loop system using less water, because you say that in some areas that system might use more energy than is necessary and actually there isn’t water scarcity there.
+
+On flexibility, the Government have gone with a reasonably flexible approach. You would support that, excepting the caveats that you have just mentioned there?
+
+Richard Thompson: Yes.
+
+Chair: Mr Hundal, you said previously that you would like to see more focus on energy. Returning to the question of how much you would like to see Government being prescriptive about what each site should expect, how do you see that balance between the flexibility required for different sites and the certainty offered by a more prescriptive approach?
+
+Sunny Hundal: There are two things that we need to tease out within that question. The first one is connection to generating power—getting the power. The Government should simply say that they should all be connected to the electricity grid; that way, we will not have any issues around where they are generating their own power and how, and so on. There are no issues around how much carbon emissions they are generating, because all of that depends on what the grid is doing. That should make it straightforward for them: connect to the electricity grid.
+
+There is a separate question, which is where the constraint is, and that is around connecting to the grid itself. That is where we have the biggest constraint right now in getting new warehouses, ports and factories across the UK. There is a massive backlog of grid connections, and that is slowing things down. A report by the National Audit Office recently found that the grid connection queue is getting longer and longer, and that companies were not getting grid connection offers on time. The proportion of companies getting grid offers on time has fallen from roughly 66% in 2019 to about 16% today.
+
+Those two issues need to be separated out, and I believe that the Government have to think about two things. First, how can we get electricity prices down to make data centres competitive? If they are not competitive they will not be based in the UK and will simply go somewhere else. That has to be done without giving data centres a subsidy that makes people think that they are being subsidised over the poorest people in the country. That is the conundrum that the Government have to manage. The Government can only do that not by subsidising data centres but by bringing down the price of electricity for everyone—taking a bolder approach to do that kind of thing.
+
+Separately, the National Grid process for grid connections is a disaster zone right now; it is an absolute mess. The Government have to take bolder approaches to give people faster grid connections, and one of the ways they can do that is by simply opening up the process.
+
+Ofgem is consulting on this right now. Can we get private businesses to build those grid connections, instead of waiting for National Grid to do it? We should accelerate that process. The Government should say, “If these data centres want to connect, we will allow them to build their own grid connection within a framework, so that they can connect to the grid faster.”
+
+Chair: On that question around gas, once you have a prescriptive approach of the kind that you are saying will shut off innovations, some organisations might suggest other things. We hear about organisations using what they would see as renewable forms of gas, for example in my own constituency using methane coming from a landfill site. They would see that as a renewable form of gas.
+
+Alternatively, you might have an organisation that says, “Well, if you allow us to power this by gas, we will put into the grid the equivalent amount of renewable energy.” Do you see any dangers from starting with that prescriptive approach you outlined, or would you like to see it being as prescriptive as that?
+
+Sunny Hundal: I think that would offer companies a more streamlined process. The grid is up 99.999% of the time, whereas if you take another option, such as building your own gas turbines, you not only have to source them, buy them and build them, but have to operate them fully all the time. You almost have to build your own energy company on site.
+
+What we need instead is for companies to be able to say, “Well, to not add pressure to the grid at peak times, we will simply use batteries during those times.” From 4 pm to 7 pm, which is peak time for the grid, they could use batteries to compensate so that they do not add to the grid load. I do not think it makes the process harder; if the Government say, “By going on the grid, you can get rid of a lot of your carbon commitments, because you are no longer adding to the stress on the grid and no longer generating your own carbon emissions,” that just makes the process more streamlined for them.
+
+Lizzi Collinge: My questions are mainly around energy, but they might stray a little wider than that. The Cheap Clean Energy Alliance briefing we received said that there are five ways that data centres can lower UK energy bills and drive electrification: cutting bills by sharing network costs more widely; providing the compute to manage the grid and energy more efficiently; raising money by auctioning off grid connections; speeding up grid connections and using spare renewable energy; and helping with demand flexibility. In your view, Sunny, does this NPS exploit those possibilities sufficiently?
+
+Sunny Hundal: Not sufficiently, no. As I said right at the beginning, the NPS document does not look enough at the energy constraints we have. It says that it wants data centres to use the grid, but in extreme circumstances they can use gas. There are a lot of nuances within that debate. First, there is the grid connections problem. Secondly, there is the issue where a lot more energy is being generated in Scotland but we cannot get it down to the rest of the UK. On most windy days, Scotland actually generates about twice as much electricity as it can send down to London. If we had more data centres in Scotland and a more decentralised grid, they could just use that electricity and it would not be wasted. The same thing goes across the board.
+
+Lizzi Collinge: How would you like to see that addressed in the NPS? Do you think there should be something around spatial planning?
+
+Sunny Hundal: Absolutely. I think the Government need to think much more about the constraints from energy regarding the NPS. Right now, they have said more broadly that they will force data centres not to add to the cost of the grid, so that they pay for their own connection costs, and to share the burden of the grid, which is actually very important.
+
+A lot of the media debate has focused on the idea that, if data centres use electricity, that is bad for everyone because they are taking that electricity from someone else. What people do not realise is that the grid is very much built for peak times, so during the day it has a lot of spare capacity that could be used by data centres. With data centres being such heavy consumers of electricity, they would also spread out the fixed costs of the grid among a larger base.
+
+Lizzi Collinge: A question that gets raised with me is: if data centres are expected to use more and more electricity, should we not consider the cumulative impact of that extra electricity use? Are you saying that is basically not a problem?
+
+Sunny Hundal: It is not a problem right now—absolutely not—and we have a lot more electricity from wind farms coming onstream in the next few years. We are going to have an abundance of electricity; the problem is that it is in the wrong place and not being used at the right time. At peak times, from 4 pm to 7 pm, the grid sort of falls over because we cannot get the electricity down; the electricity demand is coming from France and whatnot. The whole system is a bit of a mess.
+
+I am hoping that the Government can look at this situation and say, “Actually, we also need to get our grid modernised. We need to sort out the grid plans so that we can supply data centres.” The problem is not that we do not have capacity; it is that our grid is very outdated, and as a result prices are extremely high. That constraint fundamentally needs to be solved.
+
+To be honest, the Government have not done a good job on that either. They threw out their plans for grid reform a year ago, and have not come back to the table and said, “This is how we will reform the grid.” Ofgem is basically a tick-box operator. It has been terrible at managing costs within the grid and thinking about how we can get value for money for consumers. National Grid does not have the incentives to build the national grid quickly and efficiently. The longer it takes and the more it builds, the more profit it makes, so it takes its time.
+
+Lizzi Collinge: We are at risk of straying into my other Select Committee, the ESNZ Committee, so I will refrain from asking more questions about that.
+
+I want to come to Aoife about the way the NPS measures power and efficiency. The NPS measures energy efficiency using power usage effectiveness. That is one of the few concrete measures that the NPS seems to mandate for. My understanding is that power usage effectiveness essentially measures how much energy is used on top of the IT use, as a proportion of that, but it does not ask whether the IT use is efficient or quantify the emissions, because that depends on the mode of energy generation. In your view, is power usage effectiveness a reasonable measure to use?
+
+Professor Aoife Foley: Can I start on one thing and then—
+
+Lizzi Collinge: Yes, please—give us context.
+
+Professor Aoife Foley: Just on a number of comments made by my colleague Mr Hundal, I would disagree in relation to grid queues. Grid queues predate data centres; that is the first thing. Just because you are in the wind farm business does not mean you are as green as everybody else; I also just want to clarify that.
+
+Power systems have, for the last 20 years, even before market liberalisation, struggled with issues in relation to grid investment and grid upgrades. We are running a live system in real time. It is like being in Heathrow if there is an outage, and you are trying to land planes. There is a sort of disconnect between the reality of what goes on and how we run the power system, and then the wholesale electricity market and Brexit and its impact on wholesale and retail electricity prices in both the BETTA—the British electricity trading and transmission arrangements—and the SEM in the Republic of Ireland and Northern Ireland.
+
+Those things have had spillover effects in terms of costs between Scotland and England and transferring power. That even predates anything historically there, and it relates to masterplanning, land use, zoning and planning constraints, which predate any of the issues we have currently in the power system. Mr Perkins—is it okay if I call you Mr Perkins?
+
+Chair: Sure.
+
+Professor Aoife Foley: Mr Perkins, we need a masterplanning exercise across England, Scotland and Wales as regards power and gas, as well as how we bring hydrogen, nuclear and all our energy sources into our energy system, in terms of pipes and lines. We need to integrate those in a more efficient manner. Currently, they are quite siloed.
+
+In terms of constraints—I will not stray into other Committees—that spills over into data centres. Unfortunately, they have historically been extremely secretive. A lot of the emissions, and what goes on behind the meter, is quite open to interpretation. But we do know a few certain things, such as PUE and water usage effectiveness, which are the two metrics they use. In terms of noise, that can be quite erratic, depending on how old the data centre is and what it does, because there are three different types of data centres. We are going to move into a new type of data centre in another two or three years.
+
+What has happened is that the industry itself has realised it must engage with the public. It has been very secretive, by its nature, because firms compete with each other. Now, they have realised they will come up against a raft of environmental legislation. We will have more warm and more cold days. Power systems, irrespective of anything that is going on at the moment, will be hit by climate change, higher wind speeds—
+
+Lizzi Collinge: This is very familiar to me from the other Select Committee. How does that feed into what the NPS does? How should the NPS change?
+
+Professor Aoife Foley: In terms of the NPS, we need guardrails. We are not looking for specific numbers that we will save from Manchester or the south-east of England. There are a number of data centres in the news at the moment. I am not looking for hard, cold numbers for those, but I think local government needs clearer guidance on how to deal with the issues that affect the public. By and large, those are noise and, obviously, water.
+
+The newer data centres will be on closed-loop systems, but the older ones are predominantly here in the south-east and near London, which is at capacity anyway. If we look at Frankfurt and the main data centre hubs across Europe, all the newer ones that are planned will, in all likelihood, be interconnected.
+
+Where will they be based? They will look at ambient outdoor temperatures and warm days. They want to keep their own costs down as well in the data centre business. They acknowledge it, and I think you can hear the mood music. Two or three years ago, if I went to them and asked them to engage with me, they did not want to engage at all; they were very secretive. But now they are more proactive: I get emails in the office, and they want to explain what they are doing and how they can engage with the water system.
+
+The heat system also needs to go into the NPS, and we need some guardrails on it. If data centres are in an urban area, how do they integrate their heating and cooling? Cooling, as we saw in the past summer, has been a huge problem across Europe, and it is only going to get worse. Those are the aspects that I think need a bit of beefing up in the statement as it currently stands—some guardrails.
+
+Lizzi Collinge: Finally, can I come in on reporting? The NPS seems to me to mandate a lot of reporting, but no particular methodology or level of granularity or comparability across different projects. Does the panel think it demands sufficient transparency in reporting, or could improvements be made?
+
+Professor Aoife Foley: Personally, I think it could be strengthened. The document as it stands offers a great framework, but I think we need a masterplanning exercise under the different headings: the water, the telecoms, the noise. When I say emissions, I mean noise and visual impact. In the countryside, are they going to have a private wire to a solar farm nearby? In what way will all of this integrate into our energy system and all other systems, and into the built and the agricultural environments? We are talking about methane from landfills, but it could also be anaerobic digestion or hydrogen. How do we integrate all of this—even nuclear?
+
+We were very good at that masterplanning exercise for two decades. However, it is a common problem. If you look at Denmark, France and Germany, they all have the same issues, as do the States.
+
+Lizzi Collinge: Thank you very much. Are there any other comments on reporting and methodology?
+
+Sunny Hundal: Only on the energy side, which is that if a data centre came to me and said, “What are you looking for?”, I would simply say, first, “Are you paying for the equipment to connect to the grid yourself, so that the cost does not fall on consumers?” Secondly, I would say, “Are you getting a discount on your bills, or are you paying like everyone else?” Thirdly, I would say that we want them to connect to the grid rather than have their own connection, because being on the grid means the costs fall for everyone else. It is important to stress that, because otherwise we are not getting any benefit out of the data centres. The real reason we need them—other than the national security implications—is that they are also huge consumers of electricity, and we need huge consumers of electricity across our electricity grid.
+
+Lizzi Collinge: Do you think the reporting, as it stands in the NPS, satisfies those conditions?
+
+Sunny Hundal: I think it broadly does, because the NPS currently says that we want them to pay for their own equipment and that we want to make sure they contribute to grid costs coming down. Those, to me, are the key things, because if people do not see the cost of electricity going down as a result of these new consumers, they are going to be angry. If they see that data centres are getting a discount on their bills and they are not, that would generate a backlash.
+
+Lizzi Collinge: Richard, can you come in briefly? We have focused on energy, but obviously your area is water. Do you have any comments on reporting requirements?
+
+Richard Thompson: Certainly. Transparency in reporting is absolutely key for us. That has been one of our biggest challenges: understanding both annual water use and, most importantly, peak day demand. That is really important from both a water planning and a water management point of view. The transparency around that is also very important for promoting water efficiency messages across other sectors and to the public.
+
+Lizzi Collinge: Do you think the NPS should mandate specific methodologies, as it does with power usage effectiveness?
+
+Richard Thompson: It can be a simpler methodology than is needed for energy. It would be helpful if it was a little more precise, but that is not the be-all and end-all, because annual water use and peak day demand, which is what we need to know, can be measured and reported quite simply.
+
+Henry Tufnell: Just as an observation, the evidence that you are providing, Professor Foley, is quite different from Sunny’s, in terms of electrification and the variety of energy sources that you mentioned, including hydrogen and even anaerobic digesters. Given this contradiction between the two of you, do you feel that the NPS strikes the right balance between electrification and thinking about behind the meter?
+
+Professor Aoife Foley: In terms of behind the meter, I worked in industry for 15 years, and dealt with, and have done, grid applications, and there were a significant number of speculative developers. Even the Bank of England has come out and asked, “Do you have a tenant for your data centre?”. For any builder of anything that connects to the power system—even a housing estate—it is a given that they will make their contribution to the substation and to whatever line reinforcement needs to be done. That is a given in any industry or sector across Europe and North America—I cannot speak for all countries in Asia, such as China, but I know that that is standard in Japan and Korea. That is a given.
+
+We need to be careful with the way that point is phrased. In the future, we will have a mixed generation portfolio, and we will have more and more variable renewable, but we need to have a baseload. The other day, somebody talked about a flexible baseload, but there is not actually a flexible baseload per se. It is called a baseload because it anchors the power system. With gas, if we want to use our network into the future, we need consider what other energy vectors, fuels or molecules will go into the system.
+
+In terms of market operation, we liberalised the market and used a unit commitment model, where we dispatch the wholesale for a megawatt per hour and a pound price, but that system was developed based on how we thought the power system would develop in the future. The two academics who created it did an excellent job but now, as we move more and more into this century, it is not fit for purpose. If we talk about higher levels of electrification, we need to be very careful about how everybody pays for usage of the highway. It is, in essence, a tolled system, and it has to be equitable and fair to all people. I mean no disrespect to you, Sunny, but I think that some of the commentary is a bit broad stroke, and that there is more nuance to it. That is just my comment, given that I have been modelling wholesale electricity markets for nigh on 20 years now.
+
+Sunny Hundal: I am not an engineer, but to quote my former boss—the CEO of Octopus Energy, Greg Jackson—us thinking that we need nuclear or gas for data centres is frankly “horseshit”. The NPS focuses on electrification, which is correct. It is up to the grid and NESO to make sure that the grid is up 99.99% of the time, but if we can use data centres to promote electrification and get energy bills and electricity bills down, that would be good for everyone’s cost of living, for our climate goals and for the country as a whole.
+
+Helena Dollimore: Most of my questions are for Richard, as they focus on water usage, but if other panellists want to come in, please indicate that to me. Richard, is there a team in the Environment Agency that works on and looks at water requirements for data centres?
+
+Richard Thompson: We have a team at the Environment Agency that looks at water resilience in all non-household sectors—agriculture, energy production, primarily, and data centres. We do not have a whole team dedicated to data centres; we have a couple of individuals, within a wider team that looks at water resilience.
+
+Helena Dollimore: How many people are in that team?
+
+Richard Thompson: There are currently about 12 to 14 FTEs in that team, a lot of whom are focused on food and farming resilience. We can provide more details in writing.
+
+Helena Dollimore: Of the industry, including the data centres?
+
+Richard Thompson: Yes.
+
+Helena Dollimore: Does the EA have an assessment of the water requirement of data centres?
+
+Richard Thompson: Yes, we do, but it is quite hypothetical, in that the availability of the data to do it has been quite restricted. We made some assessments in our national framework for water resources, which has an appendix that we can share with the Committee afterwards. It estimates a shortfall of between 300 megalitres and 500 megalitres a day by the 2050s. However, that has been quite hard to pin down, and it could actually be nearly double that. We have done some surveys—
+
+Helena Dollimore: Is that specifically in relation to the water usage of data centres, or is that the country as a whole?
+
+Richard Thompson: That is specifically in relation to the potential growth of data centres.
+
+Helena Dollimore: There is a large margin of error.
+
+Richard Thompson: Yes, there is a large margin of error. As a proportion of the total deficit, which is about 5 billion litres of water a day, it is actually a relatively small fraction of total water use, but it is a hard area to assess. We have done some very welcome surveys with TechUK, but that was self-selecting. They generally showed that data centres were largely water efficient, but that obviously does not tell us the whole picture of the 300 or so data centres.
+
+Helena Dollimore: My colleague Blake will shortly come on to some questions about data and tracking that water usage, so I will not go into that area. However, although we do not know quite how much water they need, we know it is a lot. Why did the Environment Agency, which is a statutory consultee in the price review that happens—the last one was done in 2024-25 for 2025 to 2030—not integrate data centre planning, and the needs of data centres, into the water resources management plan that was done?
+
+Richard Thompson: The last water resources management plans were produced in 2024-25 to cover the next 25 years, but they are reviewed after a five-year period. There is quite a lengthy process of development and consultation for those water resources management plans, so the guidance that was produced would now be around eight to nine years old. We have just issued the guidance for the next round of water resources management plans, which will be produced in 2029. At the time when those plans were being developed, there was no real knowledge or understanding of the growth or the water needs of the data centre sector. That is the long and short of it.
+
+Helena Dollimore: Because it was done in 2016-17?
+
+Richard Thompson: Yes. The growth in the water use, as well as the challenges around that, have probably emerged in the last three years.
+
+Helena Dollimore: We definitely knew about it in 2024, though, didn’t we? It does seem strange that the Environment Agency did not try to get that included in a five-year planning process.
+
+Richard Thompson: Well, the plans were nearly published, but we included in our national framework for water resources the best assessments that we could, which led to those estimates about how much water might be needed. Like I said, we ask water companies to make forecasts for all non-household water use, build them into the plans and make sure that they have headroom within those. You are quite right that it is an area that needs more defined understanding and planning to build into those long-term plans.
+
+Helena Dollimore: Is it in the guidance for the next price review process? Has it been integrated into that?
+
+Richard Thompson: Yes, it has been integrated into that.
+
+Helena Dollimore: Obviously, we do not know quite how much, but we know that data centres need water, particularly for cooling, depending on the model of data centre that you are using. Has there been much thought in the Environment Agency and the wider sector about using coastal locations and seawater for data centres, particularly because we are an island?
+
+Richard Thompson: We have very little influence at the minute over where data centres can be located. One of the primary reasons is that they do not take water directly from the environment, which is the bit that we regulate directly. They will be taking it from a water company system, so there are several tiers before the Environment Agency becomes directly involved in that.
+
+Helena Dollimore: So are you not aware of any abstraction licences in relation to data centres?
+
+Richard Thompson: We are not aware of any abstraction licences—and that is because all licences now come with a condition that requires you to stop abstracting at certain levels. For a data centre, that simply would not be acceptable, so it is worth paying 100 or 200 times more for your water to get it from a system that can be more reliable and provide that water in those times.
+
+We do not have a lot of influence. We are working closely with Government Departments on it, to ensure that any planning that goes in to it can be steered towards those areas where water is available. That could be coastal locations; it could be locations near Kielder Water, for example, where there is water available. But there is not a huge amount of say where we can direct where data centres should be built.
+
+Helena Dollimore: But on the face of it, especially if you bring in tidal power, it could be a reasonable suggestion to focus on coastal.
+
+Richard Thompson: Yes.
+
+Helena Dollimore: You just talked about data centres pulling water from the water company, as opposed to an abstraction. That presumably means that the water is therefore drinking water quality.
+
+Richard Thompson: Yes.
+
+Helena Dollimore: So a lot of energy has been spent making that water drinkable.
+
+Richard Thompson: Yes.
+
+Helena Dollimore: Does that make sense?
+
+Richard Thompson: It does not make sense to use potable water for cooling. The fact of the matter, though, is that you have a system where the most reliable source of water is potable. There is not a supply system at that scale that could provide non-potable water at the minute, but there are opportunities that you might look at around using recycled effluent, for example, to cool data centres by locating them next to wastewater treatment works, and things like that.
+
+Helena Dollimore: So there are opportunities that could be explored?
+
+Richard Thompson: There are opportunities that could be used, yes.
+
+Helena Dollimore: Do you think there is a case for data centres to pay more per unit of water than individual households?
+
+Richard Thompson: That is more of a question for the operator of the retail and wholesale water market. I would say that water is comparatively cheap, compared with energy, so at the minute the price of water is not reported to be necessarily a driver in incentivising more efficient water use. When making those choices—
+
+Helena Dollimore: But we do know that we face massive water scarcity as a country. We know they use a lot of water. We know there is huge investment required in the water system, which at the moment is predominantly due to come from customers. Therefore, is there a case for that?
+
+Richard Thompson: I certainly think that pricing models that price water higher during peak demand should be taken forward. Until recently, a lot of the models for non-household water use had falling block tariffs, so that the more water you used, the cheaper your water became. That has been rectified now, but going forward you would want to have models that incentivise or provide the right framework to use less water at peak times.
+
+Helena Dollimore: Obviously this year we had the hottest summer on record, with drought in a number of areas. The EA was closely involved in that. Are you aware of any conversations ever about where to prioritise a data centre’s water usage in relation to other areas of infrastructure during a drought?
+
+Richard Thompson: The stages as you go through a drought are often that do your water efficiency measures first; then you apply your hosepipe ban; then we get to the stage where the Environment Agency will usually consider drought payments to take up more water from environments; then you get to the stage, which we did not reach this summer or autumn, where you restrict business uses.
+
+Business uses are restricted through non-essential use plans. That guidance or that legislation is now quite old; it includes a lot of businesses that you might not want to restrict now, and it certainly does not include data centres. One of the challenges you have with data centres and providing or making sure that they have reliable water use as you go through a drought is that it is hard to distinguish between what data centres are essential for the operation of—really important online services, and so on.
+
+Helena Dollimore: You would agree that is an area that needs more work—how you prioritise.
+
+Richard Thompson: Yes—around how you manage water use from data centres during a drought, definitely.
+
+Blake Stephenson: I will follow up on that before I go on to my questions around transparency and data, which Helena kindly signposted to you all. Do we need to recommend that something is in this NPS to deal with the data centre applications that are coming forward in water-stressed parts of the country? I represent Mid Bedfordshire, which is incredibly water stressed. Sometimes we have too much; sometimes we have too little. Does this NPS need to have a regional aspect to it, so that there are criteria about considering these data centre applications in the context of the geography where they are coming forward?
+
+Richard Thompson: I certainly think so. As I said at the start of the meeting, I believe the requirements that should be imposed about considering the data centre and the technology it uses should be defined by the local geography—so yes, I believe so. That might be on a regional scale or it might be on an even more local scale if there are particular local pressures or sensitivities—environmental and so on.
+
+Blake Stephenson: Going back to some of your other comments, in terms of water usage by data centres, there seems to be a great deal of uncertainty about the amount of water they use. I think you even alluded to the modelling that you have been doing at the Environment Agency and how uncertain that is. I suppose that even these projections of a daily water deficit of nearly 5 billion litres by 2050 are subject to some uncertainty.
+
+Richard Thompson: Yes.
+
+Blake Stephenson: What data do you think you need in order to have more certainty around the modelling?
+
+Richard Thompson: This is also where it becomes geographically quite important. What we need for the modelling is to understand how many data centres, what size, how much water they are using, how much water they are projected to use, and how much water they actually use. That does not necessarily have to be by individual site, but we certainly need to know it at a catchment or regional scale to be able to model what might be required for the future.
+
+Blake Stephenson: Are you getting any of that data already from existing data centres to feed your modelling?
+
+Richard Thompson: Yes.
+
+Blake Stephenson: Is it required to be provided?
+
+Richard Thompson: No, it is not mandatory; it is voluntary.
+
+Blake Stephenson: What kind of coverage are you getting? What I am getting to is, in your models and projections, what degree of certainty do you have from the existing data that you are getting from the market?
+
+Richard Thompson: We have data from around 75 to 100 data centres.
+
+Blake Stephenson: Out of how many?
+
+Richard Thompson: We think it is about 300. That is our estimate, but—
+
+Blake Stephenson: So you are getting data from roughly a third of data centres.
+
+Richard Thompson: About a third of data centres—yes.
+
+Blake Stephenson: Okay. That is useful as a baseline. As this Committee has been told, we have no routinely collected central information about data sector water usage. You have described that it is important for you to have the data to do the modelling, which should drive some better decisions. What would you expect to see in this NPS that delivers to you the data that you require to make sure that you can manage the challenges of water throughout the country when we have this proliferation of data centres?
+
+Richard Thompson: The first thing is obviously to make sure that the considerations are appropriate about whether it is suitable for that location and the technology or the system it is using. The next part of it is the reporting on whether what they had projected—hopefully as part of the planning application or through the process—has actually materialised, because it might change depending on the chips that are used, the climate that is experienced or the effectiveness of the systems. Whether it is through the NPS or other means, we would prefer to have the reporting of water use in terms of daily, peak demand and annual average. That would help us go forward if we could obtain those somehow.
+
+Blake Stephenson: But in a nutshell, your view is that these large data centre developments should be required to publish data and provide it to the EA so that you have a better view of water usage?
+
+Richard Thompson: Yes.
+
+Blake Stephenson: This goes back to a question asked earlier about your teams: do you have the capacity and capability in the Environment Agency to make sense of that data and to influence decisions?
+
+Richard Thompson: I think there are about 20,000 abstractors in the country, so we are used to handling reasonably large volumes of data. We have got some modelling expertise that we use in partnership with academic institutions like Manchester and Newcastle, so we have the systems and tools to do it—and we have some really good individuals who are capable and able to do it. The challenge probably has been managing three droughts in the last five years. Balancing the long-term modelling and planning versus what we are seeing in front of us today is probably our biggest challenge right now.
+
+Blake Stephenson: My final question is in relation to how that data may help our communities. Certainly, my constituents are worried about water scarcity and the impact of data centres, and what that does to exacerbate the issues that already exist. We know water companies are struggling and, frankly, the Environment Agency is struggling. Everyone is struggling to deal with this huge issue, and that is before we get these mega-data centres. If the NPS requires data to be provided to the EA transparently on their website, what could that do to support confidence in our communities about data centres that are moving in or have moved into the area?
+
+Richard Thompson: As we said earlier, depending on the technology selected, data centres can be very water efficient and not use a lot of water. But transparency is really important because the evidence that has been presented to us through the National Drought Group, from consumer organisations and water efficiency organisations, is that people are willing to do their bit, but only if other sectors are also using water in the most efficient way.
+
+It is about that transparency and visibility—because it is really important for people to see that those operating in their locality are being efficient with their water use, and that the water they are using is just a proportion of the total water use. That goes a long way in terms of getting public support for the measures, which deliver a 5% to 10% reduction in a drought by using water wisely, which is really important.
+
+Blake Stephenson: I appreciate that I naturally directed my questions to you, Mr Thompson, but do you have anything to add to my line of questioning, Aoife or Sunny?
+
+Professor Aoife Foley: Under the plan as it currently stands, you have to disclose the annual and the peak day, and also consult the water resources management plans and assess catchment effectiveness. There is no water metric. I will just give you an idea: in Spain, they are insisting on 0.2 litres per kWh, so we need some sort of a guideline.
+
+Water metering is really important. Water metering is used in the agrifood sector, which means that beer, whisky or any of those sectors have to water meter. I think any large user should be required to water meter. It is in the interest of the state, because water will be a security issue as well. In terms of their planning consent and the planning documents they submit, they have to make it very clear what type of data centre they are and what type of system they are using. Is it immersive cooling or direct air? Have they got a closed loop system? Are they using sustainable urban drainage systems and practices where they are recycling or preserving rainwater?
+
+I mean no disrespect, but salt water will be a problem into the future, because you have to treat salt water to put it into systems, and our systems in general. It is quite expensive and it actually pushes up your energy consumption, so metering is really important. That is why we need this masterplanning, which is what we did in the ‘60s, when we planned motorways, highways and junctions.
+
+We did a large masterplanning exercise where we integrated all our systems, but what happened with better local government is that technical staff all went into the private sector. We must remember that the private sector, where most engineers work, is now made up of larger multinationals that are North American. That is something else that we need to consider. It is about the skills that we have in the UK and how we train them into the future.
+
+Blake Stephenson: Thank you, that was incredibly helpful.
+
+Henry Tufnell: Can I pose this question to Sunny and Aoife? Under the NPS, the Secretary of State does not need to assess the contributions of operations submissions from individual data centres, or applications to determine the compliance with carbon budgets and/or net zero and net zero ambitions. I wondered whether you thought that was the correct approach.
+
+Sunny Hundal: Personally, yes. I think that if they are using the grid, that is better for the environment than if they are using their own behind-the-meter way of generating electricity. To be honest, if they are using the grid and they bring prices down for electricity, that is a win for the environment and the climate, because it means that people are more incentivised to shift away from fossil fuels to clean electricity. That will not necessarily be reflected in any carbon budget or any sort of PUE. That is why I think we should focus less on specific carbon budgets per data centre and focus more on how they use the electricity. Where is it coming from? Is it coming from gas or from the grid? Like I said earlier, I would prefer it if they used the grid.
+
+Henry Tufnell: Following on from that, how would the total impact of emissions from data centres be measured? If you do not have the measurements from the individual one, how are you going to take the measurements on a total basis?
+
+Sunny Hundal: As it is, it is very difficult. You can look at, for example, megawatt-hour and how much gigawatt usage they have of electricity per year. That is fairly easy to measure, and they will give you that data. The issue is: where is that electricity coming from? Right now we do not have a system where we can necessarily track where all the electricity is coming from. If they are based in Scotland and using local electricity from wind farms, which is not being wasted, that is fantastic. If they are based near London, they are going to end up using more gas energy, because the grid around London in the south is dirtier than the one in Scotland. It is just very difficult to put a number on it, because it really depends on where they are located and whether they are using batteries for peak power and all those sorts of issues. I would say that, first, it is very difficult to put a number on it other than by how much electricity they are using; and secondly, you are just better off focusing on whether they are using the grid or not.
+
+Professor Aoife Foley: I would disagree. There are two or three parts to this. I think Mr Hundal might not be aware of this—sorry; no disrespect. There are global markets at the moment. We talk about digital currency and digital compute. As we move further into the future, we will move away from using hard currency. That will be part of what we are going to do into the future. As part of that—computational calculations in AI and other online services and digital services—they will be required under scope 3 emissions for our climate change to be able to integrate it into a framework of what we know there is usage of. All other sectors will be required to do that in terms of their emissions. On data centres there is no national forecast of data centre emissions at the moment or demand use in carbon budgets. So I think we need to have a very clear understanding of that. There is a reason why I say that. For them to manage their own onsite loads and what they are using, whether it is clean renewable, low carbon, nuclear, hydrogen or biomethane, we need to understand that so we can model correctly and plan for the future in terms of emissions and what we have to do.
+
+On the other part of it, other countries around the world and in Europe, for example, require a match. If you state that you are using clean energy, you need to demonstrate it. And part of that is by clear metering and understanding what you are doing. It is a very profitable industry, as we can see from the share value on the stock exchange. If you look at that and at other sectors where it is much leaner, there is a bit of flesh that I think they can contribute. They are very large multinationals, and I think they can contribute to our economies either in the UK or in other parts of the world.
+
+Henry Tufnell: Do you think there should be a requirement on applicants to demonstrate how they contribute to the UK’s pathway to net zero?
+
+Professor Aoife Foley: I do, especially at the hyperscale level.
+
+Sunny Hundal: Can I just come back to the point? It is very easy to game whether you have renewable energy or not. For example, energy companies will say, “We’re 100% renewable energy,” but they are still using a lot of gas. The grid sometimes uses a lot of gas.
+
+Professor Aoife Foley: That is why it requires metering.
+
+Sunny Hundal: Yes, but it does not solve the problem, because you can still buy carbon credits in order to say, “I’ve got 100% renewable energy.” For example, when the grid has balancing problems, it is creating a lot of wind energy in Scotland, so the number that pops up says that we are using 50% energy, but actually, to balance the grid—
+
+Professor Aoife Foley: That is not what I am referring to.
+
+Sunny Hundal: No, I totally understand. But what I am trying to say is that, in the past, hyperscalers have formed local PPAs to say, “We are going to commit to 100% clean energy by buying the energy directly from a solar farm,” in those sorts of places, and I think we should encourage that. But if we want data centres to contribute towards our climate goals, electrification is by far the best strategy for doing that, in my opinion, and the way to do that would be to put them on the grid.
+
+Professor Aoife Foley: I would disagree with full electrification. I think we will have a problem with battery electric vehicles and with retrofitting a lot of homes into the future. I appreciate that you may have connections with Kraken and Octopus Energy, as you referred to them earlier, but look at what is going on around the world and at security of energy supply.
+
+Gas is precarious, as we import it. We do have our own domestic supplies, but therein lies another constraint. If we look at oil and gas, we have to make do with what we have and be secure in our own economies. We saw what happened with covid in relation to renewables. We need to have our own energy security, plus we need to have our own data security. High electrification of certain types of loads may not be technically feasible until we get to the last mile. Talk to anybody who worked in mobile telephony and fibre: 30 years later, we are only really getting to the point of getting it to the home. It is a long journey.
+
+I think the retail electricity sector needs to be looked at as part of this as well as wholesale. I know people may not see the nuance in that. With Ofgem, we talk about wholesale and the price of energy all the time, but in actuality the retail electricity sector needs to play its part into the future. I think metering for water and noise, as with any industrial facility, needs to be carried out through a very fair process, so that the public understand it and how it engages in all our daily lives.
+
+Andrew Cooper: I have a couple of questions about flood risk and environmental impact. Mr Thompson, perhaps I can turn to you first. When the National Planning Policy Framework was updated over the summer, it redesignated data centres as essential infrastructure, I believe, which meant that developments in flood zones 1 and 2 would no longer require an exception test.
+
+This National Policy Statement sets out a whole series of criteria that a flood risk assessment needs to contain in order to be satisfactory. I think the Secretary of State needs to be satisfied that the flood risk has been properly assessed in any application under the NPS. However, paragraph 315 talks about how the Secretary of State can overrule Environment Agency objections if she is satisfied that all reasonable steps have been taken.
+
+From your point of view at the Environment Agency, are you happy with that approach? Do you think it is a robust approach to the risk of flooding overall?
+
+Richard Thompson: We are broadly happy with the requirements around the flood risk assessment contained in it, but we would prefer it to extend over a longer period—to look at flood risk 75 years hence, rather than some of the current criteria, which are maybe looking at the risk of flooding over a shorter period—because of the potential lifetime of the data centre and the risks that could increase over time.
+
+The key requirement for us is the robustness of the flood risk assessment—as long as we have the chance to advise the Secretary of State on whether or not it has been carried out fully, comprehensively and as well as can be done. Beyond that, we respect that it would be a matter for the Secretary of State if they wanted to overrule our guidance.
+
+Andrew Cooper: Do you feel that you have the opportunity to advise the Secretary of State, as the policy statement is written at the moment?
+
+Richard Thompson: Yes, no concerns have been registered. We feel like the full assessment of flood risk would be clear and presented to the Secretary of State to allow them to make their decision.
+
+Andrew Cooper: I turn to your point about the timescale over which this is measured. You said that you prefer it to go over 75 years. Are there any other types of critical national infrastructure—indeed, infrastructure of any kind—for which we require that kind of modelling?
+
+Richard Thompson: I am afraid I will have to get back to you on that with some written comments. I am not aware of a situation around other elements of critical infrastructure on flood.
+
+Andrew Cooper: Thank you. Professor Foley, beyond avoiding environmental harm, what would a nature-positive data centre development look like in practice?
+
+Professor Aoife Foley: I would like to see very detailed guidance on visual impact and landscape planning—hard surfaces, soft surfaces. Aside from the policy statement, there needs to be some sort of framework around the different types of data centre and the impact that they have in local communities.
+
+Peat, and specifically avoiding deep peat, is something that there could be more work on in terms of what type of work they are doing when they are excavating for their data centres. Peat in certain areas holds a large volume of water. When it gets dry it can be problematic.
+
+Functional floodplains and critical infrastructure are another issue, as we learned during covid when pharmaceutical plants were subject to flooding in certain areas. That also needs to be looked at. We should think about surface run-off into local streams and rivers. How will that be dealt with if there are hard standings? Will there be attenuation tanks and retention tanks? Will they reuse and recycle that water themselves in their own facilities? What about storm drains? How will all that be managed in industrial parks or commercial parks? Currently, the zoning can be a bit loose. I would like clearer guidance on that.
+
+Andrew Cooper: Correct me if I am wrong, but I think that at the moment the Secretary of State would be allowed to override a SSSI status and approve a data centre under specific circumstances. Do you think that that is appropriate for this type of infrastructure?
+
+Professor Aoife Foley: It will be appropriate if the Minister gets all the right information, if all the criteria that we are discussing are very clear and if the properly vetted modelling has been done by the different agencies. But if the Minister does not have the correct information, I do not think that they could make a decision either way. It would be like an appeal. They would need to go back and look for further information or clarification.
+
+Andrew Cooper: Other than the ones you have already mentioned, are there any examples of measures, such as habitat creation and biodiversity enhancements, that the NPS should be encouraging more explicitly?
+
+Professor Aoife Foley: I have to explain that my first journey into data centres was in 1999, when I was involved in putting in the fibre optic broadband network on the M50 in Ireland—they have gone from a cupboard in an office block to these huge warehouses at scale.
+
+I keep on harping on about noise because that is what gets the public in urban and rural areas. We need to have clear guidance on those setback distances and how we model, using local authority expertise and local government expertise in relation to the decibel levels. If you are 100, 200 or 500 metres from a data centre in a country area, it can be very intrusive. If you are a kilometre away, it is different. But then it also depends on the type of data centre it is, the types of chilling units being used, the pumps and compressors on site, and whether there is any back-up generation.
+
+There is one other thing in relation to back-up generation. Most organisations that require stability in power systems behind the meter have uninterruptable power supplies. They require themselves to have back-up generation.
+
+It is not a case of being able to electrify everything and be connected to the grid. When you are contracted by a third party, whether it is flying a plane, doing an operation in a hospital, doing a data service or manufacturing a chip, you need to have that power constantly, so you have to have an uninterruptable power supply behind the meter. All those elements in the puzzle need to be metered and managed very carefully, and we need to understand what is going on.
+
+This is about the data centre operators, owners and developers—we have to make a distinction between speculative developers who fill up a queue and real developers who actually will have a contract and tenant and know what they are about. That happened in the wind farm business and in battery energy storage: people threw in speculative grid queue applications and they were all playing games before a gate hit. It gives their asset more value, reduces the loan on their books and makes it a more sellable and bankable project into the future. All those things come into play as well on data centres.
+
+Andrew Cooper: You have made the point about transparency around data centre design very clearly; I have certainly heard it in a number of your answers.
+
+Professor Aoife Foley: The birds in the rural community are very important—the birds, all the effluent types, the surface run-off, the noise. Even aside from the policy statement, I think that clearer guidance would be welcomed. Europe is starting to do that at the moment, and they have come to a realisation of it. It has backfired badly in the US, and we can see what the effect has been there recently.
+
+Andrew Cooper: With the National Policy Statement, we are specifically looking at data centres above a certain size—100 MW.
+
+Professor Aoife Foley: But moving forward, that will be the standard.
+
+Andrew Cooper: Yes. If I understood you correctly, you were saying that provisions on nature recovery in particular should cover all sizes of data centre, including below 100 MW.
+
+Professor Aoife Foley: A data centre, by its very nature, is going to be more than 100 MW in the future. All the smaller ones in London are going to come to the end of their lives; that equipment will become redundant—even the chips and processing. Those will become less efficient, because they are going to be more energy-intensive. The newer chips are more AI and computationally intensive. I suppose it is like having an old television in your home—or an old microwave, kettle or oven. After 10 to 15 or even five to seven years, it becomes obsolete. They will get larger by their very nature, if that makes sense.
+
+Andrew Cooper: Thank you. Mr Thompson, do you want to add anything?
+
+Richard Thompson: No.
+
+Andrew Cooper: Thank you.
+
+Chair: Thank you very much indeed, Mr Hundal, Professor Foley and Mr Thompson. That brings our first panel to a close; we will take a brief break before we bring the second panel in. Thank you very much for the evidence we have heard today.

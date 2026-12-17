@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18466,
+  "activity_id": 39855,
+  "document_id": 317457,
+  "meeting_date": "2026-12-07",
+  "meeting_date_display": "7 December 2026",
+  "publication_date": "2026-12-10T14:52:39",
+  "title": "Scrutiny of the draft National Policy Statement for Data Centres",
+  "committee": "National Policy Statement for Data Centres Committee",
+  "committees": [
+    {
+      "id": 862,
+      "name": "National Policy Statement for Data Centres Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10161,
+      "title": "Scrutiny of the draft National Policy Statement for Data Centres",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [],
+  "speaker_candidates": [
+    "II",
+    "Chair",
+    "Claire Dykta",
+    "Steve Smith",
+    "Akshay Kaul",
+    "Blake Stephenson",
+    "Dame Chi Onwurah",
+    "Helena Dollimore",
+    "Lizzi Collinge",
+    "This is where I got that 17% figure from",
+    "Ben Goldsborough"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18466/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18466",
+  "source_sha256": "8826127a4dbe5a7f018ef0ab14cfc688556346d8bb2d9269b6c7138f64d7a5db",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

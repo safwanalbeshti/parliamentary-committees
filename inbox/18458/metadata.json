@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18458,
+  "activity_id": 39947,
+  "document_id": 317463,
+  "meeting_date": "2026-12-08",
+  "meeting_date_display": "8 December 2026",
+  "publication_date": "2026-12-10T12:52:03",
+  "title": "Insurers",
+  "committee": "Treasury Committee",
+  "committees": [
+    {
+      "id": 158,
+      "name": "Treasury Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10172,
+      "title": "Insurers",
+      "type": "Non-inquiry session"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Hannah Gurga",
+      "role": "Director General",
+      "organisation": "Association of British Insurers"
+    },
+    {
+      "name": "Colm Holmes",
+      "role": "CEO",
+      "organisation": "Allianz UK"
+    },
+    {
+      "name": "Michael Lee",
+      "role": "CEO",
+      "organisation": "First Central Group"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Michael Lee",
+    "Colm Holmes",
+    "Hannah Gurga",
+    "Bobby Dean",
+    "John Glen",
+    "Jim Dickson",
+    "There is a significant cost that has been missed out so far in the discussion",
+    "Ms Minns",
+    "Dame Siobhain McDonagh",
+    "Seema Malhotra",
+    "Dame Harriett Baldwin",
+    "Andrew Lewin"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18458/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18458",
+  "source_sha256": "78ceca59ef3b977a1bb880fb6b0b0e5ca048c2102506631e4a5a234043048a80",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

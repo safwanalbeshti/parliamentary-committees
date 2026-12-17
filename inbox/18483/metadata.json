@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18483,
+  "activity_id": 39888,
+  "document_id": 317613,
+  "meeting_date": "2026-12-08",
+  "meeting_date_display": "8 December 2026",
+  "publication_date": "2026-12-11T16:23:15",
+  "title": "UK export support services",
+  "committee": "Business, Innovation, Science and Trade Committee",
+  "committees": [
+    {
+      "id": 365,
+      "name": "Business, Innovation, Science and Trade Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10032,
+      "title": "UK export support services",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Chief Executive Officer",
+      "organisation": "BBC Studios"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Head of Soft Power Research and Insight",
+      "organisation": "British Council"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Chief Executive",
+      "organisation": "UK Music"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Saqib Bhatti",
+    "Tom Kiehl",
+    "Mona Lotten",
+    "Tom Fussell",
+    "Antonia Bance",
+    "Nesil Caliskan",
+    "Mr Reynolds"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18483/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18483",
+  "source_sha256": "30c3e2327b7acedebc09d865ab8b70797c31ac162babd3483ff97c0168b8b51b",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

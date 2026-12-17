@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18500,
+  "activity_id": 39365,
+  "document_id": 318204,
+  "meeting_date": "2026-12-15",
+  "meeting_date_display": "15 December 2026",
+  "publication_date": "2026-12-16T15:00:42",
+  "title": "The work of the Chief of Defence Staff",
+  "committee": "Defence Committee",
+  "committees": [
+    {
+      "id": 24,
+      "name": "Defence Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9166,
+      "title": "The work of the Chief of Defence Staff",
+      "type": "Regular evidence sessions"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Chief of the Defence Staff",
+      "organisation": "Ministry of Defence"
+    }
+  ],
+  "speaker_candidates": [
+    "Witness",
+    "Chair",
+    "Sir Richard Knighton",
+    "Lincoln Jopp",
+    "There is a constant balance. You are right",
+    "Graeme Downie",
+    "Derek Twigg",
+    "Mike Martin",
+    "Ian Roome",
+    "Alex Baker",
+    "Fred Thomas",
+    "Jesse Norman",
+    "Emma Lewell",
+    "Michelle Scrogham",
+    "It is worth noting one of the dynamics that gets established"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18500/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18500",
+  "source_sha256": "ec3da46dc2185ec092e124686cc814f8fdbc50bf57c80dff0a59d95f2fc5ec2c",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

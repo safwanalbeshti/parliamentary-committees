@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18494,
+  "activity_id": 39860,
+  "document_id": 317884,
+  "meeting_date": "2026-12-14",
+  "meeting_date_display": "14 December 2026",
+  "publication_date": "2026-12-16T10:42:50",
+  "title": "Scrutiny of the draft National Policy Statement for Data Centres",
+  "committee": "National Policy Statement for Data Centres Committee",
+  "committees": [
+    {
+      "id": 862,
+      "name": "National Policy Statement for Data Centres Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10161,
+      "title": "Scrutiny of the draft National Policy Statement for Data Centres",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Niamh Gallagher",
+      "role": "Director, EMEA Infrastructure Public Policy",
+      "organisation": "Amazon"
+    },
+    {
+      "name": "Mark Lee",
+      "role": "Chief Executive Officer",
+      "organisation": "Deep Green"
+    },
+    {
+      "name": "Maurice Mortell",
+      "role": "Chairperson",
+      "organisation": "Digital Infrastructure Ireland"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Maurice Mortell",
+    "Niamh Gallagher",
+    "Mark Lee",
+    "As it happens, we at Amazon report on our water usage effectiveness anyway",
+    "Lizzi Collinge",
+    "Henry Tufnell",
+    "Andrew Cooper",
+    "Julia Buckley",
+    "Dame Chi Onwurah",
+    "To Mark’s point about five years"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18494/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18494",
+  "source_sha256": "ed0f017355349d13dc4e95a700d98d7da51336bad3ad73aa068184d576e07e74",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

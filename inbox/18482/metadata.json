@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18482,
+  "activity_id": 39887,
+  "document_id": 317612,
+  "meeting_date": "2026-12-08",
+  "meeting_date_display": "8 December 2026",
+  "publication_date": "2026-12-11T16:19:49",
+  "title": "UK export support services",
+  "committee": "Business, Innovation, Science and Trade Committee",
+  "committees": [
+    {
+      "id": 365,
+      "name": "Business, Innovation, Science and Trade Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10032,
+      "title": "UK export support services",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Head of Corporate Public Affairs UK & Ireland",
+      "organisation": "DHL"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Managing Director, Government & Industry Engagement: Defence & Trade",
+      "organisation": "NatWest Commercial and Institutional"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Global Head of Trade & Working Capital & Transaction Banking Account Management",
+      "organisation": "Barclays"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Managing Director",
+      "organisation": "International Trade Matters"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Linda Middleton-Jones",
+    "James Stephens",
+    "Jaya Vohra",
+    "Soren Nikolajsen",
+    "Mr Reynolds",
+    "Saqib Bhatti",
+    "Charlie Maynard",
+    "Dan Aldridge",
+    "The key challenges that they identified are very similar to what we have heard",
+    "Nesil Caliskan"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18482/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18482",
+  "source_sha256": "36677a4b42ee951b081e25f978b68d8aa54488590ed25033c8d4009ae9c6b64f",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

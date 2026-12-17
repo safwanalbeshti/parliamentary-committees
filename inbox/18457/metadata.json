@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18457,
+  "activity_id": 39648,
+  "document_id": 317763,
+  "meeting_date": "2026-12-08",
+  "meeting_date_display": "8 December 2026",
+  "publication_date": "2026-12-10T12:10:47",
+  "title": "Tax reform",
+  "committee": "Economic Affairs Committee",
+  "committees": [
+    {
+      "id": 175,
+      "name": "Economic Affairs Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10110,
+      "title": "Tax reform",
+      "type": "Non-inquiry session"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Prof. Arun Advani",
+      "role": "Director",
+      "organisation": "Centre for the Analysis of Taxation"
+    },
+    {
+      "name": "Chris Belfield",
+      "role": "Principal Policy Adviser",
+      "organisation": "Joseph Rowntree Foundation"
+    },
+    {
+      "name": "Daniel Herring",
+      "role": "Head of Economic and Fiscal Policy",
+      "organisation": "Centre for Policy Studies"
+    },
+    {
+      "name": "James Lawson",
+      "role": "Chairman",
+      "organisation": "Adam Smith Institute"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "My first question is about that",
+    "Professor Arun Advani",
+    "Daniel Herring",
+    "James Lawson",
+    "Chris Belfield",
+    "Lord Petitgas",
+    "Baroness Alexander of Cleveden",
+    "My question to you is",
+    "Lord Butler of Brockwell",
+    "Baroness Penn",
+    "What we have done collectively for the country is to say",
+    "Lord Burns",
+    "Lord Newby",
+    "Lord Carrington of Fulham",
+    "Lord Razzall"
+  ],
+  "transcript_status": "corrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18457/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18457",
+  "source_sha256": "c5897d51d7fd90d8b0a89f99a071aa1a53ff0d629f6fee7d32fb0e1f422c7388",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

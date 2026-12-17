@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18449,
+  "activity_id": 39841,
+  "document_id": 317611,
+  "meeting_date": "2026-12-08",
+  "meeting_date_display": "8 December 2026",
+  "publication_date": "2026-12-11T16:20:28",
+  "title": "Work of the Lord Chancellor",
+  "committee": "Justice Committee",
+  "committees": [
+    {
+      "id": 102,
+      "name": "Justice Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 176,
+      "title": "Work of the Lord Chancellor",
+      "type": "Regular evidence sessions"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Alex Norris",
+      "role": "Lord Chancellor and Secretary of State for Justice",
+      "organisation": "Ministry of Justice"
+    }
+  ],
+  "speaker_candidates": [
+    "Witness",
+    "Chair",
+    "Dr Shastri-Hurst",
+    "Sir Ashley Fox",
+    "Mrs Russell",
+    "Jon Pearce",
+    "Tessa Munt",
+    "Vikki Slade",
+    "Warinder Juss",
+    "Tony Vaughan",
+    "Alex Norris",
+    "The question is",
+    "Janet Daby"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18449/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18449",
+  "source_sha256": "08b4b97fe90c936e7c045db60e5b25636c5492745f7c86ff31c79678a53419f0",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

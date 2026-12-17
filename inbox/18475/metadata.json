@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18475,
+  "activity_id": 39995,
+  "document_id": 317560,
+  "meeting_date": "2026-12-08",
+  "meeting_date_display": "8 December 2026",
+  "publication_date": "2026-12-11T10:52:57",
+  "title": "UK touring artists in the EU",
+  "committee": "European Affairs Committee",
+  "committees": [
+    {
+      "id": 516,
+      "name": "European Affairs Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10068,
+      "title": "UK touring artists in the EU",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Deborah Annetts, Chief Executive, Independent Society of Musicians (ISM)",
+      "role": "Chief Executive",
+      "organisation": "Independent Society of Musicians (ISM)"
+    },
+    {
+      "name": "Hanna Madalska Gayer, Head of Policy and Communications, Association of British Orchestras (ABO)",
+      "role": "Head of Policy and Communications",
+      "organisation": "Association of British Orchestras"
+    }
+  ],
+  "speaker_candidates": [
+    "Lord Tugendhat",
+    "The Chair",
+    "Deborah Annetts",
+    "Hanna Madalska-Gayer",
+    "Baroness Gustafsson",
+    "Baroness Ashton of Upholland",
+    "Lord Brennan of Canton",
+    "In terms of what that report found, we have already heard it mentioned",
+    "Lord Jackson of Peterborough",
+    "The Duke of Wellington",
+    "Lord Moynihan of Chelsea",
+    "Lord Grantchester"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18475/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18475",
+  "source_sha256": "5b07473f2e71d4b47e5fa9d195b2e098b81968c7baf5210bf4a50816c3ad1aae",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

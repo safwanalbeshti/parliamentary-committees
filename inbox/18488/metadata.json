@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18488,
+  "activity_id": 39955,
+  "document_id": 317638,
+  "meeting_date": "2026-12-09",
+  "meeting_date_display": "9 December 2026",
+  "publication_date": "2026-12-11T19:48:20",
+  "title": "Warm and comfortable homes",
+  "committee": "Energy Security and Net Zero Committee",
+  "committees": [
+    {
+      "id": 664,
+      "name": "Energy Security and Net Zero Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9953,
+      "title": "Warm and comfortable homes",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Karen Barker",
+      "role": "Principal Policy Manager for the Energy Upgrades Team",
+      "organisation": "Citizens Advice"
+    },
+    {
+      "name": "Achilleas Georgiou",
+      "role": "Public Affairs and Communications Manager",
+      "organisation": "Mitsubishi Electric"
+    },
+    {
+      "name": "Meghan Newman",
+      "role": "Heat Policy Manager",
+      "organisation": "Association for Decentralised Energy"
+    }
+  ],
+  "speaker_candidates": [
+    "II",
+    "Chair",
+    "Rachel Huxley",
+    "Patricia Mulvey",
+    "Sharmain Solomon-Ameadah",
+    "Mike Reader",
+    "Wera Hobhouse",
+    "Lizzi Collinge",
+    "Claire Young",
+    "Catherine Fookes",
+    "Torcuil Crichton",
+    "Karen Barker",
+    "Achilleas Georgiou",
+    "Meghan Newman",
+    "Graeme Downie"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18488/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18488",
+  "source_sha256": "f30057a58e98a9176646aa7f5b961c0f35764bbdfe5585c953de6ebb722864fe",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}
