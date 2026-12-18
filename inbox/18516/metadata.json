@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18516,
+  "activity_id": 39561,
+  "document_id": 318566,
+  "meeting_date": "2026-12-15",
+  "meeting_date_display": "15 December 2026",
+  "publication_date": "2026-12-17T16:03:09",
+  "title": "National Youth Strategy: One year on",
+  "committee": "Digital, Culture, Media and Sport Committee",
+  "committees": [
+    {
+      "id": 378,
+      "name": "Digital, Culture, Media and Sport Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10008,
+      "title": "National Youth Strategy: One year on",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Koby Davis",
+      "role": "",
+      "organisation": ""
+    },
+    {
+      "name": "Serena Wiebe BEM",
+      "role": "",
+      "organisation": ""
+    }
+  ],
+  "speaker_candidates": [
+    "II",
+    "Chair",
+    "Jo Stevens",
+    "Abbee McLatchie",
+    "Laura Cunliffe-Hall",
+    "Mr Alaba",
+    "Jeff Smith",
+    "Alison Bennett",
+    "Dr Huq",
+    "Liz Jarvis",
+    "Nigel Huddleston",
+    "Tom Rutland",
+    "Serena Wiebe",
+    "Koby Davis"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18516/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18516",
+  "source_sha256": "9572b57a9426222aa1d6bd9d3dae64a944e7cc150e5663e7c60e78a60f02ff28",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

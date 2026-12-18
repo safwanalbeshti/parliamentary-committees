@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18509,
+  "activity_id": 40068,
+  "document_id": 318540,
+  "meeting_date": "2026-12-16",
+  "meeting_date_display": "16 December 2026",
+  "publication_date": "2026-12-17T12:53:55",
+  "title": "Work of the Financial Conduct Authority",
+  "committee": "Treasury Committee",
+  "committees": [
+    {
+      "id": 158,
+      "name": "Treasury Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 8651,
+      "title": "Work of the Financial Conduct Authority",
+      "type": "Regular evidence sessions"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Nikhil Rathi",
+      "role": "Chief Executive",
+      "organisation": "Financial Conduct Authority"
+    },
+    {
+      "name": "Ashley Alder",
+      "role": "Chair",
+      "organisation": "Financial Conduct Authority"
+    },
+    {
+      "name": "Therese Chambers",
+      "role": "Executive Director, Enforcement and Market Integrity",
+      "organisation": "Financial Conduct Authority"
+    },
+    {
+      "name": "Stephen Braviner Roman",
+      "role": "General Counsel",
+      "organisation": "Financial Conduct Authority"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Nikhil Rathi",
+    "Ashley Alder",
+    "Dame Siobhain McDonagh",
+    "Stephen Braviner Roman",
+    "Andrew Lewin",
+    "Dame Harriett Baldwin",
+    "Jim Dickson",
+    "Seema Malhotra",
+    "Therese Chambers",
+    "Ms Minns",
+    "John Glen",
+    "Chris Coghlan",
+    "There are four big issues that I would underline. One is consent",
+    "I thank our witnesses"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18509/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18509",
+  "source_sha256": "8f5875b889fe1c93277a9e7e636369c09b1abf0480839cd4eda9f8dde4d5cc44",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

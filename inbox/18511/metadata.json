@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18511,
+  "activity_id": 40020,
+  "document_id": 318542,
+  "meeting_date": "2026-12-16",
+  "meeting_date_display": "16 December 2026",
+  "publication_date": "2026-12-17T13:11:25",
+  "title": "The violence against women and girls strategy",
+  "committee": "Women and Equalities Committee",
+  "committees": [
+    {
+      "id": 328,
+      "name": "Women and Equalities Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10124,
+      "title": "The violence against women and girls strategy",
+      "type": "Non-inquiry session"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Detective Chief Superintendent",
+      "organisation": "Metropolitan Police"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Chief Constable",
+      "organisation": "Avon and Somerset Police"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Director",
+      "organisation": "National Centre for VAWG and Public Protection"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Deputy Assistant Commissioner",
+      "organisation": "Metropolitan Police"
+    }
+  ],
+  "speaker_candidates": [
+    "Women and Equalities Committee members present",
+    "Home Affairs Committee member present",
+    "Chair",
+    "Rachel Taylor",
+    "Helen Millichap",
+    "Sarah Crew",
+    "Angela Craggs",
+    "Kevin Southworth",
+    "Joani Reid",
+    "Kim Leadbeater",
+    "Richard Quigley",
+    "Dame Nia Griffith",
+    "Nadia Whittome",
+    "Rosie Duffield",
+    "Kevin McKenna"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18511/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18511",
+  "source_sha256": "4c712c6205e814c1e31c92f9dab7a4f4f717e50310930208c73e722f5c94f8d1",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

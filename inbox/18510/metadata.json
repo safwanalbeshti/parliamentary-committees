@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18510,
+  "activity_id": 40073,
+  "document_id": 318541,
+  "meeting_date": "2026-12-16",
+  "meeting_date_display": "16 December 2026",
+  "publication_date": "2026-12-17T12:53:46",
+  "title": "Parades in Northern Ireland",
+  "committee": "Northern Ireland Affairs Committee",
+  "committees": [
+    {
+      "id": 120,
+      "name": "Northern Ireland Affairs Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10187,
+      "title": "Parades in Northern Ireland",
+      "type": "Non-inquiry session"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Chief Constable",
+      "organisation": "Police Service of Northern Ireland"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Assistant Chief Constable",
+      "organisation": "Police Service of Northern Ireland"
+    }
+  ],
+  "speaker_candidates": [
+    "II",
+    "III",
+    "Chair",
+    "Chris Bryant",
+    "Linda Hamilton",
+    "Baroness Anderson",
+    "Gavin Robinson",
+    "David Smith",
+    "Robin Swann",
+    "Claire Hanna",
+    "Mr Kohler",
+    "Witness",
+    "Professor Collins",
+    "Sorcha Eastwood",
+    "Jon Boutcher",
+    "Ryan Henderson",
+    "Mike Kane",
+    "Sean Woodcock"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18510/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18510",
+  "source_sha256": "e73ce111d61b789bbddcdbd0eba07c1fffecb9a66865d5e50b925e27dc806830",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

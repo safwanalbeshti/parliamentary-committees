@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18505,
+  "activity_id": 40014,
+  "document_id": 318402,
+  "meeting_date": "2026-12-15",
+  "meeting_date_display": "15 December 2026",
+  "publication_date": "2026-12-17T10:44:51",
+  "title": "Work-based immigration",
+  "committee": "Home Affairs Committee",
+  "committees": [
+    {
+      "id": 83,
+      "name": "Home Affairs Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9997,
+      "title": "Work-based immigration",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Professor Alan Manning",
+      "role": "Professor of Economics",
+      "organisation": "London School of Economics (LSE)"
+    },
+    {
+      "name": "Professor Jonathan Portes",
+      "role": "Professor of Economics and Public Policy",
+      "organisation": "Kings College London"
+    }
+  ],
+  "speaker_candidates": [
+    "Chair",
+    "Professor Portes",
+    "Professor Manning",
+    "Joani Reid",
+    "Mr Kohler",
+    "Robbie Moore",
+    "Matt Bishop",
+    "Dr Prinsley"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18505/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18505",
+  "source_sha256": "1fbd7c885218d140efaea00c3beec5e94781648f1370f78f8d94cb99842abf9e",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}
