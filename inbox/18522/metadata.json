@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18522,
+  "activity_id": 40033,
+  "document_id": 318695,
+  "meeting_date": "2026-12-15",
+  "meeting_date_display": "15 December 2026",
+  "publication_date": "2026-12-18T15:10:53",
+  "title": "Future of UK compute in the age of AI",
+  "committee": "Science and Technology Committee",
+  "committees": [
+    {
+      "id": 193,
+      "name": "Science and Technology Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10109,
+      "title": "Future of UK compute in the age of AI",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Chief Commercial Officer",
+      "organisation": "Era4"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Head of Public Policy, Northern Europe",
+      "organisation": "Vantage Data Centers"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "Karl Havard",
+    "Alex Read",
+    "Lord Winston",
+    "Baroness Willis of Summertown",
+    "Lord Stern of Brentford",
+    "Lord Duncan of Springbank",
+    "Lord Berkeley",
+    "Lord Ranger of Northwood",
+    "Lord Patel",
+    "From a realistic point of view, here is where we are"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18522/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18522",
+  "source_sha256": "a34f4aa03ba33d353334ba34c6e141cdbe44ab40cd1564a9eb6b26837ce00147",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

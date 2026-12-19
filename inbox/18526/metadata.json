@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18526,
+  "activity_id": 40031,
+  "document_id": 318739,
+  "meeting_date": "2026-12-15",
+  "meeting_date_display": "15 December 2026",
+  "publication_date": "2026-12-18T18:24:53",
+  "title": "Fraud Act 2006 and Digital Fraud Committee – follow-up",
+  "committee": "Liaison Committee (Lords)",
+  "committees": [
+    {
+      "id": 187,
+      "name": "Liaison Committee (Lords)",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10189,
+      "title": "Fraud Act 2006 and Digital Fraud Committee – follow-up",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Director, Online Safety Group",
+      "organisation": "Ofcom"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Director, Infrastructure and Connectivity Group",
+      "organisation": "Ofcom"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "Baroness Morgan of Cotes",
+    "Jon Higham",
+    "Baroness Gill",
+    "Lord Vaux of Harrowden",
+    "Baroness Fookes",
+    "Amy Jordan",
+    "Lord Smith of Hindhead",
+    "Baroness Bowles of Berkhamsted"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18526/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18526",
+  "source_sha256": "eeb3d629e6aaa0bcadedcc53a6652b9f2ed32eba35c8df3660ff2e07d407e5ef",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

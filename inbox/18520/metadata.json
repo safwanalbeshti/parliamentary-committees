@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18520,
+  "activity_id": 40075,
+  "document_id": 318631,
+  "meeting_date": "2026-12-15",
+  "meeting_date_display": "15 December 2026",
+  "publication_date": "2026-12-18T10:42:50",
+  "title": "Proposals for backbench debates",
+  "committee": "Backbench Business Committee",
+  "committees": [
+    {
+      "id": 202,
+      "name": "Backbench Business Committee",
+      "house": "Commons"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9813,
+      "title": "Proposals for backbench debates",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [],
+  "speaker_candidates": [
+    "Representations",
+    "II",
+    "Chair",
+    "Anneliese Dodds",
+    "Will Stone",
+    "Carolyn Harris",
+    "Mr Morrison",
+    "Mr Dillon",
+    "Mary Glindon"
+  ],
+  "transcript_status": "published",
+  "source_url": "https://committees.parliament.uk/oralevidence/18520/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18520",
+  "source_sha256": "2b429d88ccc8ba4d07d62d09ae1f7049e385891e02f6317fbe8b1721624c7bd8",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

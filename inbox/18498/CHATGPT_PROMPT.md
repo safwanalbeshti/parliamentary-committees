@@ -131,8 +131,8 @@ The JSON is checked automatically.
 
 ## Witness metadata
 
-* Name not supplied: Interim Director General, Strategy, Equalities and Communications, Ministry of Housing, Communities and Local Government
-* Name not supplied: Minister for Women and Equalities, Ministry of Housing, Communities and Local Government
+* Kay Withers: Interim Director General, Strategy, Equalities and Communications, Ministry of Housing, Communities and Local Government
+* Bridget Phillipson: Minister for Women and Equalities, Ministry of Housing, Communities and Local Government
 
 ## Speaker labels detected in the transcript
 

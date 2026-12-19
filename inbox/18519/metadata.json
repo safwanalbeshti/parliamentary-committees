@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18519,
+  "activity_id": 39556,
+  "document_id": 318619,
+  "meeting_date": "2026-12-16",
+  "meeting_date_display": "16 December 2026",
+  "publication_date": "2026-12-18T09:48:29",
+  "title": "Article 2 of the Protocol/Windsor Framework",
+  "committee": "Northern Ireland Scrutiny Committee",
+  "committees": [
+    {
+      "id": 769,
+      "name": "Northern Ireland Scrutiny Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 9589,
+      "title": "Article 2 of the Protocol/Windsor Framework",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Rt Hon Sir Chris Bryant MP",
+      "role": "Secretary of State for Northern Ireland",
+      "organisation": "Northern Ireland Office"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Director, Windsor Framework, Ireland and Implementation Directorate",
+      "organisation": "Cabinet Office"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Director of Strategy",
+      "organisation": "Northern Ireland Office"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "Sir Chris Bryant",
+    "Ruth Sloan",
+    "Lord Hain",
+    "Fleur Johnson",
+    "Baroness Ritchie of Downpatrick",
+    "Baroness Goudie",
+    "Lord Elliott of Ballinamallard",
+    "Baroness O'Loan",
+    "Lord Thomas of Gresford",
+    "Baroness Foster of Aghadrumsee",
+    "Lord Dodds of Duncairn",
+    "Baroness Sanderson of Welton",
+    "Baroness Ludford"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18519/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18519",
+  "source_sha256": "f118d40727f40d094d31e57c210cbe575fe79afae9839fdde4f09a34c04e95a7",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}

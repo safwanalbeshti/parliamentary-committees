@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "parliament_oral_evidence_id": 18523,
+  "activity_id": 40035,
+  "document_id": 318696,
+  "meeting_date": "2026-12-15",
+  "meeting_date_display": "15 December 2026",
+  "publication_date": "2026-12-18T15:11:41",
+  "title": "Future of UK compute in the age of AI",
+  "committee": "Science and Technology Committee",
+  "committees": [
+    {
+      "id": 193,
+      "name": "Science and Technology Committee",
+      "house": "Lords"
+    }
+  ],
+  "businesses": [
+    {
+      "id": 10109,
+      "title": "Future of UK compute in the age of AI",
+      "type": "Inquiry"
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "Name not supplied",
+      "role": "Director of Public Affairs",
+      "organisation": "Ark Data Centres"
+    },
+    {
+      "name": "Name not supplied",
+      "role": "Chief Executive Officer",
+      "organisation": "Kao Data"
+    }
+  ],
+  "speaker_candidates": [
+    "The Chair",
+    "Allan Bosley",
+    "Spencer Lamb",
+    "Lord Duncan of Springbank",
+    "Lord Ranger of Northwood",
+    "Baroness Willis of Summertown",
+    "Lord Stern of Brentford",
+    "Lord Winston",
+    "Lord Berkeley",
+    "Lord Patel"
+  ],
+  "transcript_status": "uncorrected",
+  "source_url": "https://committees.parliament.uk/oralevidence/18523/html/",
+  "api_url": "https://committees-api.parliament.uk/api/OralEvidence/18523",
+  "source_sha256": "dd19b93caa4d56ac04b6552728982a126c887d58f2339c8717c8e9b93a8f773c",
+  "licence": "Open Parliament Licence v3.0",
+  "packet_status": "awaiting-condensation",
+  "source_document_format": "Html"
+}
